@@ -1,0 +1,32 @@
+{
+  "evaluations": [
+    {
+      "control": "NET-01",
+      "hash": "817ab41d5bd2d7fc22556e5a564c70506db9cdf3afdcfd5b9703190a2c317a2f",
+      "reason": "user->db denied by default",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:network"
+    },
+    {
+      "control": "NET-03",
+      "hash": "73baa66485f8f767b81c16c250e7ffd5e70a52ef24682916ec1198483d1602b3",
+      "reason": "only approved inbound paths allowed",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:network"
+    },
+    {
+      "control": "NET-08",
+      "hash": "511a76e949488176f14f55a52d01ead25f3f4c1fce993f8d01bf78dec7475fa9",
+      "reason": "running ruleset equals approved version",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:network"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 9,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

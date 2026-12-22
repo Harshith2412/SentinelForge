@@ -1,0 +1,113 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "3e15e83cb2b8bdc488f9195b7167c9f9ba9a8adacf54e495b354b3eb7a65af6c",
+      "version": 1
+    }
+  ],
+  "job": 1,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "Operations",
+    "dry_run": [
+      {
+        "after": "t.nakamura",
+        "before": null,
+        "desc": "set environment owner of ops-ws-01 to t.nakamura",
+        "op": "set",
+        "seq": 1
+      },
+      {
+        "after": "(live/db action)",
+        "before": null,
+        "desc": "set inventory owner of ops-ws-01 to t.nakamura",
+        "op": "db",
+        "seq": 2
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 1,
+    "impact": "ownership metadata only",
+    "params": {
+      "owner": "t.nakamura"
+    },
+    "plan_hash": "3e15e83cb2b8bdc488f9195b7167c9f9ba9a8adacf54e495b354b3eb7a65af6c",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "low",
+    "rollback_strategy": "restore previous owner value",
+    "safety_scope": "single inventory record",
+    "status": "completed",
+    "target": "asset:ops-ws-01",
+    "timeout_s": 60,
+    "title": "Reconcile unowned asset with approved owner",
+    "verification": [
+      {
+        "control": "INV-01",
+        "target": "asset:ops-ws-01"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-01"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 1,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "set environment owner of ops-ws-01 to t.nakamura",
+        "result": {
+          "path": [
+            "assets",
+            "ops-ws-01",
+            "owner"
+          ]
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "set inventory owner of ops-ws-01 to t.nakamura",
+        "result": {
+          "owner": "t.nakamura"
+        }
+      },
+      "name": "apply:2",
+      "seq": 2,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 2,
+        "checks": [
+          {
+            "control": "INV-01",
+            "evaluation_id": 715,
+            "reason": "owner is an enabled identity",
+            "status": "pass",
+            "target": "asset:ops-ws-01"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

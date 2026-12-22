@@ -1,0 +1,32 @@
+{
+  "evaluations": [
+    {
+      "control": "IAM-01",
+      "hash": "82853ec390b0b126d2210163d4b6f6175f47962d4c7558ec62bf3a014164d82e",
+      "reason": "identity disabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:tmp_contractor"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "df3ca66a6b752e236ca88eb89c44ae4de5066286d5b823cf519e87e02c5aec24",
+      "reason": "disabled identity has no sessions and policy blocks new ones",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:tmp_contractor"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "fc7ee2e0a859a2d8efe0c81ffaa208eb653dd05578459e64f8370c72c482a179",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:tmp_contractor"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 3,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

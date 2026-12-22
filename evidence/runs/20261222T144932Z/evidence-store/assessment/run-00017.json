@@ -1,0 +1,24 @@
+{
+  "evaluations": [
+    {
+      "control": "SEC-05",
+      "hash": "fe5996c24f9f08a7270ce056a2efaad464f4a34e249a4405c0505fef87781434",
+      "reason": "90 days remaining (policy >= 30)",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "cert:LIVE-demo-app"
+    },
+    {
+      "control": "SEC-06",
+      "hash": "312c1cc7131238678fa057fc7b46ed82b0e9d63aa08f897fb3d1edf368273b36",
+      "reason": "openssl verify against lab root succeeded",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "cert:LIVE-demo-app"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 17,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SentinelForge — Control Plane</title>
+<link rel="stylesheet" href="/ui/app.css">
+<script src="/ui/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="brand"><span class="mark" aria-hidden="true">◆</span> SentinelForge</div>
+  <div id="profile" class="profile" role="status" aria-live="polite">profile: …</div>
+  <div id="who" class="who"></div>
+</header>
+<nav id="nav" aria-label="Sections" hidden>
+  <a href="#/overview">Overview</a><a href="#/assets">Assets</a><a href="#/identities">Identities</a>
+  <a href="#/controls">Controls</a><a href="#/findings">Findings</a><a href="#/network">Network</a>
+  <a href="#/changes">Changes</a><a href="#/alerts">Alerts</a><a href="#/incidents">Incidents</a>
+  <a href="#/exceptions">Exceptions</a><a href="#/integrations">Integrations</a><a href="#/evidence">Evidence &amp; Audit</a>
+  <a href="#/reports">Reports</a>
+</nav>
+<main id="main" tabindex="-1">
+  <section id="login" class="panel">
+    <h1>Sign in</h1>
+    <p class="note">Simulation profile uses a local, simulation-only identity provider. Outside simulation the platform requires OIDC (e.g. Keycloak) and this form is unavailable.</p>
+    <label for="user">Platform user</label>
+    <select id="user"></select>
+    <button id="signin" type="button">Sign in</button>
+    <p id="loginmsg" role="alert"></p>
+  </section>
+  <section id="view" hidden></section>
+</main>
+<footer class="foot">Fictional enterprise · synthetic data · results valid only for the displayed profile</footer>
+</body>
+</html>

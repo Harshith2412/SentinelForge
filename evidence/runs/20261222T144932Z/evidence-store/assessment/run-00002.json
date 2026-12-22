@@ -1,0 +1,16 @@
+{
+  "evaluations": [
+    {
+      "control": "INV-01",
+      "hash": "972dfc37c27fc313292c0172072d7f87611d96ff35d8d4f99317bd43c479eb68",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-ws-01"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 2,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

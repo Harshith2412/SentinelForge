@@ -1,0 +1,1155 @@
+{
+  "items": [
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": null,
+      "dry_run": [
+        {
+          "after": "(live/db action)",
+          "before": {
+            "escalated": {
+              "1": false,
+              "10": false,
+              "11": false,
+              "12": false,
+              "13": false,
+              "14": false,
+              "15": false,
+              "16": false,
+              "17": false,
+              "18": false,
+              "19": false,
+              "2": false,
+              "20": false,
+              "21": false,
+              "22": false,
+              "23": false,
+              "24": false,
+              "25": false,
+              "26": false,
+              "27": false,
+              "28": false,
+              "29": false,
+              "3": false,
+              "30": false,
+              "31": false,
+              "32": false,
+              "33": false,
+              "34": false,
+              "35": false,
+              "36": false,
+              "37": false,
+              "38": false,
+              "39": false,
+              "4": false,
+              "40": false,
+              "41": false,
+              "42": false,
+              "43": false,
+              "44": false,
+              "45": false,
+              "46": false,
+              "47": false,
+              "48": false,
+              "49": false,
+              "5": false,
+              "50": false,
+              "51": false,
+              "52": false,
+              "53": false,
+              "54": false,
+              "6": false,
+              "7": false,
+              "8": false,
+              "9": false
+            },
+            "exceptions": {}
+          },
+          "desc": "expire lapsed exceptions; escalate overdue findings",
+          "op": "db",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 21,
+      "impact": "notifications only",
+      "params": {
+        "_preapproved_low_risk": true
+      },
+      "plan_hash": "3f558f689023af23d689d1bc3188152da52bfa099629ba362707e4847fd5bc8d",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "low",
+      "rollback_strategy": "restore previous flags",
+      "safety_scope": "exception register and finding escalation flags",
+      "status": "completed",
+      "target": "env:findings",
+      "timeout_s": 60,
+      "title": "Re-evaluate expired exceptions and escalate",
+      "verification": [
+        {
+          "control": "VUL-05",
+          "target": "env:findings"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-18"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": null,
+      "dry_run": [
+        {
+          "after": "(live/db action)",
+          "before": "snap-20261222T144935067392Z",
+          "desc": "restore snap-20261222T144935067392Z into isolated destination and verify",
+          "op": "live",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 20,
+      "impact": "none on production data",
+      "params": {},
+      "plan_hash": "6fd6dfdb8a2331c53ee39892766ea71c1929a40a28476ad2f4487d28c731fbe9",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "delete isolated restore directory",
+      "safety_scope": "isolated restore directory only",
+      "status": "completed",
+      "target": "env:backup",
+      "timeout_s": 60,
+      "title": "Restore dataset from verified backup to isolated location",
+      "verification": [
+        {
+          "control": "OPS-02",
+          "target": "env:backup"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-17"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Finance",
+      "dry_run": [
+        {
+          "after": "v1",
+          "before": "v9",
+          "desc": "restore fin-app-01 configuration v9 -> v1",
+          "op": "set",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 19,
+      "impact": "service reload",
+      "params": {
+        "_inject": "postcondition_and_rollback_failure"
+      },
+      "plan_hash": "02a2f7bf01e8c992d17644996560f565c96edd4dc3874f22dadf2e1c1667adaf",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "re-apply previous configuration version",
+      "safety_scope": "one service configuration",
+      "status": "needs_attention",
+      "target": "asset:fin-app-01",
+      "timeout_s": 60,
+      "title": "Restore versioned application configuration",
+      "verification": [
+        {
+          "control": "OPS-05",
+          "target": "asset:fin-app-01"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-15"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Operations",
+      "dry_run": [
+        {
+          "after": [
+            22,
+            9090,
+            3000
+          ],
+          "before": [
+            22,
+            9090,
+            3000,
+            6000
+          ],
+          "desc": "stop service on port 6000 of ops-mon-01",
+          "op": "set",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 18,
+      "impact": "service on port stops",
+      "params": {
+        "_inject": "postcondition_failure",
+        "port": 6000
+      },
+      "plan_hash": "acd75fa6f1fb2a2b1a9d9a5043abb3166476b2895c4c333c815d9bc2ef379771",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "restart previous listener",
+      "safety_scope": "one port",
+      "status": "rolled_back",
+      "target": "asset:ops-mon-01",
+      "timeout_s": 60,
+      "title": "Close unapproved network listener",
+      "verification": [
+        {
+          "control": "END-04",
+          "target": "asset:ops-mon-01"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-11"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "HR",
+      "dry_run": [
+        {
+          "after": "v6",
+          "before": "v7",
+          "desc": "restore hr-app-01 configuration v7 -> v6",
+          "op": "set",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 17,
+      "impact": "service reload",
+      "params": {},
+      "plan_hash": "7ce1e069ac9c5080c8a57ebdbf171aa181733e4fc6862a3e340b3256348aab42",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "re-apply previous configuration version",
+      "safety_scope": "one service configuration",
+      "status": "completed",
+      "target": "asset:hr-app-01",
+      "timeout_s": 60,
+      "title": "Restore versioned application configuration",
+      "verification": [
+        {
+          "control": "OPS-05",
+          "target": "asset:hr-app-01"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-15"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": null,
+      "dry_run": [
+        {
+          "after": "(live/db action)",
+          "before": "5EB76EDF9594EDBF8D2320D306E0800DF4271B29",
+          "desc": "issue 90-day certificate from lab root via OpenSSL",
+          "op": "live",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 16,
+      "impact": "service reload",
+      "params": {},
+      "plan_hash": "517fcb87be6d2641279e780fb4701396814beff18e66d94a644ebac6f80716fd",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "re-install previous certificate",
+      "safety_scope": "one certificate",
+      "status": "completed",
+      "target": "cert:LIVE-demo-app",
+      "timeout_s": 60,
+      "title": "Renew expiring certificate and verify trust",
+      "verification": [
+        {
+          "control": "SEC-05",
+          "target": "cert:LIVE-demo-app"
+        },
+        {
+          "control": "SEC-06",
+          "target": "cert:LIVE-demo-app"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-14"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": null,
+      "dry_run": [
+        {
+          "after": "2027-03-01T12:00:00Z",
+          "before": "2026-12-07T12:00:00Z",
+          "desc": "renew api-gw-01.lab.internal for 90 days",
+          "op": "set",
+          "seq": 1
+        },
+        {
+          "after": "2001",
+          "before": "1001",
+          "desc": "record new serial",
+          "op": "set",
+          "seq": 2
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 15,
+      "impact": "service reload",
+      "params": {},
+      "plan_hash": "e5655d4f3ee5bb5517044b07a116b99b0306d657ca98a6ff650ca35cedd35d76",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "re-install previous certificate",
+      "safety_scope": "one certificate",
+      "status": "completed",
+      "target": "cert:CERT-API",
+      "timeout_s": 60,
+      "title": "Renew expiring certificate and verify trust",
+      "verification": [
+        {
+          "control": "SEC-05",
+          "target": "cert:CERT-API"
+        },
+        {
+          "control": "SEC-06",
+          "target": "cert:CERT-API"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-14"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Engineering",
+      "dry_run": [
+        {
+          "after": "(live/db action)",
+          "before": 1,
+          "desc": "generate version 2 in vault simulator",
+          "op": "live",
+          "seq": 1
+        },
+        {
+          "after": 2,
+          "before": 1,
+          "desc": "activate version 2",
+          "op": "set",
+          "seq": 2
+        },
+        {
+          "after": {
+            "api-gw-01": 2
+          },
+          "before": {
+            "api-gw-01": 1
+          },
+          "desc": "update dependent consumers",
+          "op": "set",
+          "seq": 3
+        },
+        {
+          "after": "2027-03-01T12:00:00Z",
+          "before": "2027-01-10T12:00:00Z",
+          "desc": "set next rotation due date",
+          "op": "set",
+          "seq": 4
+        },
+        {
+          "after": [
+            "api-gw-01"
+          ],
+          "before": [
+            "api-gw-01",
+            "eng-build-01"
+          ],
+          "desc": "restrict policy to approved accessors",
+          "op": "set",
+          "seq": 5
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 14,
+      "impact": "consumers reload credentials",
+      "params": {},
+      "plan_hash": "56bc118eca2c3b001d2d221a999a5f946d3d2b9f75776c0efe8a96f238f32dee",
+      "requested_by": "olu.operator",
+      "reversible": false,
+      "risk": "high",
+      "rollback_strategy": "irreversible: previous value is retired; failures escalate",
+      "safety_scope": "one secret and its consumers",
+      "status": "completed",
+      "target": "secret:SEC-APIKEY",
+      "timeout_s": 60,
+      "title": "Rotate lab service secret with consumer verification",
+      "verification": [
+        {
+          "control": "SEC-03",
+          "target": "secret:SEC-APIKEY"
+        },
+        {
+          "control": "SEC-02",
+          "target": "secret:SEC-APIKEY"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-13"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Finance",
+      "dry_run": [
+        {
+          "after": "(live/db action)",
+          "before": 3,
+          "desc": "generate version 4 in vault simulator",
+          "op": "live",
+          "seq": 1
+        },
+        {
+          "after": 4,
+          "before": 3,
+          "desc": "activate version 4",
+          "op": "set",
+          "seq": 2
+        },
+        {
+          "after": {
+            "fin-app-01": 4
+          },
+          "before": {
+            "fin-app-01": 3
+          },
+          "desc": "update dependent consumers",
+          "op": "set",
+          "seq": 3
+        },
+        {
+          "after": "2027-03-01T12:00:00Z",
+          "before": "2026-11-22T12:00:00Z",
+          "desc": "set next rotation due date",
+          "op": "set",
+          "seq": 4
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 13,
+      "impact": "consumers reload credentials",
+      "params": {},
+      "plan_hash": "693e105703f18893e8649e1d59accf6cf646baae7ddcce58e73201806725672a",
+      "requested_by": "olu.operator",
+      "reversible": false,
+      "risk": "high",
+      "rollback_strategy": "irreversible: previous value is retired; failures escalate",
+      "safety_scope": "one secret and its consumers",
+      "status": "completed",
+      "target": "secret:SEC-DBCRED",
+      "timeout_s": 60,
+      "title": "Rotate lab service secret with consumer verification",
+      "verification": [
+        {
+          "control": "SEC-03",
+          "target": "secret:SEC-DBCRED"
+        },
+        {
+          "control": "SEC-02",
+          "target": "secret:SEC-DBCRED"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-13"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "IT-Security",
+      "dry_run": [
+        {
+          "after": "(live/db action)",
+          "before": "0644",
+          "desc": "chmod 0600 lab-fs/secrets.conf",
+          "op": "live",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 12,
+      "impact": "none expected",
+      "params": {},
+      "plan_hash": "d0f414674fdc11f4bdf9de8656e3e5fd15b9b09d5957739c4818e7e787535a36",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "low",
+      "rollback_strategy": "restore previous modes",
+      "safety_scope": "designated lab files",
+      "status": "completed",
+      "target": "asset:sf-labfs-live",
+      "timeout_s": 60,
+      "title": "Restore approved file permissions",
+      "verification": [
+        {
+          "control": "END-08",
+          "target": "asset:sf-labfs-live"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-12"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Engineering",
+      "dry_run": [
+        {
+          "after": [
+            22,
+            8080
+          ],
+          "before": [
+            22,
+            8080,
+            6379
+          ],
+          "desc": "stop service on port 6379 of eng-build-01",
+          "op": "set",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 11,
+      "impact": "service on port stops",
+      "params": {
+        "port": 6379
+      },
+      "plan_hash": "e14d8a9861750f781fee590f4f36dda99e925fd9b416547246c2809a0e8f7ddf",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "restart previous listener",
+      "safety_scope": "one port",
+      "status": "completed",
+      "target": "asset:eng-build-01",
+      "timeout_s": 60,
+      "title": "Close unapproved network listener",
+      "verification": [
+        {
+          "control": "END-04",
+          "target": "asset:eng-build-01"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-11"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Finance",
+      "dry_run": [
+        {
+          "after": "3.0.13",
+          "before": "3.0.2",
+          "desc": "upgrade openssl 3.0.2 -> 3.0.13 on fin-app-01",
+          "op": "set",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 10,
+      "impact": "service restart",
+      "params": {
+        "package": "openssl"
+      },
+      "plan_hash": "5ff47bb9eb91520f5664d59297af578b59ca59c1d366ca3869d4960c3db2137c",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "downgrade to previous version",
+      "safety_scope": "one package on a lab asset",
+      "status": "completed",
+      "target": "asset:fin-app-01",
+      "timeout_s": 60,
+      "title": "Remediate outdated package",
+      "verification": [
+        {
+          "control": "END-03",
+          "target": "asset:fin-app-01"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-10"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Engineering",
+      "dry_run": [
+        {
+          "after": true,
+          "before": true,
+          "desc": "restart monitoring agent on eng-ws-02",
+          "op": "set",
+          "seq": 1
+        },
+        {
+          "after": "2026-12-01T12:00:00Z",
+          "before": "2026-12-01T05:10:00Z",
+          "desc": "record fresh heartbeat",
+          "op": "set",
+          "seq": 2
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 9,
+      "impact": "none (monitoring restored)",
+      "params": {
+        "_preapproved_low_risk": true
+      },
+      "plan_hash": "7f9fd9e1affcd2c82d57c22f33675db5a3fd8f1cc85edaea03eaa4248b7ea347",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "low",
+      "rollback_strategy": "stop agent (restore prior state)",
+      "safety_scope": "one agent",
+      "status": "completed",
+      "target": "asset:eng-ws-02",
+      "timeout_s": 60,
+      "title": "Restore stopped monitoring agent",
+      "verification": [
+        {
+          "control": "END-02",
+          "target": "asset:eng-ws-02"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-09"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": null,
+      "dry_run": [
+        {
+          "after": [
+            {
+              "action": "allow",
+              "dst": "app",
+              "id": "R-010",
+              "port": 443,
+              "src": "user"
+            },
+            {
+              "action": "allow",
+              "dst": "app",
+              "id": "R-011",
+              "port": 8443,
+              "src": "user"
+            },
+            {
+              "action": "allow",
+              "dst": "db",
+              "id": "R-020",
+              "port": 5432,
+              "src": "app"
+            },
+            {
+              "action": "allow",
+              "dst": "*",
+              "id": "R-030",
+              "port": 22,
+              "src": "mgmt"
+            },
+            {
+              "action": "allow",
+              "dst": "*",
+              "id": "R-031",
+              "port": 3389,
+              "src": "mgmt"
+            },
+            {
+              "action": "allow",
+              "dst": "mgmt",
+              "id": "R-032",
+              "port": 443,
+              "src": "mgmt"
+            },
+            {
+              "action": "allow",
+              "dst": "app",
+              "id": "R-040",
+              "port": 443,
+              "src": "vpn"
+            },
+            {
+              "action": "allow",
+              "dst": "app",
+              "id": "R-050",
+              "port": "*",
+              "src": "assessment"
+            },
+            {
+              "action": "allow",
+              "dst": "db",
+              "id": "R-051",
+              "port": 5432,
+              "src": "assessment"
+            },
+            {
+              "action": "allow",
+              "dst": "internet",
+              "id": "R-060",
+              "port": 443,
+              "src": "app"
+            }
+          ],
+          "before": [
+            {
+              "action": "allow",
+              "dst": "app",
+              "id": "R-010",
+              "port": 443,
+              "src": "user"
+            },
+            {
+              "action": "allow",
+              "dst": "app",
+              "id": "R-011",
+              "port": 8443,
+              "src": "user"
+            },
+            {
+              "action": "allow",
+              "dst": "db",
+              "id": "R-020",
+              "port": 5432,
+              "src": "app"
+            },
+            {
+              "action": "allow",
+              "dst": "*",
+              "id": "R-030",
+              "port": 22,
+              "src": "mgmt"
+            },
+            {
+              "action": "allow",
+              "dst": "*",
+              "id": "R-031",
+              "port": 3389,
+              "src": "mgmt"
+            },
+            {
+              "action": "allow",
+              "dst": "mgmt",
+              "id": "R-032",
+              "port": 443,
+              "src": "mgmt"
+            },
+            {
+              "action": "allow",
+              "dst": "app",
+              "id": "R-040",
+              "port": 443,
+              "src": "vpn"
+            },
+            {
+              "action": "allow",
+              "dst": "app",
+              "id": "R-050",
+              "port": "*",
+              "src": "assessment"
+            },
+            {
+              "action": "allow",
+              "dst": "db",
+              "id": "R-051",
+              "port": 5432,
+              "src": "assessment"
+            },
+            {
+              "action": "allow",
+              "dst": "internet",
+              "id": "R-060",
+              "port": 443,
+              "src": "app"
+            },
+            {
+              "action": "allow",
+              "comment": "temp debug",
+              "dst": "db",
+              "id": "R-900",
+              "port": 5432,
+              "src": "user"
+            }
+          ],
+          "desc": "restore approved ruleset v4",
+          "op": "set",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 8,
+      "impact": "removes unapproved paths",
+      "params": {},
+      "plan_hash": "1ef3be57b57d6be381cec36b6f224a9bc26be45a3c555e12c2f3cc64eb438054",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "high",
+      "rollback_strategy": "re-apply previous running ruleset",
+      "safety_scope": "lab zone ruleset only (never host firewall)",
+      "status": "completed",
+      "target": "env:network",
+      "timeout_s": 60,
+      "title": "Restore approved firewall policy",
+      "verification": [
+        {
+          "control": "NET-01",
+          "target": "env:network"
+        },
+        {
+          "control": "NET-03",
+          "target": "env:network"
+        },
+        {
+          "control": "NET-08",
+          "target": "env:network"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-06"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Engineering",
+      "dry_run": [
+        {
+          "after": [
+            "10.66.20.0/24"
+          ],
+          "before": [
+            "10.66.20.0/24",
+            "10.66.30.0/24"
+          ],
+          "desc": "narrow VPN-002 AllowedIPs to approved scope",
+          "op": "set",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 7,
+      "impact": "peer loses tunnel access",
+      "params": {},
+      "plan_hash": "7e3a1bbe08d40e4a710bc5de2edd2aeed76fbc12a41edb0afb428046f9754273",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "restore previous peer configuration",
+      "safety_scope": "one peer",
+      "status": "completed",
+      "target": "vpn:VPN-002",
+      "timeout_s": 60,
+      "title": "Remove expired or out-of-scope VPN peer",
+      "verification": [
+        {
+          "control": "NET-07",
+          "target": "vpn:VPN-002"
+        },
+        {
+          "control": "NET-06",
+          "target": "vpn:VPN-002"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-05"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Engineering",
+      "dry_run": [
+        {
+          "after": false,
+          "before": true,
+          "desc": "remove peer VPN-003 from gateway",
+          "op": "set",
+          "seq": 1
+        },
+        {
+          "after": true,
+          "before": false,
+          "desc": "mark VPN-003 revoked",
+          "op": "set",
+          "seq": 2
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 6,
+      "impact": "peer loses tunnel access",
+      "params": {},
+      "plan_hash": "d9d66d4aea980c399d491fb3f823288c04536984f103f6ae901dd3f42fd83cf0",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "restore previous peer configuration",
+      "safety_scope": "one peer",
+      "status": "completed",
+      "target": "vpn:VPN-003",
+      "timeout_s": 60,
+      "title": "Remove expired or out-of-scope VPN peer",
+      "verification": [
+        {
+          "control": "NET-07",
+          "target": "vpn:VPN-003"
+        },
+        {
+          "control": "NET-06",
+          "target": "vpn:VPN-003"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-05"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "IT-Security",
+      "dry_run": [
+        {
+          "after": [
+            "it_admin",
+            "helpdesk_sam"
+          ],
+          "before": [
+            "it_admin",
+            "helpdesk_sam",
+            "eng_mallory"
+          ],
+          "desc": "remove eng_mallory from local administrators on it-ws-01",
+          "op": "set",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 5,
+      "impact": "member loses privileged rights",
+      "params": {
+        "member": "eng_mallory"
+      },
+      "plan_hash": "40bdfdad091d9482c933ab294fd70ab2875d6ffe03078077aa8a906d6535aa78",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "re-add membership",
+      "safety_scope": "one membership",
+      "status": "completed",
+      "target": "asset:it-ws-01",
+      "timeout_s": 60,
+      "title": "Remove unauthorized privileged membership",
+      "verification": [
+        {
+          "control": "END-06",
+          "target": "asset:it-ws-01"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-03"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Engineering",
+      "dry_run": [
+        {
+          "after": [
+            "eng-users"
+          ],
+          "before": [
+            "eng-users",
+            "domain-admins"
+          ],
+          "desc": "remove eng_mallory from domain-admins",
+          "op": "set",
+          "seq": 1
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 4,
+      "impact": "member loses privileged rights",
+      "params": {
+        "group": "domain-admins"
+      },
+      "plan_hash": "187936b4ac0d2837026c79695a7cfceb2e56c7271094b72ea1ce20127f741293",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "re-add membership",
+      "safety_scope": "one membership",
+      "status": "completed",
+      "target": "identity:eng_mallory",
+      "timeout_s": 60,
+      "title": "Remove unauthorized privileged membership",
+      "verification": [
+        {
+          "control": "IAM-04",
+          "target": "identity:eng_mallory"
+        },
+        {
+          "control": "IAM-08",
+          "target": "env:idp"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-03"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Operations",
+      "dry_run": [
+        {
+          "after": false,
+          "before": true,
+          "desc": "disable old_jdoe",
+          "op": "set",
+          "seq": 1
+        },
+        {
+          "after": 0,
+          "before": 0,
+          "desc": "terminate 0 session(s) of old_jdoe",
+          "op": "set",
+          "seq": 2
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 3,
+      "impact": "user loses access; sessions terminated",
+      "params": {},
+      "plan_hash": "a076a50c02e3e63e6c8dd63bdc4b73077f10c2b5510bafab08cff985d19d6e91",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "re-enable identity (sessions are not restored)",
+      "safety_scope": "one lab identity",
+      "status": "completed",
+      "target": "identity:old_jdoe",
+      "timeout_s": 60,
+      "title": "Disable unauthorized or dormant identity",
+      "verification": [
+        {
+          "control": "IAM-01",
+          "target": "identity:old_jdoe"
+        },
+        {
+          "control": "IAM-06",
+          "target": "identity:old_jdoe"
+        },
+        {
+          "control": "IAM-02",
+          "target": "identity:old_jdoe"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-02"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Engineering",
+      "dry_run": [
+        {
+          "after": false,
+          "before": true,
+          "desc": "disable tmp_contractor",
+          "op": "set",
+          "seq": 1
+        },
+        {
+          "after": 0,
+          "before": 1,
+          "desc": "terminate 1 session(s) of tmp_contractor",
+          "op": "set",
+          "seq": 2
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 2,
+      "impact": "user loses access; sessions terminated",
+      "params": {},
+      "plan_hash": "c16f2c7c7444ccd1e37c23f95f1e04d79d41444c30c01539147839c054e174e2",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "medium",
+      "rollback_strategy": "re-enable identity (sessions are not restored)",
+      "safety_scope": "one lab identity",
+      "status": "completed",
+      "target": "identity:tmp_contractor",
+      "timeout_s": 60,
+      "title": "Disable unauthorized or dormant identity",
+      "verification": [
+        {
+          "control": "IAM-01",
+          "target": "identity:tmp_contractor"
+        },
+        {
+          "control": "IAM-06",
+          "target": "identity:tmp_contractor"
+        },
+        {
+          "control": "IAM-02",
+          "target": "identity:tmp_contractor"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-02"
+    },
+    {
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Operations",
+      "dry_run": [
+        {
+          "after": "t.nakamura",
+          "before": null,
+          "desc": "set environment owner of ops-ws-01 to t.nakamura",
+          "op": "set",
+          "seq": 1
+        },
+        {
+          "after": "(live/db action)",
+          "before": null,
+          "desc": "set inventory owner of ops-ws-01 to t.nakamura",
+          "op": "db",
+          "seq": 2
+        }
+      ],
+      "expires_at": "2026-12-03T12:00:00Z",
+      "id": 1,
+      "impact": "ownership metadata only",
+      "params": {
+        "owner": "t.nakamura"
+      },
+      "plan_hash": "3e15e83cb2b8bdc488f9195b7167c9f9ba9a8adacf54e495b354b3eb7a65af6c",
+      "requested_by": "olu.operator",
+      "reversible": true,
+      "risk": "low",
+      "rollback_strategy": "restore previous owner value",
+      "safety_scope": "single inventory record",
+      "status": "completed",
+      "target": "asset:ops-ws-01",
+      "timeout_s": 60,
+      "title": "Reconcile unowned asset with approved owner",
+      "verification": [
+        {
+          "control": "INV-01",
+          "target": "asset:ops-ws-01"
+        }
+      ],
+      "version": 1,
+      "workflow": "WF-01"
+    }
+  ]
+}

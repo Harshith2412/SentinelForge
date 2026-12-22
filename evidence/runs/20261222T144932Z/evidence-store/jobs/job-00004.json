@@ -1,0 +1,110 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "187936b4ac0d2837026c79695a7cfceb2e56c7271094b72ea1ce20127f741293",
+      "version": 1
+    }
+  ],
+  "job": 4,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "Engineering",
+    "dry_run": [
+      {
+        "after": [
+          "eng-users"
+        ],
+        "before": [
+          "eng-users",
+          "domain-admins"
+        ],
+        "desc": "remove eng_mallory from domain-admins",
+        "op": "set",
+        "seq": 1
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 4,
+    "impact": "member loses privileged rights",
+    "params": {
+      "group": "domain-admins"
+    },
+    "plan_hash": "187936b4ac0d2837026c79695a7cfceb2e56c7271094b72ea1ce20127f741293",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "medium",
+    "rollback_strategy": "re-add membership",
+    "safety_scope": "one membership",
+    "status": "completed",
+    "target": "identity:eng_mallory",
+    "timeout_s": 60,
+    "title": "Remove unauthorized privileged membership",
+    "verification": [
+      {
+        "control": "IAM-04",
+        "target": "identity:eng_mallory"
+      },
+      {
+        "control": "IAM-08",
+        "target": "env:idp"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-03"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 4,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "remove eng_mallory from domain-admins",
+        "result": {
+          "path": [
+            "identities",
+            "eng_mallory",
+            "groups"
+          ]
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 5,
+        "checks": [
+          {
+            "control": "IAM-04",
+            "evaluation_id": 722,
+            "reason": "membership matches baseline",
+            "status": "pass",
+            "target": "identity:eng_mallory"
+          },
+          {
+            "control": "IAM-08",
+            "evaluation_id": 723,
+            "reason": "administrator membership matches approved list",
+            "status": "pass",
+            "target": "env:idp"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# STATUS: deployable-not-run (ansible not installed in build environment). Run with --check --diff first.
+- name: SentinelForge lab baseline (maps to END-03/04/05/07/08)
+  hosts: lab_linux
+  become: true
+  vars:
+    sf_approved_listeners: [22, 8080]
+    sf_sensitive_files: {"/etc/sentinel/app.conf": "0640"}
+  tasks:
+    - name: Required packages present (END-03)
+      ansible.builtin.package: {name: [auditd, openssl], state: present}
+    - name: Host auditing enabled (END-07)
+      ansible.builtin.service: {name: auditd, state: started, enabled: true}
+    - name: SSH password authentication disabled (END-05)
+      ansible.builtin.lineinfile: {path: /etc/ssh/sshd_config, regexp: '^#?PasswordAuthentication', line: 'PasswordAuthentication no', validate: 'sshd -t -f %s'}
+      notify: restart sshd
+    - name: SSH root login disabled (END-05)
+      ansible.builtin.lineinfile: {path: /etc/ssh/sshd_config, regexp: '^#?PermitRootLogin', line: 'PermitRootLogin no', validate: 'sshd -t -f %s'}
+      notify: restart sshd
+    - name: Sensitive file modes (END-08)
+      ansible.builtin.file: {path: "{{ item.key }}", mode: "{{ item.value }}"}
+      loop: "{{ sf_sensitive_files | dict2items }}"
+    - name: Collect listening ports (END-04 observation)
+      ansible.builtin.command: ss -Htln
+      register: sf_listeners
+      changed_when: false
+    - name: Report postcondition
+      ansible.builtin.debug: {msg: "{{ sf_listeners.stdout_lines }}"}
+  handlers:
+    - name: restart sshd
+      ansible.builtin.service: {name: sshd, state: restarted}

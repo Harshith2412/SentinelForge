@@ -1,0 +1,101 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "e14d8a9861750f781fee590f4f36dda99e925fd9b416547246c2809a0e8f7ddf",
+      "version": 1
+    }
+  ],
+  "job": 11,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "Engineering",
+    "dry_run": [
+      {
+        "after": [
+          22,
+          8080
+        ],
+        "before": [
+          22,
+          8080,
+          6379
+        ],
+        "desc": "stop service on port 6379 of eng-build-01",
+        "op": "set",
+        "seq": 1
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 11,
+    "impact": "service on port stops",
+    "params": {
+      "port": 6379
+    },
+    "plan_hash": "e14d8a9861750f781fee590f4f36dda99e925fd9b416547246c2809a0e8f7ddf",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "medium",
+    "rollback_strategy": "restart previous listener",
+    "safety_scope": "one port",
+    "status": "completed",
+    "target": "asset:eng-build-01",
+    "timeout_s": 60,
+    "title": "Close unapproved network listener",
+    "verification": [
+      {
+        "control": "END-04",
+        "target": "asset:eng-build-01"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-11"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 11,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "stop service on port 6379 of eng-build-01",
+        "result": {
+          "path": [
+            "assets",
+            "eng-build-01",
+            "listeners"
+          ]
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 12,
+        "checks": [
+          {
+            "control": "END-04",
+            "evaluation_id": 734,
+            "reason": "listeners match baseline",
+            "status": "pass",
+            "target": "asset:eng-build-01"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

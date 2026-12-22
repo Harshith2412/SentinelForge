@@ -1,0 +1,1639 @@
+[
+  {
+    "api_calls": [
+      "GET /api/v1/assets?limit=500 as sf.admin",
+      "POST /api/v1/inventory/import as sf.admin",
+      "POST /api/v1/inventory/import as sf.admin",
+      "GET /api/v1/assets?limit=500 as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=INV-02&target=env:inventory as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.403,
+    "error": null,
+    "expected": "Re-ingestion updates existing records; no duplicates",
+    "id": "S01",
+    "observed": {
+      "after": 24,
+      "before": 24,
+      "checks": [
+        {
+          "check": "asset count unchanged after two re-imports",
+          "ok": true
+        },
+        {
+          "check": "no records created",
+          "ok": true
+        },
+        {
+          "check": "matched by external_id and merged sources",
+          "ok": true
+        },
+        {
+          "check": "INV-02 pass (no duplicates)",
+          "ok": true
+        }
+      ],
+      "fin-db-01.sources": [
+        "sim-discovery",
+        "netbox"
+      ],
+      "netbox": {
+        "created": 0,
+        "duplicates_merged": 0,
+        "last_asset_id": "AST-0024",
+        "rejected": [],
+        "source": "netbox",
+        "updated": 3
+      },
+      "rediscovery": {
+        "created": 0,
+        "duplicates_merged": 0,
+        "last_asset_id": "AST-0024",
+        "rejected": [],
+        "source": "sim-discovery",
+        "updated": 24
+      }
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Duplicate inventory ingestion reconciles the same asset"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/sim/inject as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=INV-01&target=asset:ops-ws-01 as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=INV-01&target=asset:shadow-ws-99 as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=INV-01&target=asset:ops-ws-01 as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.553,
+    "error": null,
+    "expected": "INV-01 fails for unowned assets; WF-01 restores ownership",
+    "id": "S02",
+    "observed": {
+      "after": "pass",
+      "checks": [
+        {
+          "check": "both unowned assets detected",
+          "ok": true
+        },
+        {
+          "check": "owner reconciled and independently verified",
+          "ok": true
+        }
+      ],
+      "job": "succeeded",
+      "ops-ws-01": "fail",
+      "shadow-ws-99": "fail"
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Unowned asset detected and reconciled"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=IAM-01&target=identity:tmp_contractor as sf.admin",
+      "GET /api/v1/findings?asset=identity:tmp_contractor&limit=1000 as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "GET /api/v1/findings/1 as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.591,
+    "error": null,
+    "expected": "Unapproved enabled identity is detected, disabled after approval, finding closed with verification",
+    "id": "S03",
+    "observed": {
+      "before": "fail",
+      "checks": [
+        {
+          "check": "IAM-01 detects unapproved identity",
+          "ok": true
+        },
+        {
+          "check": "disable workflow succeeded",
+          "ok": true
+        },
+        {
+          "check": "finding closed only via independent reassessment",
+          "ok": true
+        }
+      ],
+      "finding_after": "closed",
+      "job": "succeeded",
+      "verification_ref": "eval:21"
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Unauthorized user detected and disabled"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=IAM-08&target=env:idp as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=IAM-08&target=env:idp as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=IAM-04&target=identity:eng_mallory as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.53,
+    "error": null,
+    "expected": "Unauthorized domain-admins membership removed and verified",
+    "id": "S04",
+    "observed": {
+      "after": "pass",
+      "before": "fail",
+      "checks": [
+        {
+          "check": "drift detected and corrected",
+          "ok": true
+        }
+      ],
+      "iam04_after": "pass",
+      "job": "succeeded"
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Privilege drift detected and corrected"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=IAM-05&target=grant:GR-004 as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/incidents as fin.analyst",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.674,
+    "error": null,
+    "expected": "Expired privileged grant flagged; revocation requires incident and is verified",
+    "id": "S05",
+    "observed": {
+      "before": "fail",
+      "checks": [
+        {
+          "check": "expired grant fails IAM-05",
+          "ok": true
+        },
+        {
+          "check": "revocation refused without incident reference",
+          "ok": true
+        },
+        {
+          "check": "grant revoked; absence verified from fresh state",
+          "ok": true
+        }
+      ],
+      "job": "succeeded",
+      "plan_without_incident": 422,
+      "verification": {
+        "assessment_run": 3,
+        "checks": [
+          {
+            "control": "IAM-05",
+            "evaluation_id": null,
+            "reason": "target object no longer exists in fresh environment state (removed)",
+            "status": "absent",
+            "target": "grant:GR-004"
+          }
+        ],
+        "ok": true
+      }
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Expired privileged access grant rejected and revoked"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=IAM-06&target=identity:old_jdoe as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=IAM-06&target=identity:e.vance as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.393,
+    "error": null,
+    "expected": "Dormant account (>90 days) reported; active accounts pass",
+    "id": "S06",
+    "observed": {
+      "checks": [
+        {
+          "check": "140-day dormancy reported",
+          "ok": true
+        },
+        {
+          "check": "active user not flagged",
+          "ok": true
+        }
+      ],
+      "e.vance": "pass",
+      "old_jdoe": "fail",
+      "reason": "dormant for 140 days (> 90)"
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Dormant identity reported"
+  },
+  {
+    "api_calls": [
+      "GET /api/v1/assets as svc.collector"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.37,
+    "error": null,
+    "expected": "Every malformed/expired/misdirected token is refused; disabled user gets no token",
+    "id": "S07",
+    "observed": {
+      "alg_none": 401,
+      "checks": [
+        {
+          "check": "all invalid tokens rejected with 401",
+          "ok": true
+        },
+        {
+          "check": "disabled identity cannot obtain a session",
+          "ok": true
+        },
+        {
+          "check": "service identity limited to its scope",
+          "ok": true
+        }
+      ],
+      "disabled_user_token": "[REDACTED]",
+      "expired": 401,
+      "hs256_confusion": 401,
+      "missing": 401,
+      "service_reading_assets": 403,
+      "tampered": 401,
+      "wrong_audience": 401,
+      "wrong_issuer": 401
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Invalid, expired or wrongly scoped token denied"
+  },
+  {
+    "api_calls": [
+      "GET /api/v1/assets/eng-build-01 as fin.analyst",
+      "GET /api/v1/assets/fin-db-01 as fin.analyst",
+      "GET /api/v1/assets as fin.analyst",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=APP-02&target=asset:demo-app-live as sf.admin"
+    ],
+    "classification": "SIMULATED+LIVE_LOCAL",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.441,
+    "error": null,
+    "expected": "Control plane and demo app both enforce department scope",
+    "id": "S08",
+    "observed": {
+      "checks": [
+        {
+          "check": "object scope enforced (404, no enumeration)",
+          "ok": true
+        },
+        {
+          "check": "list filtered to Finance department",
+          "ok": true
+        },
+        {
+          "check": "live demo app denies cross-department read (403)",
+          "ok": true
+        }
+      ],
+      "demo_app_probe": {
+        "control": "APP-02",
+        "department": "Engineering",
+        "evidence_hash": "4cd6fd7379c18069e3d3480cad86bb228afc0f613c6808e48baef364605e9c36",
+        "id": 1,
+        "observed": {
+          "probe": {
+            "cross_dept": 403,
+            "own_dept": 200
+          },
+          "transport": "asgi-inprocess"
+        },
+        "observed_at": "2026-12-22T14:49:45Z",
+        "reason": "probe dept_isolation=ok",
+        "source": "LIVE_LOCAL",
+        "status": "pass",
+        "target": "asset:demo-app-live"
+      },
+      "fin_asset_count": 3,
+      "fin_get_eng_asset": 404,
+      "fin_get_fin_asset": 200
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Cross-department API access denied"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as olu.operator",
+      "POST /api/v1/plans/1/approve as fin.analyst",
+      "POST /api/v1/plans/1/approve as audrey.auditor",
+      "POST /api/v1/plans/1/approve as sf.admin",
+      "POST /api/v1/plans/1/approve as ben.approver",
+      "POST /api/v1/plans/1/approve as amara.approver"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.467,
+    "error": null,
+    "expected": "Only an in-scope approver who is not the requester can approve",
+    "id": "S09",
+    "observed": {
+      "amara.approver": 200,
+      "audrey.auditor": 403,
+      "ben.approver": 403,
+      "checks": [
+        {
+          "check": "non-approver roles refused",
+          "ok": true
+        },
+        {
+          "check": "approver outside department scope refused",
+          "ok": true
+        },
+        {
+          "check": "authorized approver accepted",
+          "ok": true
+        }
+      ],
+      "fin.analyst": 403,
+      "olu.operator": 403,
+      "sf.admin": 403
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Non-approver cannot approve a change"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/execute as olu.operator",
+      "POST /api/v1/plans/1/approve as olu.operator",
+      "POST /api/v1/worker/run-once as olu.operator",
+      "GET /api/v1/assets/eng-build-01 as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.387,
+    "error": null,
+    "expected": "Execution requires a valid approval; nothing is queued or changed",
+    "id": "S10",
+    "observed": {
+      "checks": [
+        {
+          "check": "direct execution and self-approval refused",
+          "ok": true
+        },
+        {
+          "check": "no change applied",
+          "ok": true
+        }
+      ],
+      "execute_unapproved": 403,
+      "listener_still_present": true,
+      "self_approve": 403,
+      "worker_run": {
+        "processed": []
+      }
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Operator cannot bypass approval through direct API"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "PATCH /api/v1/plans/1 as olu.operator",
+      "POST /api/v1/plans/1/execute as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/2/approve as amara.approver",
+      "POST /api/v1/sim/inject as sf.admin",
+      "POST /api/v1/plans/2/execute?wait=true as olu.operator",
+      "GET /api/v1/plans/2 as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.435,
+    "error": null,
+    "expected": "Approvals bind to exact plan hash/version and environment before-state",
+    "id": "S11",
+    "observed": {
+      "approve_with_stale_hash": 409,
+      "checks": [
+        {
+          "check": "revision creates new hash and requires approval",
+          "ok": true
+        },
+        {
+          "check": "old approval and stale hash refused",
+          "ok": true
+        },
+        {
+          "check": "environment drift supersedes approved plan",
+          "ok": true
+        }
+      ],
+      "execute_after_revise": 403,
+      "hash_changed": true,
+      "plan_status": "superseded",
+      "stale_environment_job": "failed",
+      "stale_reason": "environment changed since plan was approved; plan superseded",
+      "status_after_revise": "pending_approval"
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Approval invalidated by changed plan or changed environment"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/findings/import as fin.analyst",
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=NET-01&target=env:network as sf.admin",
+      "POST /api/v1/sim/inject as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=NET-02&target=env:network as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "GET /api/v1/alerts as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=NET-01&target=env:network as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=NET-02&target=env:network as sf.admin"
+    ],
+    "classification": "SIMULATED+CONTRACT_TESTED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.668,
+    "error": null,
+    "expected": "Unapproved user->db and user->mgmt paths detected (policy + IDS fixture) and removed",
+    "id": "S12",
+    "observed": {
+      "checks": [
+        {
+          "check": "IDS fixture alert for user->db flow raised",
+          "ok": true
+        },
+        {
+          "check": "unauthorized paths detected",
+          "ok": true
+        },
+        {
+          "check": "default-deny policy restored",
+          "ok": true
+        }
+      ],
+      "ids_alerts": [
+        "ids_high_severity"
+      ],
+      "ids_events": 3,
+      "ids_rejected": 2,
+      "job": "succeeded",
+      "net01_after": "pass",
+      "net01_before": "fail",
+      "net02_after": "pass",
+      "net02_after_injection": "fail"
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Network policy blocks unauthorized test connectivity"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=NET-08&target=env:network as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=NET-08&target=env:network as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.494,
+    "error": null,
+    "expected": "Running ruleset converges to approved ruleset",
+    "id": "S13",
+    "observed": {
+      "after": "pass",
+      "before": "fail",
+      "checks": [
+        {
+          "check": "drift identified and restored to approved version",
+          "ok": true
+        }
+      ],
+      "diff": {
+        "added": [
+          [
+            "user",
+            "db",
+            "5432",
+            "allow"
+          ]
+        ],
+        "removed": []
+      },
+      "job": "succeeded"
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Network configuration drift restored"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=NET-07&target=vpn:VPN-003 as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=NET-06&target=vpn:VPN-002 as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/2/approve as amara.approver",
+      "POST /api/v1/plans/2/execute?wait=true as olu.operator",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=NET-07&target=vpn:VPN-003 as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=NET-06&target=vpn:VPN-002 as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.631,
+    "error": null,
+    "expected": "Expired peer removed; over-scoped peer narrowed (simulated WireGuard state)",
+    "id": "S14",
+    "observed": {
+      "VPN-002_after": "pass",
+      "VPN-002_before": "fail",
+      "VPN-003_after": "pass",
+      "VPN-003_before": "fail",
+      "checks": [
+        {
+          "check": "expired peer deactivated",
+          "ok": true
+        },
+        {
+          "check": "peer scope narrowed",
+          "ok": true
+        }
+      ],
+      "jobs": [
+        "succeeded",
+        "succeeded"
+      ]
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Revoked or out-of-scope VPN peer loses access"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/events/heartbeat-sweep as sf.admin",
+      "POST /api/v1/events/heartbeat-sweep as sf.admin",
+      "GET /api/v1/alerts as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.37,
+    "error": null,
+    "expected": "Stale heartbeat yields a single deduplicated alert",
+    "id": "S15",
+    "observed": {
+      "alerts": [
+        [
+          "endpoint:eng-ws-02:-:heartbeat.missing",
+          1,
+          21000.0
+        ]
+      ],
+      "checks": [
+        {
+          "check": "one alert for eng-ws-02",
+          "ok": true
+        },
+        {
+          "check": "repeat sweep deduplicated",
+          "ok": true
+        }
+      ],
+      "first_sweep": {
+        "generated": [
+          {
+            "alerts": [
+              1
+            ],
+            "asset": "eng-ws-02",
+            "duplicate": false,
+            "event": 1,
+            "out_of_order": false
+          }
+        ]
+      },
+      "second_sweep_duplicates": [
+        true
+      ]
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Missing endpoint heartbeat produces alert"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=END-10&target=asset:eng-ws-01 as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/2/approve as amara.approver",
+      "POST /api/v1/plans/2/execute?wait=true as olu.operator",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/3/approve as amara.approver",
+      "POST /api/v1/plans/3/execute?wait=true as olu.operator",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=END-10&target=asset:eng-ws-01 as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.738,
+    "error": null,
+    "expected": "Quarantine preserves management path; release requires healthy agent",
+    "id": "S16",
+    "observed": {
+      "END-10_after": "not_applicable",
+      "END-10_during": "pass",
+      "checks": [
+        {
+          "check": "quarantine with mgmt path verified, then released",
+          "ok": true
+        },
+        {
+          "check": "release refused while agent heartbeat is stale",
+          "ok": true
+        }
+      ],
+      "quarantine": "succeeded",
+      "release": "succeeded",
+      "release_error": "release prerequisite failed: agent heartbeat must be current",
+      "release_with_stale_agent": 422
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Test endpoint quarantine and release verified"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/findings/import as ana.eng",
+      "POST /api/v1/findings/import as ana.eng",
+      "POST /api/v1/findings/import as ana.eng",
+      "GET /api/v1/findings?limit=1000 as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=VUL-03&target=env:findings as sf.admin"
+    ],
+    "classification": "CONTRACT_TESTED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.472,
+    "error": null,
+    "expected": "Scanner fixtures normalized; duplicates merged across reports and tools",
+    "id": "S17",
+    "observed": {
+      "VUL-03": "pass",
+      "checks": [
+        {
+          "check": "repeat report updates existing findings",
+          "ok": true
+        },
+        {
+          "check": "Nuclei and OpenVAS results for the same CVE merged",
+          "ok": true
+        },
+        {
+          "check": "out-of-scope and malformed records rejected",
+          "ok": true
+        },
+        {
+          "check": "VUL-03 pass",
+          "ok": true
+        }
+      ],
+      "openssl_occurrences": [
+        3
+      ],
+      "openvas": {
+        "assets": [
+          "fin-app-01",
+          "sec-siem-01"
+        ],
+        "created": 1,
+        "rejected": [
+          {
+            "reason": "malformed result",
+            "result": 2
+          }
+        ],
+        "report_ref": "openvas-c235ac04869e",
+        "updated": 1
+      },
+      "scan1": {
+        "assets": [
+          "api-gw-01",
+          "eng-build-01",
+          "fin-app-01"
+        ],
+        "created": 3,
+        "rejected": [
+          {
+            "line": 4,
+            "reason": "host '203.0.113.10' not in lab inventory"
+          },
+          {
+            "line": 5,
+            "reason": "malformed: KeyError"
+          }
+        ],
+        "report_ref": "nuclei-1f641c02226b",
+        "updated": 0
+      },
+      "scan2": {
+        "assets": [
+          "eng-build-01",
+          "fin-app-01"
+        ],
+        "created": 0,
+        "rejected": [],
+        "report_ref": "nuclei-fe09f738f77f",
+        "updated": 2
+      },
+      "scanner_findings": 4
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Approved vulnerability report ingested and deduplicated"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/findings/import as ana.eng",
+      "GET /api/v1/findings?source=nuclei&limit=100 as sf.admin",
+      "POST /api/v1/findings/import as ana.eng",
+      "GET /api/v1/findings/1 as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=VUL-08&target=env:findings as sf.admin"
+    ],
+    "classification": "CONTRACT_TESTED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.417,
+    "error": null,
+    "expected": "No imputation; synthetic enrichment is labelled and traceable",
+    "id": "S18",
+    "observed": {
+      "VUL-08": "pass",
+      "after": {
+        "epss": 0.42,
+        "kev": true,
+        "provenance": {
+          "cvss": "nuclei:nuclei-1f641c02226b#sf-lab-openssl-version",
+          "epss": "fixture:exploit-attributes-SYNTHETIC.json (SYNTHETIC, NOT AUTHORITATIVE - not FIRST EPSS or CISA KEV data)#CVE-2099-0001",
+          "kev": "fixture:exploit-attributes-SYNTHETIC.json (SYNTHETIC, NOT AUTHORITATIVE - not FIRST EPSS or CISA KEV data)#CVE-2099-0001"
+        },
+        "score": 92.7
+      },
+      "before": {
+        "epss": null,
+        "kev": null,
+        "score": 69.3,
+        "unknown": [
+          "kev",
+          "epss"
+        ]
+      },
+      "checks": [
+        {
+          "check": "missing values stay unknown",
+          "ok": true
+        },
+        {
+          "check": "enriched values carry provenance labelled synthetic",
+          "ok": true
+        },
+        {
+          "check": "VUL-08 pass",
+          "ok": true
+        }
+      ]
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Missing exploitability data retained as unknown"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/findings/import as ana.eng",
+      "GET /api/v1/findings?source=nuclei as sf.admin",
+      "POST /api/v1/inventory/import as sf.admin",
+      "POST /api/v1/findings/import as ana.eng",
+      "GET /api/v1/findings/3 as sf.admin"
+    ],
+    "classification": "CONTRACT_TESTED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.393,
+    "error": null,
+    "expected": "Score recalculated with versioned components when NetBox criticality changes",
+    "id": "S19",
+    "observed": {
+      "checks": [
+        {
+          "check": "criticality weight follows authoritative inventory",
+          "ok": true
+        },
+        {
+          "check": "score decreases with lower criticality",
+          "ok": true
+        }
+      ],
+      "history": [
+        [
+          32.3,
+          "P3",
+          1.4
+        ],
+        [
+          18.5,
+          "P4",
+          0.8
+        ]
+      ]
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Risk priority changes with documented asset criticality"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/sim/advance as sf.admin",
+      "GET /api/v1/risk/sla-queue as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=VUL-05&target=env:findings as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=VUL-05&target=env:findings as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 1.337,
+    "error": null,
+    "expected": "Clock advance exposes SLA breaches; WF-18 escalates them",
+    "id": "S20",
+    "observed": {
+      "VUL-05_after": "pass",
+      "VUL-05_before": "fail",
+      "checks": [
+        {
+          "check": "overdue findings surfaced and unescalated state detected",
+          "ok": true
+        },
+        {
+          "check": "pre-approved low-risk escalation workflow",
+          "ok": true
+        }
+      ],
+      "job": "succeeded",
+      "overdue": 21,
+      "preapproved": true
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Overdue remediation appears in SLA queue and escalates"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "GET /api/v1/findings?asset=asset:eng-build-01&limit=1000 as sf.admin",
+      "POST /api/v1/sim/inject as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/findings/1 as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.494,
+    "error": null,
+    "expected": "Recurrence reopens the original finding rather than creating a new one",
+    "id": "S21",
+    "observed": {
+      "after_fix": "closed",
+      "after_recurrence": "reopened",
+      "checks": [
+        {
+          "check": "same fingerprint reopened",
+          "ok": true
+        }
+      ],
+      "history": [
+        "open",
+        "closed",
+        "reopened"
+      ],
+      "job": "succeeded"
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Finding reopens when failed verification recurs"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=SEC-05&target=cert:LIVE-demo-app as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "GET /api/v1/evaluations?control=SEC-05&target=cert:LIVE-demo-app as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=SEC-06&target=cert:LIVE-demo-app as sf.admin"
+    ],
+    "classification": "LIVE_LOCAL",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.689,
+    "error": null,
+    "expected": "Live OpenSSL lab certificate renewed and verified",
+    "id": "S22",
+    "observed": {
+      "after": [
+        "pass",
+        "89 days remaining (policy >= 30)",
+        "LIVE_LOCAL"
+      ],
+      "before": [
+        "fail",
+        "6 days remaining (policy >= 30)",
+        "LIVE_LOCAL"
+      ],
+      "chain": "pass",
+      "checks": [
+        {
+          "check": "real OpenSSL certificate expiry detected",
+          "ok": true
+        },
+        {
+          "check": "renewed certificate valid and chains to lab root (openssl verify)",
+          "ok": true
+        }
+      ],
+      "job": "succeeded"
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Certificate expiry detected and renewal validated"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=SEC-03&target=secret:SEC-DBCRED as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/assets/fin-app-01 as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=SEC-03&target=secret:SEC-DBCRED as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=SEC-04&target=env:evidence as sf.admin"
+    ],
+    "classification": "SIMULATED+LIVE_LOCAL",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.75,
+    "error": null,
+    "expected": "Rotation updates consumers; only a fingerprint is recorded",
+    "id": "S23",
+    "observed": {
+      "SEC-04": "pass",
+      "after": "pass",
+      "asset_view_has_value": false,
+      "before": "fail",
+      "checks": [
+        {
+          "check": "rotation verified",
+          "ok": true
+        },
+        {
+          "check": "value absent from evidence and API",
+          "ok": true
+        }
+      ],
+      "job": "succeeded",
+      "leaks": [],
+      "value_length": 43
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Secret rotation completes without leaking secret values"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=SEC-08&target=env:dlp as sf.admin"
+    ],
+    "classification": "LIVE_LOCAL",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.392,
+    "error": null,
+    "expected": "Canary in unauthorized location detected by local classifier",
+    "id": "S24",
+    "observed": {
+      "checks": [
+        {
+          "check": "canary detected in unauthorized share",
+          "ok": true
+        },
+        {
+          "check": "scan executed on real lab filesystem",
+          "ok": true
+        }
+      ],
+      "observed": {
+        "detections": 2,
+        "unauthorized_exposures": [
+          "shares/finance-public/q3.txt"
+        ]
+      },
+      "source": "LIVE_LOCAL",
+      "status": "pass"
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Synthetic sensitive-data canary produces evidence"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=END-08&target=asset:sf-labfs-live as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=END-08&target=asset:sf-labfs-live as sf.admin"
+    ],
+    "classification": "LIVE_LOCAL",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.428,
+    "error": null,
+    "expected": "Real file-mode drift corrected under approval",
+    "id": "S25",
+    "observed": {
+      "after": "pass",
+      "before": [
+        "fail",
+        {
+          "deviations": {
+            "secrets.conf": "0644"
+          },
+          "expected": {
+            "app.conf": "0640",
+            "secrets.conf": "0600"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "check": "real chmod applied and re-verified",
+          "ok": true
+        }
+      ],
+      "job": "succeeded",
+      "real_mode_after": "0600"
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Configuration hardening drift detected and remediated"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=OPS-01&target=env:backup as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=OPS-02&target=env:backup as sf.admin",
+      "POST /api/v1/backup/run as olu.operator",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=OPS-01&target=env:backup as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=OPS-02&target=env:backup as sf.admin"
+    ],
+    "classification": "LIVE_LOCAL",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.513,
+    "error": null,
+    "expected": "SQLite snapshot restored to isolated path; integrity, counts and hash match",
+    "id": "S26",
+    "observed": {
+      "after": [
+        "pass",
+        "pass"
+      ],
+      "before": [
+        "fail",
+        "fail"
+      ],
+      "checks": [
+        {
+          "check": "backup + isolated restore validated",
+          "ok": true
+        },
+        {
+          "check": "row counts, checksum and integrity verified",
+          "ok": true
+        }
+      ],
+      "job": "succeeded",
+      "restore": {
+        "counts_match": true,
+        "db_sha256_match": true,
+        "dest": "/tmp/sf-scenarios-i_tenc7r/sf-scn-3z6sbiwk/restore-tests/snap-20261222T144955094502Z-job1",
+        "integrity": "ok",
+        "ok": true,
+        "restore_seconds": 0.0029,
+        "snapshot": "snap-20261222T144955094502Z"
+      },
+      "snapshot": "snap-20261222T144955094502Z",
+      "tables": 23
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Backup restored and contents verified"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/2/approve as amara.approver",
+      "POST /api/v1/plans/2/execute?wait=true as olu.operator"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.677,
+    "error": null,
+    "expected": "Retries bounded at 3; exhaustion triggers rollback",
+    "id": "S27",
+    "observed": {
+      "checks": [
+        {
+          "check": "two timeouts then success within 3 attempts",
+          "ok": true
+        },
+        {
+          "check": "persistent timeout stops after bounded attempts and compensates",
+          "ok": true
+        }
+      ],
+      "persistent": [
+        "rolled_back",
+        [
+          "ok",
+          "retry",
+          "retry",
+          "error",
+          "failed",
+          "ok"
+        ]
+      ],
+      "rollback": [
+        {
+          "detail": {
+            "before_state_restored": true,
+            "post_rollback_checks": [
+              {
+                "control": "END-04",
+                "evaluation_id": 2,
+                "reason": "unapproved listening ports",
+                "status": "fail",
+                "target": "asset:eng-build-01"
+              }
+            ],
+            "reason": "step 1 failed after 3 attempts: edr-sim timed out after 5.0s"
+          },
+          "status": "rolled_back"
+        }
+      ],
+      "transient": [
+        "succeeded",
+        3
+      ]
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Connector timeout handled with bounded retry"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/plans/1/execute as olu.operator",
+      "GET /api/v1/jobs as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.428,
+    "error": null,
+    "expected": "Idempotent submission; second key refused",
+    "id": "S28",
+    "observed": {
+      "checks": [
+        {
+          "check": "single job, single change",
+          "ok": true
+        }
+      ],
+      "different_key": 409,
+      "first": 1,
+      "jobs_for_plan": 1,
+      "second": 1,
+      "second_flag": true
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Duplicate job submission does not repeat change"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/2/approve as amara.approver",
+      "POST /api/v1/plans/2/execute?wait=true as olu.operator",
+      "GET /api/v1/incidents as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=OPS-08&target=env:changes as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=OPS-06&target=env:changes as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=OPS-07&target=env:changes as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.567,
+    "error": null,
+    "expected": "Verification failure -> rollback; rollback failure -> needs_attention + incident",
+    "id": "S29",
+    "observed": {
+      "OPS-06": "pass",
+      "OPS-07": "pass",
+      "OPS-08": "pass",
+      "checks": [
+        {
+          "check": "rollback restored and re-checked before-state",
+          "ok": true
+        },
+        {
+          "check": "failed rollback escalated to incident",
+          "ok": true
+        },
+        {
+          "check": "change-governance controls pass",
+          "ok": true
+        }
+      ],
+      "escalation_case": [
+        "needs_attention",
+        [
+          {
+            "detail": {
+              "reason": "post-condition verification failed",
+              "rollback_error": "injected rollback failure"
+            },
+            "status": "failed"
+          }
+        ]
+      ],
+      "incidents": [
+        [
+          "failed_change",
+          "RB-11-failed-change-escalation"
+        ]
+      ],
+      "rollback_case": [
+        "rolled_back",
+        [
+          {
+            "detail": {
+              "before_state_restored": true,
+              "post_rollback_checks": [
+                {
+                  "control": "END-04",
+                  "evaluation_id": 2,
+                  "reason": "unapproved listening ports",
+                  "status": "fail",
+                  "target": "asset:eng-build-01"
+                }
+              ],
+              "reason": "post-condition verification failed"
+            },
+            "status": "rolled_back"
+          }
+        ]
+      ]
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Injected post-condition failure triggers rollback and re-check"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/findings/import as ana.eng"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.344,
+    "error": null,
+    "expected": "Allowlist, resolved-IP, metadata-endpoint, loopback-port and redirect checks enforced",
+    "id": "S30",
+    "observed": {
+      "checks": [
+        {
+          "check": "only exact inventory target allowed",
+          "ok": true
+        },
+        {
+          "check": "scanner record for public IP discarded",
+          "ok": true
+        }
+      ],
+      "import_rejected": [
+        {
+          "line": 4,
+          "reason": "host '203.0.113.10' not in lab inventory"
+        },
+        {
+          "line": 5,
+          "reason": "malformed: KeyError"
+        }
+      ],
+      "validation": {
+        "10.66.20.31/../x": "rejected: malformed target",
+        "8.8.8.8": "rejected: '8.8.8.8' is not in the lab inventory allowlist",
+        "evil.example.com": "rejected: 'evil.example.com' is not in the lab inventory allowlist",
+        "fin-app-01": "allowed",
+        "ftp://10.66.20.31/": "rejected: unsupported URL",
+        "http://127.0.0.1:22/": "rejected: loopback port not allowlisted",
+        "http://169.254.169.254/latest/meta-data": "rejected: 169.254.169.254 outside lab network 10.66.0.0/16",
+        "localhost": "rejected: 'localhost' is not in the lab inventory allowlist",
+        "redirect": "rejected: 203.0.113.5 outside lab network 10.66.0.0/16"
+      }
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Out-of-scope assessment target rejected"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=OPS-03&target=env:evidence as sf.admin",
+      "POST /api/v1/sim/inject as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=OPS-03&target=env:evidence as sf.admin"
+    ],
+    "classification": "LIVE_LOCAL",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.423,
+    "error": null,
+    "expected": "Modified evidence file fails hash verification",
+    "id": "S31",
+    "observed": {
+      "after": "fail",
+      "before": "pass",
+      "checks": [
+        {
+          "check": "tampered file detected",
+          "ok": true
+        }
+      ],
+      "mismatched": [
+        "assessment/run-00001.json"
+      ]
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Evidence hash mismatch detected"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=APP-01&target=asset:demo-app-live as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=APP-02&target=asset:demo-app-live as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=APP-03&target=asset:demo-app-live as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=APP-04&target=asset:demo-app-live as sf.admin",
+      "POST /api/v1/assess as sf.admin",
+      "GET /api/v1/evaluations?control=APP-05&target=asset:demo-app-live as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.774,
+    "error": null,
+    "expected": "Missing observations reduce coverage instead of inflating it",
+    "id": "S32",
+    "observed": {
+      "checks": [
+        {
+          "check": "all unavailable-source controls are unknown",
+          "ok": true
+        },
+        {
+          "check": "unknown in denominator, not numerator",
+          "ok": true
+        }
+      ],
+      "coverage": {
+        "denominator": 5,
+        "formula": "pass / (pass + fail + unknown + exception); not_applicable excluded",
+        "numerator": 0,
+        "ratio": 0.0,
+        "sample_size": 5
+      },
+      "statuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Unknown or unavailable control source never reported as pass"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/events as svc.collector",
+      "POST /api/v1/events as svc.collector",
+      "POST /api/v1/events as svc.collector",
+      "POST /api/v1/events as svc.collector",
+      "POST /api/v1/events as svc.collector",
+      "GET /api/v1/alerts as sf.admin",
+      "POST /api/v1/alerts/1/incident as ana.eng",
+      "POST /api/v1/incidents/1/transition as ana.eng",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/incidents/1/transition as ana.eng",
+      "POST /api/v1/incidents/1/transition as ana.eng",
+      "POST /api/v1/incidents/1/transition as ana.eng",
+      "POST /api/v1/incidents/1/transition as ana.eng"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.53,
+    "error": null,
+    "expected": "Auth-failure burst -> alert -> incident -> revoke -> verified closure",
+    "id": "S33",
+    "observed": {
+      "alert": "repeated_auth_failure",
+      "checks": [
+        {
+          "check": "full lifecycle with verified closure",
+          "ok": true
+        }
+      ],
+      "close_without_verification": 422,
+      "job": "succeeded",
+      "runbook": "RB-01-compromised-user",
+      "timeline": [
+        "opened",
+        "triage",
+        "contained",
+        "recovering",
+        "closed"
+      ]
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Incident exercise RB-01: compromised user"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/events/heartbeat-sweep as sf.admin",
+      "GET /api/v1/alerts as sf.admin",
+      "POST /api/v1/alerts/1/incident as ana.eng",
+      "POST /api/v1/incidents/1/transition as ana.eng",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/incidents/1/transition as ana.eng"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.438,
+    "error": null,
+    "expected": "Heartbeat alert -> pre-approved agent restart -> control-verified closure",
+    "id": "S34",
+    "observed": {
+      "checks": [
+        {
+          "check": "agent restored and closure verified by END-02",
+          "ok": true
+        }
+      ],
+      "job": "succeeded",
+      "runbook": "RB-05-endpoint-loss-of-visibility",
+      "verification": {
+        "evaluation_id": 1,
+        "ok": true,
+        "reason": "latest evaluation pass"
+      }
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Incident exercise RB-05: endpoint loss of visibility"
+  },
+  {
+    "api_calls": [
+      "POST /api/v1/assess as sf.admin",
+      "POST /api/v1/incidents as ana.eng",
+      "POST /api/v1/incidents/1/transition as sf.admin",
+      "POST /api/v1/plans as olu.operator",
+      "POST /api/v1/plans/1/approve as amara.approver",
+      "POST /api/v1/plans/1/execute?wait=true as olu.operator",
+      "POST /api/v1/incidents/1/transition as sf.admin"
+    ],
+    "classification": "SIMULATED",
+    "cleanup": "isolated temporary environment deleted after run",
+    "duration_s": 0.47,
+    "error": null,
+    "expected": "Drift -> incident -> config restore -> verified closure",
+    "id": "S35",
+    "observed": {
+      "checks": [
+        {
+          "check": "drift incident resolved with verification",
+          "ok": true
+        }
+      ],
+      "closed": "closed",
+      "job": "succeeded",
+      "runbook": "RB-07-misconfiguration-drift"
+    },
+    "result": "PASS",
+    "setup": "fresh seeded simulation environment (seed 1337)",
+    "title": "Incident exercise RB-07: misconfiguration drift"
+  }
+]

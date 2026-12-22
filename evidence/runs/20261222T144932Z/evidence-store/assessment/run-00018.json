@@ -1,0 +1,16 @@
+{
+  "evaluations": [
+    {
+      "control": "OPS-05",
+      "hash": "089b4b07e23a612e5a01f663c9bee648468642eac5e281f400474c3ea15f07f4",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 18,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

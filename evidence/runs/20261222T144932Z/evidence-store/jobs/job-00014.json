@@ -1,0 +1,201 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "56bc118eca2c3b001d2d221a999a5f946d3d2b9f75776c0efe8a96f238f32dee",
+      "version": 1
+    }
+  ],
+  "job": 14,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "Engineering",
+    "dry_run": [
+      {
+        "after": "(live/db action)",
+        "before": 1,
+        "desc": "generate version 2 in vault simulator",
+        "op": "live",
+        "seq": 1
+      },
+      {
+        "after": 2,
+        "before": 1,
+        "desc": "activate version 2",
+        "op": "set",
+        "seq": 2
+      },
+      {
+        "after": {
+          "api-gw-01": 2
+        },
+        "before": {
+          "api-gw-01": 1
+        },
+        "desc": "update dependent consumers",
+        "op": "set",
+        "seq": 3
+      },
+      {
+        "after": "2027-03-01T12:00:00Z",
+        "before": "2027-01-10T12:00:00Z",
+        "desc": "set next rotation due date",
+        "op": "set",
+        "seq": 4
+      },
+      {
+        "after": [
+          "api-gw-01"
+        ],
+        "before": [
+          "api-gw-01",
+          "eng-build-01"
+        ],
+        "desc": "restrict policy to approved accessors",
+        "op": "set",
+        "seq": 5
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 14,
+    "impact": "consumers reload credentials",
+    "params": {},
+    "plan_hash": "56bc118eca2c3b001d2d221a999a5f946d3d2b9f75776c0efe8a96f238f32dee",
+    "requested_by": "olu.operator",
+    "reversible": false,
+    "risk": "high",
+    "rollback_strategy": "irreversible: previous value is retired; failures escalate",
+    "safety_scope": "one secret and its consumers",
+    "status": "completed",
+    "target": "secret:SEC-APIKEY",
+    "timeout_s": 60,
+    "title": "Rotate lab service secret with consumer verification",
+    "verification": [
+      {
+        "control": "SEC-03",
+        "target": "secret:SEC-APIKEY"
+      },
+      {
+        "control": "SEC-02",
+        "target": "secret:SEC-APIKEY"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-13"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 14,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "generate version 2 in vault simulator",
+        "result": {
+          "fingerprint": "1f63a5f09c7f",
+          "version": 2
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "activate version 2",
+        "result": {
+          "path": [
+            "secrets",
+            "SEC-APIKEY",
+            "version"
+          ]
+        }
+      },
+      "name": "apply:2",
+      "seq": 2,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "update dependent consumers",
+        "result": {
+          "path": [
+            "secrets",
+            "SEC-APIKEY",
+            "consumer_versions"
+          ]
+        }
+      },
+      "name": "apply:3",
+      "seq": 3,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "set next rotation due date",
+        "result": {
+          "path": [
+            "secrets",
+            "SEC-APIKEY",
+            "rotation_due"
+          ]
+        }
+      },
+      "name": "apply:4",
+      "seq": 4,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "restrict policy to approved accessors",
+        "result": {
+          "path": [
+            "secrets",
+            "SEC-APIKEY",
+            "accessors"
+          ]
+        }
+      },
+      "name": "apply:5",
+      "seq": 5,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 15,
+        "checks": [
+          {
+            "control": "SEC-03",
+            "evaluation_id": 739,
+            "reason": "rotation due in 90 days",
+            "status": "pass",
+            "target": "secret:SEC-APIKEY"
+          },
+          {
+            "control": "SEC-02",
+            "evaluation_id": 738,
+            "reason": "accessors match approved list",
+            "status": "pass",
+            "target": "secret:SEC-APIKEY"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

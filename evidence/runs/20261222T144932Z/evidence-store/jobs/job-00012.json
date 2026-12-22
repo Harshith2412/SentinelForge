@@ -1,0 +1,88 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "d0f414674fdc11f4bdf9de8656e3e5fd15b9b09d5957739c4818e7e787535a36",
+      "version": 1
+    }
+  ],
+  "job": 12,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "IT-Security",
+    "dry_run": [
+      {
+        "after": "(live/db action)",
+        "before": "0644",
+        "desc": "chmod 0600 lab-fs/secrets.conf",
+        "op": "live",
+        "seq": 1
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 12,
+    "impact": "none expected",
+    "params": {},
+    "plan_hash": "d0f414674fdc11f4bdf9de8656e3e5fd15b9b09d5957739c4818e7e787535a36",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "low",
+    "rollback_strategy": "restore previous modes",
+    "safety_scope": "designated lab files",
+    "status": "completed",
+    "target": "asset:sf-labfs-live",
+    "timeout_s": 60,
+    "title": "Restore approved file permissions",
+    "verification": [
+      {
+        "control": "END-08",
+        "target": "asset:sf-labfs-live"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-12"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 12,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "chmod 0600 lab-fs/secrets.conf",
+        "result": {
+          "mode": "0600"
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 13,
+        "checks": [
+          {
+            "control": "END-08",
+            "evaluation_id": 735,
+            "reason": "file permissions match policy",
+            "status": "pass",
+            "target": "asset:sf-labfs-live"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

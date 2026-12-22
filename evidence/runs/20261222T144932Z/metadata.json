@@ -1,0 +1,72 @@
+{
+  "api_calls": 117,
+  "api_calls_unexpected_status": 0,
+  "classification_note": "Results are SIMULATED unless the record says LIVE_LOCAL/CONTRACT_TESTED. No LIVE_CLOUD results exist.",
+  "command": "scripts/run_evidence.py",
+  "database": "sqlite (PostgreSQL NOT exercised)",
+  "duration_s": 27.4,
+  "finished_utc": "2026-12-22T14:49:59.954652+00:00",
+  "git_commit": null,
+  "host": {
+    "arch": "x86_64",
+    "cpus": 1,
+    "python": "3.12.3",
+    "system": "Linux-6.18.44-fc-v4990-x86_64-with-glibc2.39",
+    "timezone": "UTC"
+  },
+  "profile": "simulation",
+  "python_packages": {
+    "alembic": "1.14.0",
+    "cryptography": "50.0.2",
+    "defusedxml": "0.7.1",
+    "fastapi": "0.168.4",
+    "httpx": "0.28.1",
+    "pydantic": "2.10.4",
+    "pyjwt": "2.15.1",
+    "pytest": "9.2.0",
+    "sqlalchemy": "2.0.36",
+    "uvicorn": "0.34.0"
+  },
+  "run_id": "20261222T144932Z",
+  "scenarios": {
+    "fail": 0,
+    "pass": 35,
+    "seconds": 18.8,
+    "skip": 0,
+    "total": 35
+  },
+  "secret_leak_scan": {
+    "files_flagged": [],
+    "values_checked": 2
+  },
+  "seed": 1337,
+  "seed_result": {
+    "clock": "2026-12-01T12:00:00Z",
+    "identities": 19,
+    "inventory": {
+      "created": 24,
+      "duplicates_merged": 0,
+      "last_asset_id": "AST-0024",
+      "rejected": [],
+      "source": "sim-discovery",
+      "updated": 0
+    },
+    "live_certificate": true,
+    "seed": 1337
+  },
+  "started_utc": "2026-12-22T14:49:33.004419+00:00",
+  "tests": {
+    "copied": true,
+    "files": {
+      "bandit.txt": "2026-12-22T14:49:17.429014+00:00",
+      "coverage.json": "2026-12-22T14:48:49.773012+00:00",
+      "junit.xml": "2026-12-22T14:48:49.777012+00:00",
+      "pytest.txt": "2026-12-22T14:48:49.845012+00:00"
+    },
+    "source": "var/test-results (produced by `make test`)"
+  },
+  "tools": {
+    "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)"
+  },
+  "working_tree_sha256": "8f963adbfda8ddfd158418550843a24b5c42f3f2387af9b8c180fb7e5194a213"
+}

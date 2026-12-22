@@ -1,0 +1,2080 @@
+{
+  "items": [
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:35Z",
+      "finished_at": "2026-12-22T14:49:35Z",
+      "id": 21,
+      "plan_id": 21,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 21.85,
+        "evidence": "jobs/job-00021.json",
+        "verification": {
+          "assessment_run": 23,
+          "checks": [
+            {
+              "control": "VUL-05",
+              "evaluation_id": 749,
+              "reason": "no overdue findings",
+              "status": "pass",
+              "target": "env:findings"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:35Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:35Z",
+          "detail": {
+            "approval": 21,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:35Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "expire lapsed exceptions; escalate overdue findings",
+            "result": {
+              "escalated_findings": [],
+              "expired_exceptions": []
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:35Z",
+          "detail": {
+            "assessment_run": 23,
+            "checks": [
+              {
+                "control": "VUL-05",
+                "evaluation_id": 749,
+                "reason": "no overdue findings",
+                "status": "pass",
+                "target": "env:findings"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "env:findings",
+      "workflow": "WF-18"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:35Z",
+      "finished_at": "2026-12-22T14:49:35Z",
+      "id": 20,
+      "plan_id": 20,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 27.76,
+        "evidence": "jobs/job-00020.json",
+        "verification": {
+          "assessment_run": 22,
+          "checks": [
+            {
+              "control": "OPS-02",
+              "evaluation_id": 748,
+              "reason": "restore validated in isolated destination",
+              "status": "pass",
+              "target": "env:backup"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:35Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:35Z",
+          "detail": {
+            "approval": 20,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:35Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "restore snap-20261222T144935067392Z into isolated destination and verify",
+            "result": {
+              "counts_match": true,
+              "db_sha256_match": true,
+              "dest": "/home/claude/SentinelForge/var/evidence-run-20261222T144932Z/restore-tests/snap-20261222T144935067392Z-job20",
+              "integrity": "ok",
+              "ok": true,
+              "restore_seconds": 0.0068,
+              "snapshot": "snap-20261222T144935067392Z"
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:35Z",
+          "detail": {
+            "assessment_run": 22,
+            "checks": [
+              {
+                "control": "OPS-02",
+                "evaluation_id": 748,
+                "reason": "restore validated in isolated destination",
+                "status": "pass",
+                "target": "env:backup"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "env:backup",
+      "workflow": "WF-17"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:35Z",
+      "finished_at": "2026-12-22T14:49:35Z",
+      "id": 19,
+      "plan_id": 19,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 28.19,
+        "error": "post-condition verification failed",
+        "evidence": "jobs/job-00019.json"
+      },
+      "rollback": [
+        {
+          "detail": {
+            "reason": "post-condition verification failed",
+            "rollback_error": "injected rollback failure"
+          },
+          "status": "failed"
+        }
+      ],
+      "started_at": "2026-12-22T14:49:35Z",
+      "status": "needs_attention",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:35Z",
+          "detail": {
+            "approval": 19,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:35Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "restore fin-app-01 configuration v9 -> v1",
+            "result": {
+              "path": [
+                "assets",
+                "fin-app-01",
+                "config_version"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:35Z",
+          "detail": {
+            "note": "simulated component reverted step 1 after apply"
+          },
+          "name": "fault-injection",
+          "seq": 90,
+          "status": "injected"
+        },
+        {
+          "at": "2026-12-22T14:49:35Z",
+          "detail": {
+            "assessment_run": 21,
+            "checks": [
+              {
+                "control": "OPS-05",
+                "evaluation_id": 747,
+                "reason": "configuration drift",
+                "status": "fail",
+                "target": "asset:fin-app-01"
+              }
+            ],
+            "ok": false
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "failed"
+        },
+        {
+          "at": "2026-12-22T14:49:35Z",
+          "detail": {
+            "error": "injected rollback failure"
+          },
+          "name": "rollback",
+          "seq": 110,
+          "status": "error"
+        },
+        {
+          "at": "2026-12-22T14:49:35Z",
+          "detail": {
+            "incident": 1
+          },
+          "name": "escalate",
+          "seq": 120,
+          "status": "ok"
+        }
+      ],
+      "target": "asset:fin-app-01",
+      "workflow": "WF-15"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 18,
+      "plan_id": 18,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 40.85,
+        "error": "post-condition verification failed",
+        "evidence": "jobs/job-00018.json"
+      },
+      "rollback": [
+        {
+          "detail": {
+            "before_state_restored": true,
+            "post_rollback_checks": [
+              {
+                "control": "END-04",
+                "evaluation_id": 746,
+                "reason": "unapproved listening ports",
+                "status": "fail",
+                "target": "asset:ops-mon-01"
+              }
+            ],
+            "reason": "post-condition verification failed"
+          },
+          "status": "rolled_back"
+        }
+      ],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "rolled_back",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 18,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "stop service on port 6000 of ops-mon-01",
+            "result": {
+              "path": [
+                "assets",
+                "ops-mon-01",
+                "listeners"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "note": "simulated component reverted step 1 after apply"
+          },
+          "name": "fault-injection",
+          "seq": 90,
+          "status": "injected"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 19,
+            "checks": [
+              {
+                "control": "END-04",
+                "evaluation_id": 745,
+                "reason": "unapproved listening ports",
+                "status": "fail",
+                "target": "asset:ops-mon-01"
+              }
+            ],
+            "ok": false
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "failed"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "reason": "post-condition verification failed",
+            "restored": true
+          },
+          "name": "rollback",
+          "seq": 110,
+          "status": "ok"
+        }
+      ],
+      "target": "asset:ops-mon-01",
+      "workflow": "WF-11"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 17,
+      "plan_id": 17,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 20.8,
+        "evidence": "jobs/job-00017.json",
+        "verification": {
+          "assessment_run": 18,
+          "checks": [
+            {
+              "control": "OPS-05",
+              "evaluation_id": 744,
+              "reason": "running configuration matches approved",
+              "status": "pass",
+              "target": "asset:hr-app-01"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 17,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "restore hr-app-01 configuration v7 -> v6",
+            "result": {
+              "path": [
+                "assets",
+                "hr-app-01",
+                "config_version"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 18,
+            "checks": [
+              {
+                "control": "OPS-05",
+                "evaluation_id": 744,
+                "reason": "running configuration matches approved",
+                "status": "pass",
+                "target": "asset:hr-app-01"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "asset:hr-app-01",
+      "workflow": "WF-15"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 16,
+      "plan_id": 16,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 120.66,
+        "evidence": "jobs/job-00016.json",
+        "verification": {
+          "assessment_run": 17,
+          "checks": [
+            {
+              "control": "SEC-05",
+              "evaluation_id": 742,
+              "reason": "90 days remaining (policy >= 30)",
+              "status": "pass",
+              "target": "cert:LIVE-demo-app"
+            },
+            {
+              "control": "SEC-06",
+              "evaluation_id": 743,
+              "reason": "openssl verify against lab root succeeded",
+              "status": "pass",
+              "target": "cert:LIVE-demo-app"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 16,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "issue 90-day certificate from lab root via OpenSSL",
+            "result": {
+              "chain_valid": true,
+              "not_after": "2027-03-22T14:49:34Z",
+              "serial": "5EB76EDF9594EDBF8D2320D306E0800DF4271B2A"
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 17,
+            "checks": [
+              {
+                "control": "SEC-05",
+                "evaluation_id": 742,
+                "reason": "90 days remaining (policy >= 30)",
+                "status": "pass",
+                "target": "cert:LIVE-demo-app"
+              },
+              {
+                "control": "SEC-06",
+                "evaluation_id": 743,
+                "reason": "openssl verify against lab root succeeded",
+                "status": "pass",
+                "target": "cert:LIVE-demo-app"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "cert:LIVE-demo-app",
+      "workflow": "WF-14"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 15,
+      "plan_id": 15,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 19.5,
+        "evidence": "jobs/job-00015.json",
+        "verification": {
+          "assessment_run": 16,
+          "checks": [
+            {
+              "control": "SEC-05",
+              "evaluation_id": 740,
+              "reason": "90 days remaining",
+              "status": "pass",
+              "target": "cert:CERT-API"
+            },
+            {
+              "control": "SEC-06",
+              "evaluation_id": 741,
+              "reason": "chain valid",
+              "status": "pass",
+              "target": "cert:CERT-API"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 15,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "renew api-gw-01.lab.internal for 90 days",
+            "result": {
+              "path": [
+                "certs",
+                "CERT-API",
+                "not_after"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "record new serial",
+            "result": {
+              "path": [
+                "certs",
+                "CERT-API",
+                "serial"
+              ]
+            }
+          },
+          "name": "apply:2",
+          "seq": 2,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 16,
+            "checks": [
+              {
+                "control": "SEC-05",
+                "evaluation_id": 740,
+                "reason": "90 days remaining",
+                "status": "pass",
+                "target": "cert:CERT-API"
+              },
+              {
+                "control": "SEC-06",
+                "evaluation_id": 741,
+                "reason": "chain valid",
+                "status": "pass",
+                "target": "cert:CERT-API"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "cert:CERT-API",
+      "workflow": "WF-14"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 14,
+      "plan_id": 14,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 21.32,
+        "evidence": "jobs/job-00014.json",
+        "verification": {
+          "assessment_run": 15,
+          "checks": [
+            {
+              "control": "SEC-03",
+              "evaluation_id": 739,
+              "reason": "rotation due in 90 days",
+              "status": "pass",
+              "target": "secret:SEC-APIKEY"
+            },
+            {
+              "control": "SEC-02",
+              "evaluation_id": 738,
+              "reason": "accessors match approved list",
+              "status": "pass",
+              "target": "secret:SEC-APIKEY"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 14,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "generate version 2 in vault simulator",
+            "result": {
+              "fingerprint": "1f63a5f09c7f",
+              "version": 2
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "activate version 2",
+            "result": {
+              "path": [
+                "secrets",
+                "SEC-APIKEY",
+                "version"
+              ]
+            }
+          },
+          "name": "apply:2",
+          "seq": 2,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "update dependent consumers",
+            "result": {
+              "path": [
+                "secrets",
+                "SEC-APIKEY",
+                "consumer_versions"
+              ]
+            }
+          },
+          "name": "apply:3",
+          "seq": 3,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "set next rotation due date",
+            "result": {
+              "path": [
+                "secrets",
+                "SEC-APIKEY",
+                "rotation_due"
+              ]
+            }
+          },
+          "name": "apply:4",
+          "seq": 4,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "restrict policy to approved accessors",
+            "result": {
+              "path": [
+                "secrets",
+                "SEC-APIKEY",
+                "accessors"
+              ]
+            }
+          },
+          "name": "apply:5",
+          "seq": 5,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 15,
+            "checks": [
+              {
+                "control": "SEC-03",
+                "evaluation_id": 739,
+                "reason": "rotation due in 90 days",
+                "status": "pass",
+                "target": "secret:SEC-APIKEY"
+              },
+              {
+                "control": "SEC-02",
+                "evaluation_id": 738,
+                "reason": "accessors match approved list",
+                "status": "pass",
+                "target": "secret:SEC-APIKEY"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "secret:SEC-APIKEY",
+      "workflow": "WF-13"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 13,
+      "plan_id": 13,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 22.43,
+        "evidence": "jobs/job-00013.json",
+        "verification": {
+          "assessment_run": 14,
+          "checks": [
+            {
+              "control": "SEC-03",
+              "evaluation_id": 737,
+              "reason": "rotation due in 90 days",
+              "status": "pass",
+              "target": "secret:SEC-DBCRED"
+            },
+            {
+              "control": "SEC-02",
+              "evaluation_id": 736,
+              "reason": "accessors match approved list",
+              "status": "pass",
+              "target": "secret:SEC-DBCRED"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 13,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "generate version 4 in vault simulator",
+            "result": {
+              "fingerprint": "560628908a91",
+              "version": 4
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "activate version 4",
+            "result": {
+              "path": [
+                "secrets",
+                "SEC-DBCRED",
+                "version"
+              ]
+            }
+          },
+          "name": "apply:2",
+          "seq": 2,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "update dependent consumers",
+            "result": {
+              "path": [
+                "secrets",
+                "SEC-DBCRED",
+                "consumer_versions"
+              ]
+            }
+          },
+          "name": "apply:3",
+          "seq": 3,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "set next rotation due date",
+            "result": {
+              "path": [
+                "secrets",
+                "SEC-DBCRED",
+                "rotation_due"
+              ]
+            }
+          },
+          "name": "apply:4",
+          "seq": 4,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 14,
+            "checks": [
+              {
+                "control": "SEC-03",
+                "evaluation_id": 737,
+                "reason": "rotation due in 90 days",
+                "status": "pass",
+                "target": "secret:SEC-DBCRED"
+              },
+              {
+                "control": "SEC-02",
+                "evaluation_id": 736,
+                "reason": "accessors match approved list",
+                "status": "pass",
+                "target": "secret:SEC-DBCRED"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "secret:SEC-DBCRED",
+      "workflow": "WF-13"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 12,
+      "plan_id": 12,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 24.39,
+        "evidence": "jobs/job-00012.json",
+        "verification": {
+          "assessment_run": 13,
+          "checks": [
+            {
+              "control": "END-08",
+              "evaluation_id": 735,
+              "reason": "file permissions match policy",
+              "status": "pass",
+              "target": "asset:sf-labfs-live"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 12,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "chmod 0600 lab-fs/secrets.conf",
+            "result": {
+              "mode": "0600"
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 13,
+            "checks": [
+              {
+                "control": "END-08",
+                "evaluation_id": 735,
+                "reason": "file permissions match policy",
+                "status": "pass",
+                "target": "asset:sf-labfs-live"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "asset:sf-labfs-live",
+      "workflow": "WF-12"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 11,
+      "plan_id": 11,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 21.09,
+        "evidence": "jobs/job-00011.json",
+        "verification": {
+          "assessment_run": 12,
+          "checks": [
+            {
+              "control": "END-04",
+              "evaluation_id": 734,
+              "reason": "listeners match baseline",
+              "status": "pass",
+              "target": "asset:eng-build-01"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 11,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "stop service on port 6379 of eng-build-01",
+            "result": {
+              "path": [
+                "assets",
+                "eng-build-01",
+                "listeners"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 12,
+            "checks": [
+              {
+                "control": "END-04",
+                "evaluation_id": 734,
+                "reason": "listeners match baseline",
+                "status": "pass",
+                "target": "asset:eng-build-01"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "asset:eng-build-01",
+      "workflow": "WF-11"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 10,
+      "plan_id": 10,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 22.11,
+        "evidence": "jobs/job-00010.json",
+        "verification": {
+          "assessment_run": 11,
+          "checks": [
+            {
+              "control": "END-03",
+              "evaluation_id": 733,
+              "reason": "required packages at baseline",
+              "status": "pass",
+              "target": "asset:fin-app-01"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 10,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "upgrade openssl 3.0.2 -> 3.0.13 on fin-app-01",
+            "result": {
+              "path": [
+                "assets",
+                "fin-app-01",
+                "packages",
+                "openssl"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 11,
+            "checks": [
+              {
+                "control": "END-03",
+                "evaluation_id": 733,
+                "reason": "required packages at baseline",
+                "status": "pass",
+                "target": "asset:fin-app-01"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "asset:fin-app-01",
+      "workflow": "WF-10"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 9,
+      "plan_id": 9,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 19.39,
+        "evidence": "jobs/job-00009.json",
+        "verification": {
+          "assessment_run": 10,
+          "checks": [
+            {
+              "control": "END-02",
+              "evaluation_id": 732,
+              "reason": "heartbeat 0 min old",
+              "status": "pass",
+              "target": "asset:eng-ws-02"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 9,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "restart monitoring agent on eng-ws-02",
+            "result": {
+              "path": [
+                "assets",
+                "eng-ws-02",
+                "agent",
+                "running"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "record fresh heartbeat",
+            "result": {
+              "path": [
+                "assets",
+                "eng-ws-02",
+                "agent",
+                "last_heartbeat"
+              ]
+            }
+          },
+          "name": "apply:2",
+          "seq": 2,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 10,
+            "checks": [
+              {
+                "control": "END-02",
+                "evaluation_id": 732,
+                "reason": "heartbeat 0 min old",
+                "status": "pass",
+                "target": "asset:eng-ws-02"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "asset:eng-ws-02",
+      "workflow": "WF-09"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 8,
+      "plan_id": 8,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 21.0,
+        "evidence": "jobs/job-00008.json",
+        "verification": {
+          "assessment_run": 9,
+          "checks": [
+            {
+              "control": "NET-01",
+              "evaluation_id": 729,
+              "reason": "user->db denied by default",
+              "status": "pass",
+              "target": "env:network"
+            },
+            {
+              "control": "NET-03",
+              "evaluation_id": 730,
+              "reason": "only approved inbound paths allowed",
+              "status": "pass",
+              "target": "env:network"
+            },
+            {
+              "control": "NET-08",
+              "evaluation_id": 731,
+              "reason": "running ruleset equals approved version",
+              "status": "pass",
+              "target": "env:network"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 8,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "restore approved ruleset v4",
+            "result": {
+              "path": [
+                "network",
+                "running_rules"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 9,
+            "checks": [
+              {
+                "control": "NET-01",
+                "evaluation_id": 729,
+                "reason": "user->db denied by default",
+                "status": "pass",
+                "target": "env:network"
+              },
+              {
+                "control": "NET-03",
+                "evaluation_id": 730,
+                "reason": "only approved inbound paths allowed",
+                "status": "pass",
+                "target": "env:network"
+              },
+              {
+                "control": "NET-08",
+                "evaluation_id": 731,
+                "reason": "running ruleset equals approved version",
+                "status": "pass",
+                "target": "env:network"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "env:network",
+      "workflow": "WF-06"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 7,
+      "plan_id": 7,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 19.68,
+        "evidence": "jobs/job-00007.json",
+        "verification": {
+          "assessment_run": 8,
+          "checks": [
+            {
+              "control": "NET-07",
+              "evaluation_id": 728,
+              "reason": "peer valid",
+              "status": "not_applicable",
+              "target": "vpn:VPN-002"
+            },
+            {
+              "control": "NET-06",
+              "evaluation_id": 727,
+              "reason": "peer scope within approved scope",
+              "status": "pass",
+              "target": "vpn:VPN-002"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 7,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "narrow VPN-002 AllowedIPs to approved scope",
+            "result": {
+              "path": [
+                "vpn",
+                "peers",
+                "VPN-002",
+                "allowed_ips"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 8,
+            "checks": [
+              {
+                "control": "NET-07",
+                "evaluation_id": 728,
+                "reason": "peer valid",
+                "status": "not_applicable",
+                "target": "vpn:VPN-002"
+              },
+              {
+                "control": "NET-06",
+                "evaluation_id": 727,
+                "reason": "peer scope within approved scope",
+                "status": "pass",
+                "target": "vpn:VPN-002"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "vpn:VPN-002",
+      "workflow": "WF-05"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:34Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 6,
+      "plan_id": 6,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 20.36,
+        "evidence": "jobs/job-00006.json",
+        "verification": {
+          "assessment_run": 7,
+          "checks": [
+            {
+              "control": "NET-07",
+              "evaluation_id": 726,
+              "reason": "expired/revoked peer has no access",
+              "status": "pass",
+              "target": "vpn:VPN-003"
+            },
+            {
+              "control": "NET-06",
+              "evaluation_id": 725,
+              "reason": "peer revoked",
+              "status": "not_applicable",
+              "target": "vpn:VPN-003"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 6,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "remove peer VPN-003 from gateway",
+            "result": {
+              "path": [
+                "vpn",
+                "peers",
+                "VPN-003",
+                "active"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "mark VPN-003 revoked",
+            "result": {
+              "path": [
+                "vpn",
+                "peers",
+                "VPN-003",
+                "revoked"
+              ]
+            }
+          },
+          "name": "apply:2",
+          "seq": 2,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 7,
+            "checks": [
+              {
+                "control": "NET-07",
+                "evaluation_id": 726,
+                "reason": "expired/revoked peer has no access",
+                "status": "pass",
+                "target": "vpn:VPN-003"
+              },
+              {
+                "control": "NET-06",
+                "evaluation_id": 725,
+                "reason": "peer revoked",
+                "status": "not_applicable",
+                "target": "vpn:VPN-003"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "vpn:VPN-003",
+      "workflow": "WF-05"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:33Z",
+      "finished_at": "2026-12-22T14:49:34Z",
+      "id": 5,
+      "plan_id": 5,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 74.76,
+        "evidence": "jobs/job-00005.json",
+        "verification": {
+          "assessment_run": 6,
+          "checks": [
+            {
+              "control": "END-06",
+              "evaluation_id": 724,
+              "reason": "local admins match baseline",
+              "status": "pass",
+              "target": "asset:it-ws-01"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:34Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "approval": 5,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "remove eng_mallory from local administrators on it-ws-01",
+            "result": {
+              "path": [
+                "assets",
+                "it-ws-01",
+                "local_admins"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:34Z",
+          "detail": {
+            "assessment_run": 6,
+            "checks": [
+              {
+                "control": "END-06",
+                "evaluation_id": 724,
+                "reason": "local admins match baseline",
+                "status": "pass",
+                "target": "asset:it-ws-01"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "asset:it-ws-01",
+      "workflow": "WF-03"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:33Z",
+      "finished_at": "2026-12-22T14:49:33Z",
+      "id": 4,
+      "plan_id": 4,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 21.13,
+        "evidence": "jobs/job-00004.json",
+        "verification": {
+          "assessment_run": 5,
+          "checks": [
+            {
+              "control": "IAM-04",
+              "evaluation_id": 722,
+              "reason": "membership matches baseline",
+              "status": "pass",
+              "target": "identity:eng_mallory"
+            },
+            {
+              "control": "IAM-08",
+              "evaluation_id": 723,
+              "reason": "administrator membership matches approved list",
+              "status": "pass",
+              "target": "env:idp"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:33Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "approval": 4,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "remove eng_mallory from domain-admins",
+            "result": {
+              "path": [
+                "identities",
+                "eng_mallory",
+                "groups"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "assessment_run": 5,
+            "checks": [
+              {
+                "control": "IAM-04",
+                "evaluation_id": 722,
+                "reason": "membership matches baseline",
+                "status": "pass",
+                "target": "identity:eng_mallory"
+              },
+              {
+                "control": "IAM-08",
+                "evaluation_id": 723,
+                "reason": "administrator membership matches approved list",
+                "status": "pass",
+                "target": "env:idp"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "identity:eng_mallory",
+      "workflow": "WF-03"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:33Z",
+      "finished_at": "2026-12-22T14:49:33Z",
+      "id": 3,
+      "plan_id": 3,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 22.25,
+        "evidence": "jobs/job-00003.json",
+        "verification": {
+          "assessment_run": 4,
+          "checks": [
+            {
+              "control": "IAM-01",
+              "evaluation_id": 719,
+              "reason": "identity disabled",
+              "status": "not_applicable",
+              "target": "identity:old_jdoe"
+            },
+            {
+              "control": "IAM-06",
+              "evaluation_id": 721,
+              "reason": "not applicable to this target",
+              "status": "not_applicable",
+              "target": "identity:old_jdoe"
+            },
+            {
+              "control": "IAM-02",
+              "evaluation_id": 720,
+              "reason": "disabled identity has no sessions and policy blocks new ones",
+              "status": "pass",
+              "target": "identity:old_jdoe"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:33Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "approval": 3,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "disable old_jdoe",
+            "result": {
+              "path": [
+                "identities",
+                "old_jdoe",
+                "enabled"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "terminate 0 session(s) of old_jdoe",
+            "result": {
+              "path": [
+                "identities",
+                "old_jdoe",
+                "sessions"
+              ]
+            }
+          },
+          "name": "apply:2",
+          "seq": 2,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "assessment_run": 4,
+            "checks": [
+              {
+                "control": "IAM-01",
+                "evaluation_id": 719,
+                "reason": "identity disabled",
+                "status": "not_applicable",
+                "target": "identity:old_jdoe"
+              },
+              {
+                "control": "IAM-06",
+                "evaluation_id": 721,
+                "reason": "not applicable to this target",
+                "status": "not_applicable",
+                "target": "identity:old_jdoe"
+              },
+              {
+                "control": "IAM-02",
+                "evaluation_id": 720,
+                "reason": "disabled identity has no sessions and policy blocks new ones",
+                "status": "pass",
+                "target": "identity:old_jdoe"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "identity:old_jdoe",
+      "workflow": "WF-02"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:33Z",
+      "finished_at": "2026-12-22T14:49:33Z",
+      "id": 2,
+      "plan_id": 2,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 19.56,
+        "evidence": "jobs/job-00002.json",
+        "verification": {
+          "assessment_run": 3,
+          "checks": [
+            {
+              "control": "IAM-01",
+              "evaluation_id": 716,
+              "reason": "identity disabled",
+              "status": "not_applicable",
+              "target": "identity:tmp_contractor"
+            },
+            {
+              "control": "IAM-06",
+              "evaluation_id": 718,
+              "reason": "not applicable to this target",
+              "status": "not_applicable",
+              "target": "identity:tmp_contractor"
+            },
+            {
+              "control": "IAM-02",
+              "evaluation_id": 717,
+              "reason": "disabled identity has no sessions and policy blocks new ones",
+              "status": "pass",
+              "target": "identity:tmp_contractor"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:33Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "approval": 2,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "disable tmp_contractor",
+            "result": {
+              "path": [
+                "identities",
+                "tmp_contractor",
+                "enabled"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "terminate 1 session(s) of tmp_contractor",
+            "result": {
+              "path": [
+                "identities",
+                "tmp_contractor",
+                "sessions"
+              ]
+            }
+          },
+          "name": "apply:2",
+          "seq": 2,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "assessment_run": 3,
+            "checks": [
+              {
+                "control": "IAM-01",
+                "evaluation_id": 716,
+                "reason": "identity disabled",
+                "status": "not_applicable",
+                "target": "identity:tmp_contractor"
+              },
+              {
+                "control": "IAM-06",
+                "evaluation_id": 718,
+                "reason": "not applicable to this target",
+                "status": "not_applicable",
+                "target": "identity:tmp_contractor"
+              },
+              {
+                "control": "IAM-02",
+                "evaluation_id": 717,
+                "reason": "disabled identity has no sessions and policy blocks new ones",
+                "status": "pass",
+                "target": "identity:tmp_contractor"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "identity:tmp_contractor",
+      "workflow": "WF-02"
+    },
+    {
+      "attempts": 1,
+      "created_at": "2026-12-22T14:49:33Z",
+      "finished_at": "2026-12-22T14:49:33Z",
+      "id": 1,
+      "plan_id": 1,
+      "requested_by": "olu.operator",
+      "result": {
+        "elapsed_ms": 27.35,
+        "evidence": "jobs/job-00001.json",
+        "verification": {
+          "assessment_run": 2,
+          "checks": [
+            {
+              "control": "INV-01",
+              "evaluation_id": 715,
+              "reason": "owner is an enabled identity",
+              "status": "pass",
+              "target": "asset:ops-ws-01"
+            }
+          ],
+          "ok": true
+        }
+      },
+      "rollback": [],
+      "started_at": "2026-12-22T14:49:33Z",
+      "status": "succeeded",
+      "steps": [
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "approval": 1,
+            "before_state": "matches plan"
+          },
+          "name": "precheck",
+          "seq": 0,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "set environment owner of ops-ws-01 to t.nakamura",
+            "result": {
+              "path": [
+                "assets",
+                "ops-ws-01",
+                "owner"
+              ]
+            }
+          },
+          "name": "apply:1",
+          "seq": 1,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "attempts": 1,
+            "desc": "set inventory owner of ops-ws-01 to t.nakamura",
+            "result": {
+              "owner": "t.nakamura"
+            }
+          },
+          "name": "apply:2",
+          "seq": 2,
+          "status": "ok"
+        },
+        {
+          "at": "2026-12-22T14:49:33Z",
+          "detail": {
+            "assessment_run": 2,
+            "checks": [
+              {
+                "control": "INV-01",
+                "evaluation_id": 715,
+                "reason": "owner is an enabled identity",
+                "status": "pass",
+                "target": "asset:ops-ws-01"
+              }
+            ],
+            "ok": true
+          },
+          "name": "verify",
+          "seq": 100,
+          "status": "ok"
+        }
+      ],
+      "target": "asset:ops-ws-01",
+      "workflow": "WF-01"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "7e3a1bbe08d40e4a710bc5de2edd2aeed76fbc12a41edb0afb428046f9754273",
+      "version": 1
+    }
+  ],
+  "job": 7,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "Engineering",
+    "dry_run": [
+      {
+        "after": [
+          "10.66.20.0/24"
+        ],
+        "before": [
+          "10.66.20.0/24",
+          "10.66.30.0/24"
+        ],
+        "desc": "narrow VPN-002 AllowedIPs to approved scope",
+        "op": "set",
+        "seq": 1
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 7,
+    "impact": "peer loses tunnel access",
+    "params": {},
+    "plan_hash": "7e3a1bbe08d40e4a710bc5de2edd2aeed76fbc12a41edb0afb428046f9754273",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "medium",
+    "rollback_strategy": "restore previous peer configuration",
+    "safety_scope": "one peer",
+    "status": "completed",
+    "target": "vpn:VPN-002",
+    "timeout_s": 60,
+    "title": "Remove expired or out-of-scope VPN peer",
+    "verification": [
+      {
+        "control": "NET-07",
+        "target": "vpn:VPN-002"
+      },
+      {
+        "control": "NET-06",
+        "target": "vpn:VPN-002"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-05"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 7,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "narrow VPN-002 AllowedIPs to approved scope",
+        "result": {
+          "path": [
+            "vpn",
+            "peers",
+            "VPN-002",
+            "allowed_ips"
+          ]
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 8,
+        "checks": [
+          {
+            "control": "NET-07",
+            "evaluation_id": 728,
+            "reason": "peer valid",
+            "status": "not_applicable",
+            "target": "vpn:VPN-002"
+          },
+          {
+            "control": "NET-06",
+            "evaluation_id": 727,
+            "reason": "peer scope within approved scope",
+            "status": "pass",
+            "target": "vpn:VPN-002"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

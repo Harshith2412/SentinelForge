@@ -1,0 +1,77 @@
+# SentinelForge control catalog (declarative). Evaluator logic: backend/sentinelforge/controls/evaluators.py
+# Framework mappings are author-assigned identifiers only (NIST CSF 2.0 subcategory IDs, NIST SP 800-53 r5
+# control IDs). They are NOT a certified mapping and reproduce no proprietary benchmark text.
+catalog_version: 1
+params:
+  dormant_days: 90
+  heartbeat_max_minutes: 60
+  sensor_max_minutes: 15
+  cert_min_days: 30
+  scan_freshness_days: 7
+  evidence_freshness_hours: 24
+  supported_os: {Ubuntu: ["22.04", "24.04"], Debian: ["12"], Rocky: ["9.4"], Windows: ["11-23H2"], PostgreSQL-sim: ["16"]}
+  package_baseline: {openssl: "3.0.13", auditd: "3.1.2"}
+  admin_ports: [22, 3389]
+controls:
+- {id: INV-01, title: Asset has an accountable owner, domain: INV, severity: medium, targets: [asset], evidence: inventory record, remediation: WF-01, csf: [ID.AM-01], sp800_53: [CM-8]}
+- {id: INV-02, title: No duplicate or stale inventory records, domain: INV, severity: low, targets: [env:inventory], evidence: inventory export, remediation: WF-01, csf: [ID.AM-01], sp800_53: [CM-8]}
+- {id: IAM-01, title: Active user has an approved identity and owner, domain: IAM, severity: high, targets: [identity], evidence: IdP account record, remediation: WF-02, csf: [PR.AA-01], sp800_53: [AC-2]}
+- {id: IAM-02, title: Disabled users cannot obtain new sessions, domain: IAM, severity: high, targets: [identity], evidence: IdP session list, remediation: WF-04, csf: [PR.AA-01], sp800_53: [AC-2]}
+- {id: IAM-03, title: Privileged accounts have required MFA policy, domain: IAM, severity: critical, targets: [identity], evidence: IdP credential policy, remediation: WF-03, csf: [PR.AA-03], sp800_53: ["IA-2(1)"]}
+- {id: IAM-04, title: Group membership matches department baseline, domain: IAM, severity: medium, targets: [identity], evidence: group membership, remediation: WF-03, csf: [PR.AA-05], sp800_53: [AC-2, AC-6]}
+- {id: IAM-05, title: Privileged access grant has valid approval and expiry, domain: IAM, severity: high, targets: [grant], evidence: grant + approval registry, remediation: WF-04, csf: [PR.AA-05], sp800_53: [AC-2, AC-6]}
+- {id: IAM-06, title: Dormant accounts are identified, domain: IAM, severity: medium, targets: [identity], evidence: last login, remediation: WF-02, csf: [PR.AA-01], sp800_53: ["AC-2(3)"]}
+- {id: IAM-07, title: Service account has owner and scoped access, domain: IAM, severity: high, targets: [identity], evidence: service identity record, remediation: WF-02, csf: [PR.AA-05], sp800_53: [AC-6, IA-5]}
+- {id: IAM-08, title: No unauthorized administrator membership, domain: IAM, severity: critical, targets: [env:idp], evidence: privileged group membership, remediation: WF-03, csf: [PR.AA-05], sp800_53: [AC-6]}
+- {id: IAM-09, title: Offboarding revokes applicable sessions and grants, domain: IAM, severity: high, targets: [identity], evidence: sessions and grants, remediation: WF-04, csf: [PR.AA-01], sp800_53: [PS-4, AC-2]}
+- {id: IAM-10, title: Administrative changes are audited, domain: IAM, severity: high, targets: [env:idp], evidence: audit configuration + audit chain, remediation: null, csf: [PR.PS-04], sp800_53: [AU-2, AU-12]}
+- {id: NET-01, title: User and database zones are separated, domain: NET, severity: critical, targets: [env:network], evidence: running ruleset, remediation: WF-06, csf: [PR.IR-01], sp800_53: [SC-7]}
+- {id: NET-02, title: Management interfaces restricted to admin zone, domain: NET, severity: high, targets: [env:network], evidence: running ruleset, remediation: WF-06, csf: [PR.IR-01], sp800_53: [SC-7, AC-17]}
+- {id: NET-03, title: Unapproved inbound paths denied, domain: NET, severity: high, targets: [env:network], evidence: running vs approved rules, remediation: WF-06, csf: [PR.IR-01], sp800_53: [SC-7]}
+- {id: NET-04, title: Unauthorized outbound path detected or denied, domain: NET, severity: medium, targets: [env:network], evidence: observed egress, remediation: WF-06, csf: [DE.CM-01], sp800_53: ["SC-7(5)"]}
+- {id: NET-05, title: Internal API access restricted to approved clients, domain: NET, severity: high, targets: [asset], applies: {asset_type: [app]}, evidence: observed API clients, remediation: WF-15, csf: [PR.AA-05], sp800_53: [AC-3]}
+- {id: NET-06, title: VPN peer scope matches policy, domain: NET, severity: high, targets: [vpn], evidence: peer config, remediation: WF-05, csf: [PR.AA-05], sp800_53: [AC-17]}
+- {id: NET-07, title: Expired or revoked VPN peer loses access, domain: NET, severity: high, targets: [vpn], evidence: peer state, remediation: WF-05, csf: [PR.AA-05], sp800_53: [AC-17, AC-2]}
+- {id: NET-08, title: Firewall configuration drift identified, domain: NET, severity: high, targets: [env:network], evidence: ruleset diff, remediation: WF-06, csf: [PR.PS-01], sp800_53: [CM-3, CM-6]}
+- {id: NET-09, title: Assessment zone isolated from management network, domain: NET, severity: high, targets: [env:network], evidence: running ruleset, remediation: WF-06, csf: [PR.IR-01], sp800_53: [SC-7]}
+- {id: NET-10, title: Network sensor reporting within freshness threshold, domain: NET, severity: medium, targets: [sensor], evidence: sensor heartbeat, remediation: null, csf: [DE.CM-01], sp800_53: [SI-4]}
+- {id: END-01, title: Supported OS and version inventoried, domain: END, severity: medium, targets: [asset], applies: {classification: [simulated], asset_type: [workstation, server, database]}, evidence: OS inventory, remediation: WF-10, csf: [ID.AM-02], sp800_53: [CM-8]}
+- {id: END-02, title: Endpoint monitoring agent heartbeat is current, domain: END, severity: high, targets: [asset], applies: {classification: [simulated], asset_type: [workstation, server, database]}, evidence: agent heartbeat, remediation: WF-09, csf: [DE.CM-09], sp800_53: [SI-4]}
+- {id: END-03, title: Required security package and version present, domain: END, severity: medium, targets: [asset], applies: {asset_type: [workstation, server, database, app]}, evidence: package inventory, remediation: WF-10, csf: [PR.PS-02], sp800_53: [SI-2]}
+- {id: END-04, title: Unapproved listening service identified, domain: END, severity: high, targets: [asset], applies: {classification: [simulated]}, evidence: listener inventory, remediation: WF-11, csf: [PR.PS-01], sp800_53: [CM-7]}
+- {id: END-05, title: Remote administrative access meets policy, domain: END, severity: high, targets: [asset], evidence: remote admin config, remediation: WF-15, csf: [PR.AA-05], sp800_53: [AC-17]}
+- {id: END-06, title: Privileged local group matches baseline, domain: END, severity: high, targets: [asset], applies: {classification: [simulated], asset_type: [workstation, server, database]}, evidence: local admin group, remediation: WF-03, csf: [PR.AA-05], sp800_53: [AC-6]}
+- {id: END-07, title: Required host auditing enabled, domain: END, severity: medium, targets: [asset], applies: {classification: [simulated], asset_type: [workstation, server, database]}, evidence: audit config, remediation: WF-15, csf: [PR.PS-04], sp800_53: [AU-2]}
+- {id: END-08, title: Sensitive configuration file permissions match policy, domain: END, severity: medium, targets: [asset], evidence: file modes, remediation: WF-12, csf: [PR.PS-01], sp800_53: [AC-3, CM-6]}
+- {id: END-09, title: Critical package updates are tracked, domain: END, severity: medium, targets: [asset], applies: {asset_type: [workstation, server, database, app]}, evidence: package inventory + findings, remediation: WF-16, csf: [ID.RA-01], sp800_53: [SI-2]}
+- {id: END-10, title: Quarantine state and allowed management path verified, domain: END, severity: high, targets: [asset], evidence: quarantine state, remediation: WF-08, csf: [RS.MI-01], sp800_53: [IR-4]}
+- {id: VUL-01, title: Asset has current assessment report, domain: VUL, severity: medium, targets: [asset], applies: {classification: [simulated], asset_type: [workstation, server, database, app]}, evidence: scan report, remediation: null, csf: [ID.RA-01], sp800_53: [RA-5]}
+- {id: VUL-02, title: High-risk finding has remediation owner, domain: VUL, severity: high, targets: [asset], evidence: findings, remediation: WF-16, csf: [ID.RA-06], sp800_53: [RA-5, SI-2]}
+- {id: VUL-03, title: Finding deduplicated across repeat reports, domain: VUL, severity: low, targets: [env:findings], evidence: findings, remediation: null, csf: [ID.RA-01], sp800_53: [RA-5]}
+- {id: VUL-04, title: Critical finding has documented SLA, domain: VUL, severity: medium, targets: [env:findings], evidence: findings, remediation: WF-16, csf: [ID.RA-06], sp800_53: [SI-2]}
+- {id: VUL-05, title: Overdue open finding escalated, domain: VUL, severity: medium, targets: [env:findings], evidence: findings, remediation: WF-18, csf: [ID.RA-06], sp800_53: [SI-2]}
+- {id: VUL-06, title: Finding closure requires independent reassessment, domain: VUL, severity: medium, targets: [env:findings], evidence: closure records, remediation: null, csf: [ID.RA-01], sp800_53: [CA-7]}
+- {id: VUL-07, title: Risk exception is scoped and unexpired, domain: VUL, severity: medium, targets: [exception], evidence: exception register, remediation: WF-18, csf: [ID.RA-07], sp800_53: [CA-5]}
+- {id: VUL-08, title: Exploitation and exposure attributes trace to evidence, domain: VUL, severity: low, targets: [env:findings], evidence: attribute provenance, remediation: null, csf: [ID.RA-02], sp800_53: [RA-3]}
+- {id: SEC-01, title: Secret reference has owner, domain: SEC, severity: medium, targets: [secret], evidence: secret metadata, remediation: null, csf: [PR.AA-01], sp800_53: [IA-5]}
+- {id: SEC-02, title: Secret access follows least privilege, domain: SEC, severity: high, targets: [secret], evidence: secret access list, remediation: WF-13, csf: [PR.AA-05], sp800_53: [AC-6]}
+- {id: SEC-03, title: Rotation due dates are tracked, domain: SEC, severity: medium, targets: [secret], evidence: rotation metadata, remediation: WF-13, csf: [PR.AA-01], sp800_53: [IA-5]}
+- {id: SEC-04, title: No raw secret leaked in generated evidence, domain: SEC, severity: critical, targets: [env:evidence], evidence: evidence store scan, remediation: null, csf: [PR.DS-01], sp800_53: [SC-28]}
+- {id: SEC-05, title: Certificates have adequate remaining validity, domain: SEC, severity: high, targets: [cert], evidence: certificate notAfter, remediation: WF-14, csf: [PR.DS-02], sp800_53: [SC-17]}
+- {id: SEC-06, title: TLS trust chain validated, domain: SEC, severity: high, targets: [cert], evidence: chain verification, remediation: WF-14, csf: [PR.DS-02], sp800_53: [SC-8, SC-17]}
+- {id: SEC-07, title: Certificate registry identifies revoked or obsolete credentials, domain: SEC, severity: medium, targets: [env:certs], evidence: certificate registry, remediation: null, csf: [PR.AA-01], sp800_53: [SC-17]}
+- {id: SEC-08, title: Synthetic sensitive-data canary detected in unauthorized location, domain: SEC, severity: medium, targets: [env:dlp], evidence: canary scan, remediation: null, csf: [DE.CM-09], sp800_53: [SI-4]}
+- {id: APP-01, title: Internal API requires valid authentication, domain: APP, severity: critical, targets: [asset], applies: {asset_type: [app]}, evidence: API probe, remediation: WF-15, csf: [PR.AA-03], sp800_53: [IA-2]}
+- {id: APP-02, title: Cross-department resource access denied, domain: APP, severity: high, targets: [asset], applies: {asset_type: [app]}, evidence: API probe, remediation: WF-15, csf: [PR.AA-05], sp800_53: [AC-3]}
+- {id: APP-03, title: Administrative API route requires privileged role, domain: APP, severity: high, targets: [asset], applies: {asset_type: [app]}, evidence: API probe, remediation: WF-15, csf: [PR.AA-05], sp800_53: [AC-6]}
+- {id: APP-04, title: Untrusted input rejected safely, domain: APP, severity: high, targets: [asset], applies: {asset_type: [app]}, evidence: API probe, remediation: WF-15, csf: [PR.PS-06], sp800_53: [SI-10]}
+- {id: APP-05, title: App security event forwarded to controller, domain: APP, severity: medium, targets: [asset], applies: {asset_type: [app]}, evidence: event ingestion, remediation: WF-15, csf: [DE.CM-09], sp800_53: [AU-6]}
+- {id: APP-06, title: Application dependency finding tracked, domain: APP, severity: medium, targets: [asset], applies: {asset_type: [app]}, evidence: dependency inventory, remediation: WF-16, csf: [ID.RA-01], sp800_53: [SA-22, RA-5]}
+- {id: OPS-01, title: Required backup exists within retention interval, domain: OPS, severity: high, targets: [env:backup], evidence: backup index, remediation: WF-17, csf: [PR.DS-11], sp800_53: [CP-9]}
+- {id: OPS-02, title: Backup restore validated in isolated destination, domain: OPS, severity: high, targets: [env:backup], evidence: restore test record, remediation: WF-17, csf: [PR.DS-11], sp800_53: [CP-9, CP-10]}
+- {id: OPS-03, title: Control evidence is recent and hash-verified, domain: OPS, severity: medium, targets: [env:evidence], evidence: evidence manifest, remediation: null, csf: [ID.IM-01], sp800_53: [CA-7]}
+- {id: OPS-04, title: Required configuration baseline is versioned, domain: OPS, severity: medium, targets: [asset], applies: {asset_type: [server, app, database]}, evidence: config repository, remediation: WF-15, csf: [PR.PS-01], sp800_53: [CM-2]}
+- {id: OPS-05, title: Unauthorized configuration drift detected, domain: OPS, severity: high, targets: [asset], applies: {asset_type: [server, app, database]}, evidence: config version, remediation: WF-15, csf: [PR.PS-01], sp800_53: [CM-3, CM-6]}
+- {id: OPS-06, title: Change execution requires valid approval per policy, domain: OPS, severity: high, targets: [env:changes], evidence: job + approval records, remediation: null, csf: [PR.PS-01], sp800_53: [CM-3]}
+- {id: OPS-07, title: Post-remediation verification recorded, domain: OPS, severity: medium, targets: [env:changes], evidence: job steps, remediation: null, csf: [RS.MI-01], sp800_53: [CM-3]}
+- {id: OPS-08, title: Failed change has rollback outcome or escalation, domain: OPS, severity: high, targets: [env:changes], evidence: rollback records, remediation: null, csf: [RC.RP-01], sp800_53: [CM-3, CP-10]}

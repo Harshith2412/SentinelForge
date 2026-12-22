@@ -1,0 +1,32 @@
+{
+  "evaluations": [
+    {
+      "control": "IAM-01",
+      "hash": "4d026536c194391b993f6ca1fba362ab08d8e8cf037e341fdf5e167d570de972",
+      "reason": "identity disabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:old_jdoe"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "817aca7faa95c25347a3fc0c023313084b771171b301f69e5c4595cdee8540a0",
+      "reason": "disabled identity has no sessions and policy blocks new ones",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:old_jdoe"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "ec322bd61c2b8632032121fab26c236076bf727e4eb9c2b2b9f587b303438089",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:old_jdoe"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 4,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

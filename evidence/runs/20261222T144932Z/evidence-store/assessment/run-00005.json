@@ -1,0 +1,24 @@
+{
+  "evaluations": [
+    {
+      "control": "IAM-04",
+      "hash": "1213d3750a9c68c05f6ee4d19ef3dc1bdac90c44a42db1e4c8b8b6504b5e09ca",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:eng_mallory"
+    },
+    {
+      "control": "IAM-08",
+      "hash": "bb3540bd23cccac16614ff019c9d3893b464a48a0fa8071bd23e18fe18c3ae34",
+      "reason": "administrator membership matches approved list",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:idp"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 5,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

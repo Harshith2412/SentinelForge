@@ -1,0 +1,24 @@
+{
+  "evaluations": [
+    {
+      "control": "SEC-02",
+      "hash": "8afe1612c7941407e7cec2fa2d802a536c50683644f6c24f2823c424d197803b",
+      "reason": "accessors match approved list",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-APIKEY"
+    },
+    {
+      "control": "SEC-03",
+      "hash": "11c8f1ed3f1cb27763e3891bb328da3599c6d5e8b314bfe823c5b93a6820c8a3",
+      "reason": "rotation due in 90 days",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-APIKEY"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 15,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

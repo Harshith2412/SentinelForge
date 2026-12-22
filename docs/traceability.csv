@@ -1,0 +1,163 @@
+requirement,description,code_path,test_ids,evidence,profile,status,notes
+REQ-ASSET-20,20+ assets with classification,backend/sentinelforge/providers/simulator.py,test_status_reports_classification,inventory/assets.json,simulation,met,"24 assets: 22 simulated, 2 live_local"
+REQ-CTL-INV-01,Asset has an accountable owner,backend/sentinelforge/controls/evaluators.py,test_inv01_pos_neg,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-INV-02,No duplicate or stale inventory records,backend/sentinelforge/controls/evaluators.py,test_inv02_pos_neg,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-IAM-01,Active user has an approved identity and owner,backend/sentinelforge/controls/evaluators.py,test_control_positive[IAM-01];test_control_negative[IAM-01],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-IAM-02,Disabled users cannot obtain new sessions,backend/sentinelforge/controls/evaluators.py,test_control_positive[IAM-02];test_control_negative[IAM-02],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-IAM-03,Privileged accounts have required MFA policy,backend/sentinelforge/controls/evaluators.py,test_control_positive[IAM-03];test_control_negative[IAM-03],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-IAM-04,Group membership matches department baseline,backend/sentinelforge/controls/evaluators.py,test_control_positive[IAM-04];test_control_negative[IAM-04],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-IAM-05,Privileged access grant has valid approval and expiry,backend/sentinelforge/controls/evaluators.py,test_control_positive[IAM-05];test_control_negative[IAM-05],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-IAM-06,Dormant accounts are identified,backend/sentinelforge/controls/evaluators.py,test_control_positive[IAM-06];test_control_negative[IAM-06],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-IAM-07,Service account has owner and scoped access,backend/sentinelforge/controls/evaluators.py,test_control_positive[IAM-07];test_control_negative[IAM-07],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-IAM-08,No unauthorized administrator membership,backend/sentinelforge/controls/evaluators.py,test_control_positive[IAM-08];test_control_negative[IAM-08],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-IAM-09,Offboarding revokes applicable sessions and grants,backend/sentinelforge/controls/evaluators.py,test_control_positive[IAM-09];test_control_negative[IAM-09],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-IAM-10,Administrative changes are audited,backend/sentinelforge/controls/evaluators.py,test_control_positive[IAM-10];test_control_negative[IAM-10],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-NET-01,User and database zones are separated,backend/sentinelforge/controls/evaluators.py,test_control_positive[NET-01];test_control_negative[NET-01],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-NET-02,Management interfaces restricted to admin zone,backend/sentinelforge/controls/evaluators.py,test_control_positive[NET-02];test_control_negative[NET-02],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-NET-03,Unapproved inbound paths denied,backend/sentinelforge/controls/evaluators.py,test_control_positive[NET-03];test_control_negative[NET-03],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-NET-04,Unauthorized outbound path detected or denied,backend/sentinelforge/controls/evaluators.py,test_control_positive[NET-04];test_control_negative[NET-04],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-NET-05,Internal API access restricted to approved clients,backend/sentinelforge/controls/evaluators.py,test_control_positive[NET-05];test_control_negative[NET-05],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-NET-06,VPN peer scope matches policy,backend/sentinelforge/controls/evaluators.py,test_control_positive[NET-06];test_control_negative[NET-06],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-NET-07,Expired or revoked VPN peer loses access,backend/sentinelforge/controls/evaluators.py,test_control_positive[NET-07];test_control_negative[NET-07],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-NET-08,Firewall configuration drift identified,backend/sentinelforge/controls/evaluators.py,test_control_positive[NET-08];test_control_negative[NET-08],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-NET-09,Assessment zone isolated from management network,backend/sentinelforge/controls/evaluators.py,test_control_positive[NET-09];test_control_negative[NET-09],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-NET-10,Network sensor reporting within freshness threshold,backend/sentinelforge/controls/evaluators.py,test_control_positive[NET-10];test_control_negative[NET-10],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-END-01,Supported OS and version inventoried,backend/sentinelforge/controls/evaluators.py,test_control_positive[END-01];test_control_negative[END-01],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-END-02,Endpoint monitoring agent heartbeat is current,backend/sentinelforge/controls/evaluators.py,test_control_positive[END-02];test_control_negative[END-02],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-END-03,Required security package and version present,backend/sentinelforge/controls/evaluators.py,test_control_positive[END-03];test_control_negative[END-03],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-END-04,Unapproved listening service identified,backend/sentinelforge/controls/evaluators.py,test_control_positive[END-04];test_control_negative[END-04],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-END-05,Remote administrative access meets policy,backend/sentinelforge/controls/evaluators.py,test_control_positive[END-05];test_control_negative[END-05],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-END-06,Privileged local group matches baseline,backend/sentinelforge/controls/evaluators.py,test_control_positive[END-06];test_control_negative[END-06],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-END-07,Required host auditing enabled,backend/sentinelforge/controls/evaluators.py,test_control_positive[END-07];test_control_negative[END-07],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-END-08,Sensitive configuration file permissions match policy,backend/sentinelforge/controls/evaluators.py,test_control_positive[END-08];test_control_negative[END-08];test_end08_live_file_modes,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-END-09,Critical package updates are tracked,backend/sentinelforge/controls/evaluators.py,test_control_positive[END-09];test_control_negative[END-09],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-END-10,Quarantine state and allowed management path verified,backend/sentinelforge/controls/evaluators.py,test_control_positive[END-10];test_control_negative[END-10],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-VUL-01,Asset has current assessment report,backend/sentinelforge/controls/evaluators.py,test_vul01_neg_then_pos;test_vul01_stale_report_fails,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-VUL-02,High-risk finding has remediation owner,backend/sentinelforge/controls/evaluators.py,test_vul02_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-VUL-03,Finding deduplicated across repeat reports,backend/sentinelforge/controls/evaluators.py,test_vul03_unknown_without_findings_then_pass;test_vul03_duplicate_detected,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-VUL-04,Critical finding has documented SLA,backend/sentinelforge/controls/evaluators.py,test_vul04_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-VUL-05,Overdue open finding escalated,backend/sentinelforge/controls/evaluators.py,test_vul05_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-VUL-06,Finding closure requires independent reassessment,backend/sentinelforge/controls/evaluators.py,test_vul06_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-VUL-07,Risk exception is scoped and unexpired,backend/sentinelforge/controls/evaluators.py,test_vul07_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-VUL-08,Exploitation and exposure attributes trace to evidence,backend/sentinelforge/controls/evaluators.py,test_vul08_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-SEC-01,Secret reference has owner,backend/sentinelforge/controls/evaluators.py,test_control_positive[SEC-01];test_control_negative[SEC-01],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-SEC-02,Secret access follows least privilege,backend/sentinelforge/controls/evaluators.py,test_control_positive[SEC-02];test_control_negative[SEC-02],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-SEC-03,Rotation due dates are tracked,backend/sentinelforge/controls/evaluators.py,test_control_positive[SEC-03];test_control_negative[SEC-03],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-SEC-04,No raw secret leaked in generated evidence,backend/sentinelforge/controls/evaluators.py,test_sec04_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-SEC-05,Certificates have adequate remaining validity,backend/sentinelforge/controls/evaluators.py,test_control_positive[SEC-05];test_control_negative[SEC-05],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-SEC-06,TLS trust chain validated,backend/sentinelforge/controls/evaluators.py,test_control_positive[SEC-06];test_control_negative[SEC-06],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-SEC-07,Certificate registry identifies revoked or obsolete credentials,backend/sentinelforge/controls/evaluators.py,test_control_positive[SEC-07];test_control_negative[SEC-07],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-SEC-08,Synthetic sensitive-data canary detected in unauthorized location,backend/sentinelforge/controls/evaluators.py,test_sec08_detection_and_missed_canary,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-APP-01,Internal API requires valid authentication,backend/sentinelforge/controls/evaluators.py,test_control_positive[APP-01];test_control_negative[APP-01],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-APP-02,Cross-department resource access denied,backend/sentinelforge/controls/evaluators.py,test_control_positive[APP-02];test_control_negative[APP-02],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-APP-03,Administrative API route requires privileged role,backend/sentinelforge/controls/evaluators.py,test_control_positive[APP-03];test_control_negative[APP-03],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-APP-04,Untrusted input rejected safely,backend/sentinelforge/controls/evaluators.py,test_control_positive[APP-04];test_control_negative[APP-04],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-APP-05,App security event forwarded to controller,backend/sentinelforge/controls/evaluators.py,test_control_positive[APP-05];test_control_negative[APP-05],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-APP-06,Application dependency finding tracked,backend/sentinelforge/controls/evaluators.py,test_control_positive[APP-06];test_control_negative[APP-06],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-OPS-01,Required backup exists within retention interval,backend/sentinelforge/controls/evaluators.py,test_ops01_ops02_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-OPS-02,Backup restore validated in isolated destination,backend/sentinelforge/controls/evaluators.py,test_ops01_ops02_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-OPS-03,Control evidence is recent and hash-verified,backend/sentinelforge/controls/evaluators.py,test_ops03_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-OPS-04,Required configuration baseline is versioned,backend/sentinelforge/controls/evaluators.py,test_control_positive[OPS-04];test_control_negative[OPS-04],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-OPS-05,Unauthorized configuration drift detected,backend/sentinelforge/controls/evaluators.py,test_control_positive[OPS-05];test_control_negative[OPS-05],assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-OPS-06,Change execution requires valid approval per policy,backend/sentinelforge/controls/evaluators.py,test_ops06_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-OPS-07,Post-remediation verification recorded,backend/sentinelforge/controls/evaluators.py,test_ops07_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-CTL-OPS-08,Failed change has rollback outcome or escalation,backend/sentinelforge/controls/evaluators.py,test_ops08_neg_pos,assessment/pre.json;assessment/post.json,simulation,met,
+REQ-WF-01,Reconcile unowned asset with approved owner,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-01],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-02,Disable unauthorized or dormant identity,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-02],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-03,Remove unauthorized privileged membership,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-03],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-04,Revoke sessions and grants for compromised identity,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-04],remediation/jobs-summary.json,simulation,met,reversible=False
+REQ-WF-05,Remove expired or out-of-scope VPN peer,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-05],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-06,Restore approved firewall policy,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-06],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-07,Quarantine endpoint preserving management access,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-07],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-08,Release endpoint from quarantine after validation,backend/sentinelforge/workflows/defs.py,test_wf08_release_requires_healthy_agent,remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-09,Restore stopped monitoring agent,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-09],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-10,Remediate outdated package,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-10],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-11,Close unapproved network listener,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-11],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-12,Restore approved file permissions,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-12],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-13,Rotate lab service secret with consumer verification,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-13],remediation/jobs-summary.json,simulation,met,reversible=False
+REQ-WF-14,Renew expiring certificate and verify trust,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-14],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-15,Restore versioned application configuration,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-15],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-16,Remediation ticket with proof-of-fix closure,backend/sentinelforge/workflows/defs.py,test_wf16_closes_only_after_proof_of_fix,remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-17,Restore dataset from verified backup to isolated location,backend/sentinelforge/workflows/defs.py,S26,remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-WF-18,Re-evaluate expired exceptions and escalate,backend/sentinelforge/workflows/defs.py,test_workflow_executes_and_verifies[WF-18],remediation/jobs-summary.json,simulation,met,reversible=True
+REQ-SCN-S01,Duplicate inventory ingestion reconciles the same asset,backend/sentinelforge/scenarios.py,test_scenario[S01],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S02,Unowned asset detected and reconciled,backend/sentinelforge/scenarios.py,test_scenario[S02],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S03,Unauthorized user detected and disabled,backend/sentinelforge/scenarios.py,test_scenario[S03],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S04,Privilege drift detected and corrected,backend/sentinelforge/scenarios.py,test_scenario[S04],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S05,Expired privileged access grant rejected and revoked,backend/sentinelforge/scenarios.py,test_scenario[S05],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S06,Dormant identity reported,backend/sentinelforge/scenarios.py,test_scenario[S06],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S07,"Invalid, expired or wrongly scoped token denied",backend/sentinelforge/scenarios.py,test_scenario[S07],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S08,Cross-department API access denied,backend/sentinelforge/scenarios.py,test_scenario[S08],scenarios/results.json,simulation,met,SIMULATED+LIVE_LOCAL
+REQ-SCN-S09,Non-approver cannot approve a change,backend/sentinelforge/scenarios.py,test_scenario[S09],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S10,Operator cannot bypass approval through direct API,backend/sentinelforge/scenarios.py,test_scenario[S10],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S11,Approval invalidated by changed plan or changed environment,backend/sentinelforge/scenarios.py,test_scenario[S11],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S12,Network policy blocks unauthorized test connectivity,backend/sentinelforge/scenarios.py,test_scenario[S12],scenarios/results.json,simulation,met,SIMULATED+CONTRACT_TESTED
+REQ-SCN-S13,Network configuration drift restored,backend/sentinelforge/scenarios.py,test_scenario[S13],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S14,Revoked or out-of-scope VPN peer loses access,backend/sentinelforge/scenarios.py,test_scenario[S14],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S15,Missing endpoint heartbeat produces alert,backend/sentinelforge/scenarios.py,test_scenario[S15],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S16,Test endpoint quarantine and release verified,backend/sentinelforge/scenarios.py,test_scenario[S16],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S17,Approved vulnerability report ingested and deduplicated,backend/sentinelforge/scenarios.py,test_scenario[S17],scenarios/results.json,simulation,met,CONTRACT_TESTED
+REQ-SCN-S18,Missing exploitability data retained as unknown,backend/sentinelforge/scenarios.py,test_scenario[S18],scenarios/results.json,simulation,met,CONTRACT_TESTED
+REQ-SCN-S19,Risk priority changes with documented asset criticality,backend/sentinelforge/scenarios.py,test_scenario[S19],scenarios/results.json,simulation,met,CONTRACT_TESTED
+REQ-SCN-S20,Overdue remediation appears in SLA queue and escalates,backend/sentinelforge/scenarios.py,test_scenario[S20],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S21,Finding reopens when failed verification recurs,backend/sentinelforge/scenarios.py,test_scenario[S21],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S22,Certificate expiry detected and renewal validated,backend/sentinelforge/scenarios.py,test_scenario[S22],scenarios/results.json,simulation,met,LIVE_LOCAL
+REQ-SCN-S23,Secret rotation completes without leaking secret values,backend/sentinelforge/scenarios.py,test_scenario[S23],scenarios/results.json,simulation,met,SIMULATED+LIVE_LOCAL
+REQ-SCN-S24,Synthetic sensitive-data canary produces evidence,backend/sentinelforge/scenarios.py,test_scenario[S24],scenarios/results.json,simulation,met,LIVE_LOCAL
+REQ-SCN-S25,Configuration hardening drift detected and remediated,backend/sentinelforge/scenarios.py,test_scenario[S25],scenarios/results.json,simulation,met,LIVE_LOCAL
+REQ-SCN-S26,Backup restored and contents verified,backend/sentinelforge/scenarios.py,test_scenario[S26],scenarios/results.json,simulation,met,LIVE_LOCAL
+REQ-SCN-S27,Connector timeout handled with bounded retry,backend/sentinelforge/scenarios.py,test_scenario[S27],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S28,Duplicate job submission does not repeat change,backend/sentinelforge/scenarios.py,test_scenario[S28],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S29,Injected post-condition failure triggers rollback and re-check,backend/sentinelforge/scenarios.py,test_scenario[S29],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S30,Out-of-scope assessment target rejected,backend/sentinelforge/scenarios.py,test_scenario[S30],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S31,Evidence hash mismatch detected,backend/sentinelforge/scenarios.py,test_scenario[S31],scenarios/results.json,simulation,met,LIVE_LOCAL
+REQ-SCN-S32,Unknown or unavailable control source never reported as pass,backend/sentinelforge/scenarios.py,test_scenario[S32],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S33,Incident exercise RB-01: compromised user,backend/sentinelforge/scenarios.py,test_scenario[S33],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S34,Incident exercise RB-05: endpoint loss of visibility,backend/sentinelforge/scenarios.py,test_scenario[S34],scenarios/results.json,simulation,met,SIMULATED
+REQ-SCN-S35,Incident exercise RB-07: misconfiguration drift,backend/sentinelforge/scenarios.py,test_scenario[S35],scenarios/results.json,simulation,met,SIMULATED
+REQ-INT-keycloak,identity,backend/sentinelforge/auth/tokens.py (TokenVerifier + oidc_key_resolver),,integration-manifest.yaml,local-core,partial (contract only),fixture-tested
+REQ-INT-freeipa,identity,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-samba-ad,identity,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-jumpserver,privileged-access,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-opnsense,network,lab simulator network.running_rules,,integration-manifest.yaml,local-extended,not met,alternative
+REQ-INT-nftables,network,scripts/render_nftables.py,,integration-manifest.yaml,local-extended,not met,deployable-not-run
+REQ-INT-wireguard,vpn,simulator vpn.peers + WF-05,,integration-manifest.yaml,local-extended,partial (simulated),simulated
+REQ-INT-headscale,vpn,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-wazuh,endpoint,simulator assets.*.agent + WF-09,,integration-manifest.yaml,local-extended,partial (simulated),simulated
+REQ-INT-osquery,endpoint,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-suricata,network-monitoring,backend/sentinelforge/events.py (parse_suricata_eve),,integration-manifest.yaml,local-extended,partial (contract only),fixture-tested
+REQ-INT-zeek,network-monitoring,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-wireshark-tshark,network-monitoring,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-netbox,asset-management,backend/sentinelforge/core.py (netbox_to_records),,integration-manifest.yaml,local-extended,partial (contract only),fixture-tested
+REQ-INT-glpi,asset-management,,,integration-manifest.yaml,local-extended,not met,alternative
+REQ-INT-greenbone-openvas,vulnerability-assessment,backend/sentinelforge/findings.py (ingest_openvas),,integration-manifest.yaml,local-extended,partial (contract only),fixture-tested
+REQ-INT-nuclei,vulnerability-assessment,backend/sentinelforge/findings.py (ingest_nuclei),,integration-manifest.yaml,local-extended,partial (contract only),fixture-tested
+REQ-INT-openscap,hardening,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-lynis,hardening,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-ansible,configuration,infrastructure/ansible/,,integration-manifest.yaml,local-extended,not met,deployable-not-run
+REQ-INT-openbao,secrets,"WF-13 rotate (var/vault-sim, 0600 files)",,integration-manifest.yaml,local-extended,not met,alternative
+REQ-INT-step-ca,certificates,,,integration-manifest.yaml,local-extended,not met,alternative
+REQ-INT-openssl,certificates,backend/sentinelforge/providers/pki.py,,integration-manifest.yaml,simulation,met (live),live-verified
+REQ-INT-opendlp,data-protection,,,integration-manifest.yaml,local-extended,not met,alternative
+REQ-INT-yara,data-protection,backend/sentinelforge/providers/labfs.py (scan_canaries),,integration-manifest.yaml,simulation,not met,alternative
+REQ-INT-metasploit-framework,authorized-assessment,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-sqlmap,authorized-assessment,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-ciso-assistant-community,compliance,backend/sentinelforge/reporting.py (export_compliance),,integration-manifest.yaml,local-extended,partial (contract only),fixture-tested
+REQ-INT-defectdojo,vulnerability-tracking,,,integration-manifest.yaml,local-extended,not met,alternative
+REQ-INT-restic,backup,,,integration-manifest.yaml,local-extended,not met,alternative
+REQ-INT-borgbackup,backup,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-sqlite-backup-engine,backup,backend/sentinelforge/providers/backup.py,,integration-manifest.yaml,simulation,met (live),live-verified
+REQ-INT-prometheus,metrics,GET /metrics (text exposition),,integration-manifest.yaml,local-extended,partial (contract only),fixture-tested
+REQ-INT-grafana,metrics,infrastructure/compose/grafana-dashboard.json,,integration-manifest.yaml,local-extended,not met,deployable-not-run
+REQ-INT-postgresql,database,,,integration-manifest.yaml,local-extended,not met,deployable-not-run
+REQ-INT-python,engineering,"backend/, cli/, scripts/",,integration-manifest.yaml,simulation,met (live),live-verified
+REQ-INT-bash,engineering,scripts/*.sh,,integration-manifest.yaml,simulation,met (live),live-verified
+REQ-INT-go,engineering,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-INT-powershell,engineering,,,integration-manifest.yaml,local-extended,not met,deferred
+REQ-SEC-OIDC,OIDC verification iss/aud/sig/exp,auth/tokens.py,test_token_rejections;test_oidc_keycloak_style_realm_roles_contract,,simulation,met (contract for Keycloak),
+REQ-SEC-RBAC,Server-side RBAC and dept scope,auth/rbac.py;api/app.py,test_rbac_matrix;test_cross_department_object_access_is_404,,simulation,met,
+REQ-SEC-AUDIT,Tamper-evident audit,audit.py,test_audit_chain_verifies_and_detects_tamper,,simulation,"met (tamper-evident, not immutable)",
+REQ-SEC-SSRF,Target scope / SSRF,scope.py,test_scope_url_blocks_metadata_and_unlisted_loopback;S30,,simulation,met,
+REQ-DB-PG,PostgreSQL validation,compose.yaml,,,simulation,not met (PostgreSQL unavailable),
+REQ-UI-SCREENSHOT,Screenshots of running UI,backend/sentinelforge/ui,test_ui_served_and_unknown_files_refused,,simulation,not met (no browser),
+REQ-CLOUD,Cloud-ready templates,infrastructure/opentofu,,,simulation,partial (written; tofu validate not run),

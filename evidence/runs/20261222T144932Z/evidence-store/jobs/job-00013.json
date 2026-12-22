@@ -1,0 +1,173 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "693e105703f18893e8649e1d59accf6cf646baae7ddcce58e73201806725672a",
+      "version": 1
+    }
+  ],
+  "job": 13,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "Finance",
+    "dry_run": [
+      {
+        "after": "(live/db action)",
+        "before": 3,
+        "desc": "generate version 4 in vault simulator",
+        "op": "live",
+        "seq": 1
+      },
+      {
+        "after": 4,
+        "before": 3,
+        "desc": "activate version 4",
+        "op": "set",
+        "seq": 2
+      },
+      {
+        "after": {
+          "fin-app-01": 4
+        },
+        "before": {
+          "fin-app-01": 3
+        },
+        "desc": "update dependent consumers",
+        "op": "set",
+        "seq": 3
+      },
+      {
+        "after": "2027-03-01T12:00:00Z",
+        "before": "2026-11-22T12:00:00Z",
+        "desc": "set next rotation due date",
+        "op": "set",
+        "seq": 4
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 13,
+    "impact": "consumers reload credentials",
+    "params": {},
+    "plan_hash": "693e105703f18893e8649e1d59accf6cf646baae7ddcce58e73201806725672a",
+    "requested_by": "olu.operator",
+    "reversible": false,
+    "risk": "high",
+    "rollback_strategy": "irreversible: previous value is retired; failures escalate",
+    "safety_scope": "one secret and its consumers",
+    "status": "completed",
+    "target": "secret:SEC-DBCRED",
+    "timeout_s": 60,
+    "title": "Rotate lab service secret with consumer verification",
+    "verification": [
+      {
+        "control": "SEC-03",
+        "target": "secret:SEC-DBCRED"
+      },
+      {
+        "control": "SEC-02",
+        "target": "secret:SEC-DBCRED"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-13"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 13,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "generate version 4 in vault simulator",
+        "result": {
+          "fingerprint": "560628908a91",
+          "version": 4
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "activate version 4",
+        "result": {
+          "path": [
+            "secrets",
+            "SEC-DBCRED",
+            "version"
+          ]
+        }
+      },
+      "name": "apply:2",
+      "seq": 2,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "update dependent consumers",
+        "result": {
+          "path": [
+            "secrets",
+            "SEC-DBCRED",
+            "consumer_versions"
+          ]
+        }
+      },
+      "name": "apply:3",
+      "seq": 3,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "set next rotation due date",
+        "result": {
+          "path": [
+            "secrets",
+            "SEC-DBCRED",
+            "rotation_due"
+          ]
+        }
+      },
+      "name": "apply:4",
+      "seq": 4,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 14,
+        "checks": [
+          {
+            "control": "SEC-03",
+            "evaluation_id": 737,
+            "reason": "rotation due in 90 days",
+            "status": "pass",
+            "target": "secret:SEC-DBCRED"
+          },
+          {
+            "control": "SEC-02",
+            "evaluation_id": 736,
+            "reason": "accessors match approved list",
+            "status": "pass",
+            "target": "secret:SEC-DBCRED"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

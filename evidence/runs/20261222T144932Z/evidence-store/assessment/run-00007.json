@@ -1,0 +1,24 @@
+{
+  "evaluations": [
+    {
+      "control": "NET-06",
+      "hash": "304f13af3f8202c38ed9f4338e0b8efcc2012ec72b73b38a7eef982ce3f3a712",
+      "reason": "peer revoked",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "vpn:VPN-003"
+    },
+    {
+      "control": "NET-07",
+      "hash": "3f05c590bb87f98ae6eb66dcddcb758e5d02d56df28790c6c95366c1dd4b1a7d",
+      "reason": "expired/revoked peer has no access",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "vpn:VPN-003"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 7,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

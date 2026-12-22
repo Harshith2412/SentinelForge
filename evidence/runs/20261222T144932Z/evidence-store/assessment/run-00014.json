@@ -1,0 +1,24 @@
+{
+  "evaluations": [
+    {
+      "control": "SEC-02",
+      "hash": "9b798fb4738c3e689c5bd8fbc6d8b6d885cf05e8b8566532535f7c0de7c3e482",
+      "reason": "accessors match approved list",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-DBCRED"
+    },
+    {
+      "control": "SEC-03",
+      "hash": "85f9fe3720ad8142739d2700a2ecd37e7c7fca9c1729e61a1c1d21f8f51dce8f",
+      "reason": "rotation due in 90 days",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-DBCRED"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 14,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

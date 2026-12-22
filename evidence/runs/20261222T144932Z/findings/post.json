@@ -1,0 +1,1525 @@
+{
+  "items": [
+    {
+      "asset": "asset:fin-app-01",
+      "attribute_provenance": {
+        "cvss": "openvas:openvas-c235ac04869e#1.3.6.1.4.1.25623.1.0.990001",
+        "epss": "fixture:exploit-attributes-SYNTHETIC.json (SYNTHETIC, NOT AUTHORITATIVE - not FIRST EPSS or CISA KEV data)#CVE-2099-0001",
+        "kev": "fixture:exploit-attributes-SYNTHETIC.json (SYNTHETIC, NOT AUTHORITATIVE - not FIRST EPSS or CISA KEV data)#CVE-2099-0001"
+      },
+      "control": null,
+      "cvss": 7.5,
+      "department": "Finance",
+      "due_at": "2026-12-31T12:00:00Z",
+      "epss": 0.42,
+      "escalated": false,
+      "fingerprint": "37b448475ca545d437e84940259460f8004b52bea978e762f718db001c2164f1",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from nuclei",
+          "status": "open"
+        }
+      ],
+      "id": 49,
+      "kev": true,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": null,
+      "risk": {
+        "components": {
+          "base": 7.5,
+          "base_source": "cvss",
+          "criticality_weight": 1.2,
+          "epss_bonus": 8.4,
+          "exposure_weight": 1.1,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 15.0,
+          "raw": 92.7,
+          "unknown": []
+        },
+        "policy_version": "risk-v1",
+        "priority": "P1",
+        "score": 92.7
+      },
+      "schema_version": "1.0",
+      "severity": "high",
+      "source": "nuclei",
+      "source_ref": "sf-lab-openssl-version",
+      "status": "open",
+      "ticket": null,
+      "title": "Outdated OpenSSL banner (lab template)",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:eng-build-01",
+      "attribute_provenance": {
+        "cvss": "nuclei:nuclei-1f641c02226b#sf-lab-redis-unauth"
+      },
+      "control": null,
+      "cvss": 9.1,
+      "department": "Engineering",
+      "due_at": "2026-12-08T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "7d89877a64d3b9c2039b27b477880639ccf9b87a21d16fdb06e3f30120757090",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from nuclei",
+          "status": "open"
+        }
+      ],
+      "id": 50,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 1,
+      "owner": null,
+      "risk": {
+        "components": {
+          "base": 9.1,
+          "base_source": "cvss",
+          "criticality_weight": 1.2,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.1,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 84.08,
+          "unknown": [
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P2",
+        "score": 84.1
+      },
+      "schema_version": "1.0",
+      "severity": "critical",
+      "source": "nuclei",
+      "source_ref": "sf-lab-redis-unauth",
+      "status": "open",
+      "ticket": null,
+      "title": "Redis without authentication (lab template)",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:fin-app-01",
+      "attribute_provenance": {},
+      "control": "OPS-05",
+      "cvss": null,
+      "department": "Finance",
+      "due_at": "2026-12-31T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "c734a2bdca6fe7fcd020ecd5dd10c3c591f5c808766a139e2375e1cbc691675c",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 54,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "m.ferreira",
+      "risk": {
+        "components": {
+          "base": 7.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.2,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.1,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 64.68,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P2",
+        "score": 64.7
+      },
+      "schema_version": "1.0",
+      "severity": "high",
+      "source": "sentinelforge-policy",
+      "source_ref": "OPS-05@asset:fin-app-01",
+      "status": "open",
+      "ticket": null,
+      "title": "OPS-05: Unauthorized configuration drift detected",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:eng-build-01",
+      "attribute_provenance": {},
+      "control": "VUL-02",
+      "cvss": null,
+      "department": "Engineering",
+      "due_at": "2026-12-31T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "3bc210f5d353f977a3b9f89b5ffb09fb8e6fb49a5256826fae4366ace58673bc",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 55,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 1,
+      "owner": "e.vance",
+      "risk": {
+        "components": {
+          "base": 7.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.2,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.1,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 64.68,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P2",
+        "score": 64.7
+      },
+      "schema_version": "1.0",
+      "severity": "high",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-02@asset:eng-build-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-02: High-risk finding has remediation owner",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:fin-app-01",
+      "attribute_provenance": {},
+      "control": "VUL-02",
+      "cvss": null,
+      "department": "Finance",
+      "due_at": "2026-12-31T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "0d936f8943f677bbef907981c7866a921e560040361fcfda68e5c0463ca6cb97",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 56,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 1,
+      "owner": "m.ferreira",
+      "risk": {
+        "components": {
+          "base": 7.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.2,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.1,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 64.68,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P2",
+        "score": 64.7
+      },
+      "schema_version": "1.0",
+      "severity": "high",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-02@asset:fin-app-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-02: High-risk finding has remediation owner",
+      "verification_ref": null
+    },
+    {
+      "asset": "identity:it_root2",
+      "attribute_provenance": {},
+      "control": "IAM-03",
+      "cvss": null,
+      "department": "IT-Security",
+      "due_at": "2026-12-08T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "fb52c1ce60d5d66422f9791a99be013ed066d323980ad7065244c631e9976870",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 4,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": null,
+      "risk": {
+        "components": {
+          "base": 9.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.0,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 63.0,
+          "unknown": [
+            "cvss",
+            "asset_criticality",
+            "exposure",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P2",
+        "score": 63.0
+      },
+      "schema_version": "1.0",
+      "severity": "critical",
+      "source": "sentinelforge-policy",
+      "source_ref": "IAM-03@identity:it_root2",
+      "status": "open",
+      "ticket": null,
+      "title": "IAM-03: Privileged accounts have required MFA policy",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:ops-mon-01",
+      "attribute_provenance": {},
+      "control": "END-04",
+      "cvss": null,
+      "department": "Operations",
+      "due_at": "2026-12-31T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "508169f9f6a11bfb46cd8c8db014bea3ab5cd2a405f8c47343abe3963c73354e",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 53,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 3,
+      "owner": "t.nakamura",
+      "risk": {
+        "components": {
+          "base": 7.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.2,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 58.8,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 58.8
+      },
+      "schema_version": "1.0",
+      "severity": "high",
+      "source": "sentinelforge-policy",
+      "source_ref": "END-04@asset:ops-mon-01",
+      "status": "open",
+      "ticket": null,
+      "title": "END-04: Unapproved listening service identified",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:mgmt-jump-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "IT-Security",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "7c20cb0b2882640d05d5496926868823d4b1af934264ad72300f054a1f1d42a8",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 29,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "a.haddad",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.4,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 49.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 49.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:mgmt-jump-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:fin-db-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "Finance",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "09a97c3bf11d0972acb4d5b6146d3bbca41332cf9990a45538034c60fb84bc12",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 32,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "m.ferreira",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.4,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 49.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 49.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:fin-db-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:hr-db-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "HR",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "05c94a817892e25b7280925acef447b014fe9cbf62b9553d3b1456520ce11a3f",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 35,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "l.mbeki",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.4,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 49.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 49.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:hr-db-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:idp-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "IT-Security",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "6f19c0fea93030fbef6c79b5eaf5dc3990d607ada420bd73cae46c864f605311",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 41,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "a.haddad",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.4,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 49.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 49.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:idp-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "identity:hr_leaver",
+      "attribute_provenance": {},
+      "control": "IAM-02",
+      "cvss": null,
+      "department": "HR",
+      "due_at": "2026-12-31T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "9b76b38059fa7a851183042969b82d96f9243c30248d34f07daa812f86e9d409",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 3,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": null,
+      "risk": {
+        "components": {
+          "base": 7.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.0,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 49.0,
+          "unknown": [
+            "cvss",
+            "asset_criticality",
+            "exposure",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 49.0
+      },
+      "schema_version": "1.0",
+      "severity": "high",
+      "source": "sentinelforge-policy",
+      "source_ref": "IAM-02@identity:hr_leaver",
+      "status": "open",
+      "ticket": null,
+      "title": "IAM-02: Disabled users cannot obtain new sessions",
+      "verification_ref": null
+    },
+    {
+      "asset": "grant:GR-004",
+      "attribute_provenance": {},
+      "control": "IAM-05",
+      "cvss": null,
+      "department": "Finance",
+      "due_at": "2026-12-31T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "4bc57a578134f7ffa43bdfdeb43500fa4dd54e341266450a5959d5e35fb11426",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 6,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": null,
+      "risk": {
+        "components": {
+          "base": 7.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.0,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 49.0,
+          "unknown": [
+            "cvss",
+            "asset_criticality",
+            "exposure",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 49.0
+      },
+      "schema_version": "1.0",
+      "severity": "high",
+      "source": "sentinelforge-policy",
+      "source_ref": "IAM-05@grant:GR-004",
+      "status": "open",
+      "ticket": null,
+      "title": "IAM-05: Privileged access grant has valid approval and expiry",
+      "verification_ref": null
+    },
+    {
+      "asset": "identity:svc_report",
+      "attribute_provenance": {},
+      "control": "IAM-07",
+      "cvss": null,
+      "department": "Finance",
+      "due_at": "2026-12-31T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "6033cba4864a18d9003e57b3bce7b6c02742eb7e470443e3eaeae17154172b70",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 8,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": null,
+      "risk": {
+        "components": {
+          "base": 7.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.0,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 49.0,
+          "unknown": [
+            "cvss",
+            "asset_criticality",
+            "exposure",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 49.0
+      },
+      "schema_version": "1.0",
+      "severity": "high",
+      "source": "sentinelforge-policy",
+      "source_ref": "IAM-07@identity:svc_report",
+      "status": "open",
+      "ticket": null,
+      "title": "IAM-07: Service account has owner and scoped access",
+      "verification_ref": null
+    },
+    {
+      "asset": "identity:hr_leaver",
+      "attribute_provenance": {},
+      "control": "IAM-09",
+      "cvss": null,
+      "department": "HR",
+      "due_at": "2026-12-31T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "82576ee3fe815ff41ab5ef454e7620ab641b205e21eccd3787327b4238b3c890",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 10,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": null,
+      "risk": {
+        "components": {
+          "base": 7.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.0,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 49.0,
+          "unknown": [
+            "cvss",
+            "asset_criticality",
+            "exposure",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 49.0
+      },
+      "schema_version": "1.0",
+      "severity": "high",
+      "source": "sentinelforge-policy",
+      "source_ref": "IAM-09@identity:hr_leaver",
+      "status": "open",
+      "ticket": null,
+      "title": "IAM-09: Offboarding revokes applicable sessions and grants",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:eng-git-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "Engineering",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "4dad900601f53a35ef14bf73df4b04dbeb9b274df1d50b80b4f6c8ff9d6c1c6a",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 25,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "k.osei",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.2,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.1,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 46.2,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 46.2
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:eng-git-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:hr-app-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "HR",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "bbd0188678a0776fe3a904403839c72afe49713c26bd4db347b77a5dd63ff85e",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 34,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "l.mbeki",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.2,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.1,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 46.2,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 46.2
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:hr-app-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:ops-mon-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "Operations",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "6a8f229c41fc1caac6db9cc72d71d8b1e190477441aa456d4a3e50de68569253",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 37,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "t.nakamura",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.2,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 42.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 42.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:ops-mon-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:ops-backup-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "Operations",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "3796a0ba69c910499bc9ef08c3c28f54bfc18b5869ab39be786da461d4c04178",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 38,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "t.nakamura",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.2,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 42.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 42.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:ops-backup-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:eng-ws-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "Engineering",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "8b74421d4e7cfde4d9869225c31d99eca75cbbd82201a2c367f630fd8fa823c9",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 22,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "e.vance",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.0,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.2,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 42.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 42.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:eng-ws-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:eng-ws-02",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "Engineering",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "93904055f7c50b56d83a8ab622f356535e88446532d15c007a408f28399ac9c0",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 23,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "k.osei",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.0,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.2,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 42.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 42.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:eng-ws-02",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:it-ws-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "IT-Security",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "18147eac026fe486f7d577c57f7d905b335153283326b0247b62c2b5a09c7eab",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 26,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "r.ndlovu",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.0,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.2,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 42.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 42.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:it-ws-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:fin-ws-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "Finance",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "6ea0b009b2fbabe79806c8c82ad9a37ede680af158b7d41d8a8212cbaf475488",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 30,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "m.ferreira",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.0,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.2,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 42.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 42.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:fin-ws-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:hr-ws-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "HR",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "5079f72f764c1e7c445bc4fc6ea56c165002179e45884bb975f053588c65d4fd",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 33,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "l.mbeki",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.0,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.2,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 42.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 42.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:hr-ws-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:ops-sensor-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "Operations",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "eb1f27926b0236bf06572ba68dbd106eff486619372c53cc63b410b93c4398be",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 39,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "t.nakamura",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.0,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 35.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 35.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:ops-sensor-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:ops-ws-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "Operations",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "a382973991d9107bb8f7614307ab858d090d646c55e75831ee0ad1bab73a5b72",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 36,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "t.nakamura",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 0.8,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.2,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 33.6,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 33.6
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:ops-ws-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:api-gw-01",
+      "attribute_provenance": {},
+      "control": null,
+      "cvss": null,
+      "department": "Engineering",
+      "due_at": "2027-05-30T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "2ffe86d8ae2c1d2da5b4b21c1433cb306a1f5d668789d9b2a18e463ec4ee6d3a",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from nuclei",
+          "status": "open"
+        }
+      ],
+      "id": 51,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 1,
+      "owner": null,
+      "risk": {
+        "components": {
+          "base": 3.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.4,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.1,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 32.34,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P3",
+        "score": 32.3
+      },
+      "schema_version": "1.0",
+      "severity": "low",
+      "source": "nuclei",
+      "source_ref": "sf-lab-missing-hsts",
+      "status": "open",
+      "ticket": null,
+      "title": "Missing HSTS header (lab template)",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:sec-scan-01",
+      "attribute_provenance": {},
+      "control": "VUL-01",
+      "cvss": null,
+      "department": "IT-Security",
+      "due_at": "2027-03-01T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "bae5db843506d136ee5a5eb91242c0aa38a94d07dbf5071b6cd7a07516a6f142",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from sentinelforge-policy",
+          "status": "open"
+        }
+      ],
+      "id": 28,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 2,
+      "owner": "a.haddad",
+      "risk": {
+        "components": {
+          "base": 5.0,
+          "base_source": "severity_default",
+          "criticality_weight": 1.0,
+          "epss_bonus": 0.0,
+          "exposure_weight": 0.8,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 28.0,
+          "unknown": [
+            "cvss",
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P4",
+        "score": 28.0
+      },
+      "schema_version": "1.0",
+      "severity": "medium",
+      "source": "sentinelforge-policy",
+      "source_ref": "VUL-01@asset:sec-scan-01",
+      "status": "open",
+      "ticket": null,
+      "title": "VUL-01: Asset has current assessment report",
+      "verification_ref": null
+    },
+    {
+      "asset": "asset:sec-siem-01",
+      "attribute_provenance": {
+        "cvss": "openvas:openvas-c235ac04869e#1.3.6.1.4.1.25623.1.0.990002"
+      },
+      "control": null,
+      "cvss": 2.6,
+      "department": "IT-Security",
+      "due_at": "2027-05-30T12:00:00Z",
+      "epss": null,
+      "escalated": false,
+      "fingerprint": "5e0923dcb51ae2cd3dc4f230d63356b8f8fe5104c8897f44e0a54e0aaae6ae9c",
+      "first_seen": "2026-12-01T12:00:00Z",
+      "history": [
+        {
+          "at": "2026-12-01T12:00:00Z",
+          "note": "created from openvas",
+          "status": "open"
+        }
+      ],
+      "id": 52,
+      "kev": null,
+      "last_seen": "2026-12-01T12:00:00Z",
+      "occurrences": 1,
+      "owner": null,
+      "risk": {
+        "components": {
+          "base": 2.6,
+          "base_source": "cvss",
+          "criticality_weight": 1.4,
+          "epss_bonus": 0.0,
+          "exposure_weight": 1.0,
+          "formula": "7*base*crit_w*exposure_w + kev_bonus + epss_bonus, clamped 0..100",
+          "kev_bonus": 0.0,
+          "raw": 25.48,
+          "unknown": [
+            "kev",
+            "epss"
+          ]
+        },
+        "policy_version": "risk-v1",
+        "priority": "P4",
+        "score": 25.5
+      },
+      "schema_version": "1.0",
+      "severity": "low",
+      "source": "openvas",
+      "source_ref": "1.3.6.1.4.1.25623.1.0.990002",
+      "status": "open",
+      "ticket": null,
+      "title": "Lab: SSH weak MAC algorithms",
+      "verification_ref": null
+    }
+  ],
+  "total": 29
+}

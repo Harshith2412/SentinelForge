@@ -1,0 +1,168 @@
+{
+  "assessment_post": {
+    "exception": 0,
+    "fail": 25,
+    "not_applicable": 348,
+    "pass": 341,
+    "unknown": 0
+  },
+  "assessment_pre": {
+    "exception": 0,
+    "fail": 48,
+    "not_applicable": 349,
+    "pass": 316,
+    "unknown": 1
+  },
+  "by_domain_post": {
+    "APP": {
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 133,
+      "pass": 11,
+      "unknown": 0
+    },
+    "END": {
+      "exception": 0,
+      "fail": 1,
+      "not_applicable": 59,
+      "pass": 180,
+      "unknown": 0
+    },
+    "IAM": {
+      "exception": 0,
+      "fail": 5,
+      "not_applicable": 83,
+      "pass": 52,
+      "unknown": 0
+    },
+    "INV": {
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 25,
+      "unknown": 0
+    },
+    "NET": {
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 26,
+      "pass": 12,
+      "unknown": 0
+    },
+    "OPS": {
+      "exception": 0,
+      "fail": 1,
+      "not_applicable": 20,
+      "pass": 33,
+      "unknown": 0
+    },
+    "SEC": {
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 2,
+      "pass": 18,
+      "unknown": 0
+    },
+    "VUL": {
+      "exception": 0,
+      "fail": 18,
+      "not_applicable": 25,
+      "pass": 10,
+      "unknown": 0
+    }
+  },
+  "by_domain_pre": {
+    "APP": {
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 133,
+      "pass": 11,
+      "unknown": 0
+    },
+    "END": {
+      "exception": 0,
+      "fail": 6,
+      "not_applicable": 59,
+      "pass": 175,
+      "unknown": 0
+    },
+    "IAM": {
+      "exception": 0,
+      "fail": 9,
+      "not_applicable": 80,
+      "pass": 51,
+      "unknown": 0
+    },
+    "INV": {
+      "exception": 0,
+      "fail": 1,
+      "not_applicable": 0,
+      "pass": 24,
+      "unknown": 0
+    },
+    "NET": {
+      "exception": 0,
+      "fail": 5,
+      "not_applicable": 25,
+      "pass": 8,
+      "unknown": 0
+    },
+    "OPS": {
+      "exception": 0,
+      "fail": 3,
+      "not_applicable": 23,
+      "pass": 27,
+      "unknown": 1
+    },
+    "SEC": {
+      "exception": 0,
+      "fail": 4,
+      "not_applicable": 2,
+      "pass": 14,
+      "unknown": 0
+    },
+    "VUL": {
+      "exception": 0,
+      "fail": 20,
+      "not_applicable": 27,
+      "pass": 6,
+      "unknown": 0
+    }
+  },
+  "coverage_post": {
+    "denominator": 366,
+    "formula": "pass / (pass + fail + unknown + exception); not_applicable excluded",
+    "numerator": 341,
+    "ratio": 0.9317,
+    "sample_size": 714
+  },
+  "coverage_pre": {
+    "denominator": 365,
+    "formula": "pass / (pass + fail + unknown + exception); not_applicable excluded",
+    "numerator": 316,
+    "ratio": 0.8658,
+    "sample_size": 714
+  },
+  "findings_by_status_final": {
+    "closed": 27,
+    "in_progress": 0,
+    "open": 29,
+    "reopened": 0,
+    "risk_accepted": 0
+  },
+  "note": "Pre/post reflect SIMULATED environment plus LIVE_LOCAL checks; seeded defects, not real incidents.",
+  "open_findings_post": 29,
+  "open_findings_pre": 52,
+  "priority_post": {
+    "P1": 1,
+    "P2": 5,
+    "P3": 21,
+    "P4": 2
+  },
+  "priority_pre": {
+    "P1": 1,
+    "P2": 6,
+    "P3": 43,
+    "P4": 2
+  }
+}

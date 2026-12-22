@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="sans-serif" font-size="11">
+<title>Open findings by priority (risk-v1)</title><text x="50" y="20" font-size="14" font-weight="bold">Open findings by priority (risk-v1)</text>
+<line x1="50" y1="250" x2="710" y2="250" stroke="#333"/>
+<rect x="56.0" y="245.8" width="14" height="4.2" fill="#8a6300"><title>pre P1: 1</title></rect>
+<text x="63.0" y="242.8" text-anchor="middle" font-size="9">1</text>
+<rect x="72.0" y="245.8" width="14" height="4.2" fill="#1f4d3a"><title>post P1: 1</title></rect>
+<text x="79.0" y="242.8" text-anchor="middle" font-size="9">1</text>
+<text x="132.5" y="265" text-anchor="middle">P1</text>
+<rect x="221.0" y="224.9" width="14" height="25.1" fill="#8a6300"><title>pre P2: 6</title></rect>
+<text x="228.0" y="221.9" text-anchor="middle" font-size="9">6</text>
+<rect x="237.0" y="229.1" width="14" height="20.9" fill="#1f4d3a"><title>post P2: 5</title></rect>
+<text x="244.0" y="226.1" text-anchor="middle" font-size="9">5</text>
+<text x="297.5" y="265" text-anchor="middle">P2</text>
+<rect x="386.0" y="70.0" width="14" height="180.0" fill="#8a6300"><title>pre P3: 43</title></rect>
+<text x="393.0" y="67.0" text-anchor="middle" font-size="9">43</text>
+<rect x="402.0" y="162.1" width="14" height="87.9" fill="#1f4d3a"><title>post P3: 21</title></rect>
+<text x="409.0" y="159.1" text-anchor="middle" font-size="9">21</text>
+<text x="462.5" y="265" text-anchor="middle">P3</text>
+<rect x="551.0" y="241.6" width="14" height="8.4" fill="#8a6300"><title>pre P4: 2</title></rect>
+<text x="558.0" y="238.6" text-anchor="middle" font-size="9">2</text>
+<rect x="567.0" y="241.6" width="14" height="8.4" fill="#1f4d3a"><title>post P4: 2</title></rect>
+<text x="574.0" y="238.6" text-anchor="middle" font-size="9">2</text>
+<text x="627.5" y="265" text-anchor="middle">P4</text>
+<rect x="560" y="30" width="10" height="10" fill="#8a6300"/><text x="575" y="39">pre</text>
+<rect x="560" y="46" width="10" height="10" fill="#1f4d3a"/><text x="575" y="55">post</text>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "evaluations": [
+    {
+      "control": "END-08",
+      "hash": "9d91f33b1dd340bdd4e056e5b6862968f563593e4a0ff12af5cc46dc5a460ec4",
+      "reason": "file permissions match policy",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "asset:sf-labfs-live"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 13,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

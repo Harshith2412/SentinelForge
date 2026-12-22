@@ -1,0 +1,101 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "40bdfdad091d9482c933ab294fd70ab2875d6ffe03078077aa8a906d6535aa78",
+      "version": 1
+    }
+  ],
+  "job": 5,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "IT-Security",
+    "dry_run": [
+      {
+        "after": [
+          "it_admin",
+          "helpdesk_sam"
+        ],
+        "before": [
+          "it_admin",
+          "helpdesk_sam",
+          "eng_mallory"
+        ],
+        "desc": "remove eng_mallory from local administrators on it-ws-01",
+        "op": "set",
+        "seq": 1
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 5,
+    "impact": "member loses privileged rights",
+    "params": {
+      "member": "eng_mallory"
+    },
+    "plan_hash": "40bdfdad091d9482c933ab294fd70ab2875d6ffe03078077aa8a906d6535aa78",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "medium",
+    "rollback_strategy": "re-add membership",
+    "safety_scope": "one membership",
+    "status": "completed",
+    "target": "asset:it-ws-01",
+    "timeout_s": 60,
+    "title": "Remove unauthorized privileged membership",
+    "verification": [
+      {
+        "control": "END-06",
+        "target": "asset:it-ws-01"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-03"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 5,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "remove eng_mallory from local administrators on it-ws-01",
+        "result": {
+          "path": [
+            "assets",
+            "it-ws-01",
+            "local_admins"
+          ]
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 6,
+        "checks": [
+          {
+            "control": "END-06",
+            "evaluation_id": 724,
+            "reason": "local admins match baseline",
+            "status": "pass",
+            "target": "asset:it-ws-01"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

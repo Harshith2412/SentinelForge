@@ -1,0 +1,12 @@
+var/*
+!var/README.txt
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+.venv/
+node_modules/
+*.zip
+*.zip.sha256
+.env

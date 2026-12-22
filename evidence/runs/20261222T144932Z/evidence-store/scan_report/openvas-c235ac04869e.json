@@ -1,0 +1,18 @@
+{
+  "format": "openvas",
+  "result": {
+    "assets": [
+      "fin-app-01",
+      "sec-siem-01"
+    ],
+    "created": 1,
+    "rejected": [
+      {
+        "reason": "malformed result",
+        "result": 2
+      }
+    ],
+    "updated": 1
+  },
+  "sha256": "c235ac04869efc9de6c2b1bf6fb1ebb8a55ee501629ea4cdc529cac9fac132b7"
+}

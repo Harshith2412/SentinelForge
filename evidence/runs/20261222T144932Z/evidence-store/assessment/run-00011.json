@@ -1,0 +1,16 @@
+{
+  "evaluations": [
+    {
+      "control": "END-03",
+      "hash": "4971915684da2af5edeb33d5c565a27a3a3478f093e60fd11775ccff4c88ec8f",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 11,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

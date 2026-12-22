@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture in Greenbone report XML structure; not produced by a scanner. -->
+<report id="sf-lab-report-1">
+  <results>
+    <result id="r1"><name>OpenSSL outdated</name><host>10.66.20.31<hostname>fin-app-01</hostname></host><port>8443/tcp</port>
+      <nvt oid="1.3.6.1.4.1.25623.1.0.990001"><name>Lab: OpenSSL below baseline</name><cvss_base>7.5</cvss_base>
+        <refs><ref type="cve" id="CVE-2099-0001"/></refs></nvt><threat>High</threat><severity>7.5</severity></result>
+    <result id="r2"><name>SSH weak MAC</name><host>10.66.40.31</host><port>22/tcp</port>
+      <nvt oid="1.3.6.1.4.1.25623.1.0.990002"><name>Lab: SSH weak MAC algorithms</name><cvss_base>2.6</cvss_base><refs/></nvt>
+      <threat>Low</threat><severity>2.6</severity></result>
+    <result id="r3"><name>No host</name><nvt oid="1.3.6.1.4.1.25623.1.0.990003"><name>malformed</name></nvt></result>
+  </results>
+</report>

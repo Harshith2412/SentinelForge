@@ -1,0 +1,53 @@
+........................................................................ [ 25%]
+........................................................................ [ 50%]
+........................................................................ [ 75%]
+........................................................................ [100%]
+=============================== warnings summary ===============================
+../../../usr/local/lib/python3.12/dist-packages/fastapi/testclient.py:1
+  /usr/local/lib/python3.12/dist-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.3-final-0 ________________
+
+Name                                           Stmts   Miss  Cover
+------------------------------------------------------------------
+backend/sentinelforge/__init__.py                  1      0   100%
+backend/sentinelforge/api/__init__.py              0      0   100%
+backend/sentinelforge/api/app.py                 643     74    88%
+backend/sentinelforge/audit.py                    30      0   100%
+backend/sentinelforge/auth/__init__.py             0      0   100%
+backend/sentinelforge/auth/rbac.py                 9      0   100%
+backend/sentinelforge/auth/tokens.py              86      4    95%
+backend/sentinelforge/config.py                   44      1    98%
+backend/sentinelforge/controls/__init__.py         0      0   100%
+backend/sentinelforge/controls/engine.py         160      9    94%
+backend/sentinelforge/controls/evaluators.py     532     30    94%
+backend/sentinelforge/core.py                    158      8    95%
+backend/sentinelforge/db.py                       20      0   100%
+backend/sentinelforge/demoapp.py                  81      9    89%
+backend/sentinelforge/events.py                   89      1    99%
+backend/sentinelforge/evidence.py                 65      1    98%
+backend/sentinelforge/findings.py                140      7    95%
+backend/sentinelforge/incidents.py                58      2    97%
+backend/sentinelforge/models.py                  297      1    99%
+backend/sentinelforge/providers/__init__.py        0      0   100%
+backend/sentinelforge/providers/backup.py         80      3    96%
+backend/sentinelforge/providers/demoprobe.py      67     12    82%
+backend/sentinelforge/providers/labfs.py          55      2    96%
+backend/sentinelforge/providers/pki.py            64      3    95%
+backend/sentinelforge/providers/simulator.py      68      1    99%
+backend/sentinelforge/reporting.py                40      0   100%
+backend/sentinelforge/risk.py                     42      0   100%
+backend/sentinelforge/scenarios.py               498     22    96%
+backend/sentinelforge/scenarios_inject.py         62     18    71%
+backend/sentinelforge/scope.py                    53      4    92%
+backend/sentinelforge/timeutil.py                 16      0   100%
+backend/sentinelforge/workflows/__init__.py        0      0   100%
+backend/sentinelforge/workflows/defs.py          190     25    87%
+backend/sentinelforge/workflows/engine.py        481     63    87%
+------------------------------------------------------------------
+TOTAL                                           4129    300    93%
+Coverage JSON written to file var/test-results/coverage.json
+288 passed, 1 warning in 111.45s (0:01:51)

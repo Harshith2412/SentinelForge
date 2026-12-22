@@ -1,0 +1,137 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "c16f2c7c7444ccd1e37c23f95f1e04d79d41444c30c01539147839c054e174e2",
+      "version": 1
+    }
+  ],
+  "job": 2,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "Engineering",
+    "dry_run": [
+      {
+        "after": false,
+        "before": true,
+        "desc": "disable tmp_contractor",
+        "op": "set",
+        "seq": 1
+      },
+      {
+        "after": 0,
+        "before": 1,
+        "desc": "terminate 1 session(s) of tmp_contractor",
+        "op": "set",
+        "seq": 2
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 2,
+    "impact": "user loses access; sessions terminated",
+    "params": {},
+    "plan_hash": "c16f2c7c7444ccd1e37c23f95f1e04d79d41444c30c01539147839c054e174e2",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "medium",
+    "rollback_strategy": "re-enable identity (sessions are not restored)",
+    "safety_scope": "one lab identity",
+    "status": "completed",
+    "target": "identity:tmp_contractor",
+    "timeout_s": 60,
+    "title": "Disable unauthorized or dormant identity",
+    "verification": [
+      {
+        "control": "IAM-01",
+        "target": "identity:tmp_contractor"
+      },
+      {
+        "control": "IAM-06",
+        "target": "identity:tmp_contractor"
+      },
+      {
+        "control": "IAM-02",
+        "target": "identity:tmp_contractor"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-02"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 2,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "disable tmp_contractor",
+        "result": {
+          "path": [
+            "identities",
+            "tmp_contractor",
+            "enabled"
+          ]
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "terminate 1 session(s) of tmp_contractor",
+        "result": {
+          "path": [
+            "identities",
+            "tmp_contractor",
+            "sessions"
+          ]
+        }
+      },
+      "name": "apply:2",
+      "seq": 2,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 3,
+        "checks": [
+          {
+            "control": "IAM-01",
+            "evaluation_id": 716,
+            "reason": "identity disabled",
+            "status": "not_applicable",
+            "target": "identity:tmp_contractor"
+          },
+          {
+            "control": "IAM-06",
+            "evaluation_id": 718,
+            "reason": "not applicable to this target",
+            "status": "not_applicable",
+            "target": "identity:tmp_contractor"
+          },
+          {
+            "control": "IAM-02",
+            "evaluation_id": 717,
+            "reason": "disabled identity has no sessions and policy blocks new ones",
+            "status": "pass",
+            "target": "identity:tmp_contractor"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

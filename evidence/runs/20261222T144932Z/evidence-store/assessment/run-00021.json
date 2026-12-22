@@ -1,0 +1,16 @@
+{
+  "evaluations": [
+    {
+      "control": "OPS-05",
+      "hash": "d4178d9ef2a932b85d643d98df72c103b28d3cdfc23b9eb2ef88de255b5942da",
+      "reason": "configuration drift",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:fin-app-01"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 21,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

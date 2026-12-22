@@ -1,0 +1,205 @@
+{
+ "zones": {
+  "user": "10.66.10.0/24",
+  "app": "10.66.20.0/24",
+  "db": "10.66.30.0/24",
+  "mgmt": "10.66.40.0/24",
+  "assessment": "10.66.50.0/24",
+  "vpn": "10.66.60.0/24"
+ },
+ "default": "deny",
+ "approved_rules": [
+  {
+   "id": "R-010",
+   "src": "user",
+   "dst": "app",
+   "port": 443,
+   "action": "allow"
+  },
+  {
+   "id": "R-011",
+   "src": "user",
+   "dst": "app",
+   "port": 8443,
+   "action": "allow"
+  },
+  {
+   "id": "R-020",
+   "src": "app",
+   "dst": "db",
+   "port": 5432,
+   "action": "allow"
+  },
+  {
+   "id": "R-030",
+   "src": "mgmt",
+   "dst": "*",
+   "port": 22,
+   "action": "allow"
+  },
+  {
+   "id": "R-031",
+   "src": "mgmt",
+   "dst": "*",
+   "port": 3389,
+   "action": "allow"
+  },
+  {
+   "id": "R-032",
+   "src": "mgmt",
+   "dst": "mgmt",
+   "port": 443,
+   "action": "allow"
+  },
+  {
+   "id": "R-040",
+   "src": "vpn",
+   "dst": "app",
+   "port": 443,
+   "action": "allow"
+  },
+  {
+   "id": "R-050",
+   "src": "assessment",
+   "dst": "app",
+   "port": "*",
+   "action": "allow"
+  },
+  {
+   "id": "R-051",
+   "src": "assessment",
+   "dst": "db",
+   "port": 5432,
+   "action": "allow"
+  },
+  {
+   "id": "R-060",
+   "src": "app",
+   "dst": "internet",
+   "port": 443,
+   "action": "allow"
+  }
+ ],
+ "assets": {
+  "eng-ws-01": {
+   "zone": "user",
+   "ip": "10.66.10.11",
+   "classification": "simulated"
+  },
+  "eng-ws-02": {
+   "zone": "user",
+   "ip": "10.66.10.12",
+   "classification": "simulated"
+  },
+  "eng-build-01": {
+   "zone": "app",
+   "ip": "10.66.20.21",
+   "classification": "simulated"
+  },
+  "eng-git-01": {
+   "zone": "app",
+   "ip": "10.66.20.22",
+   "classification": "simulated"
+  },
+  "it-ws-01": {
+   "zone": "user",
+   "ip": "10.66.10.21",
+   "classification": "simulated"
+  },
+  "sec-siem-01": {
+   "zone": "mgmt",
+   "ip": "10.66.40.31",
+   "classification": "simulated"
+  },
+  "sec-scan-01": {
+   "zone": "assessment",
+   "ip": "10.66.50.31",
+   "classification": "simulated"
+  },
+  "mgmt-jump-01": {
+   "zone": "mgmt",
+   "ip": "10.66.40.32",
+   "classification": "simulated"
+  },
+  "fw-core-01": {
+   "zone": "mgmt",
+   "ip": "10.66.40.1",
+   "classification": "simulated"
+  },
+  "vpn-gw-01": {
+   "zone": "mgmt",
+   "ip": "10.66.60.1",
+   "classification": "simulated"
+  },
+  "fin-ws-01": {
+   "zone": "user",
+   "ip": "10.66.10.31",
+   "classification": "simulated"
+  },
+  "fin-app-01": {
+   "zone": "app",
+   "ip": "10.66.20.31",
+   "classification": "simulated"
+  },
+  "fin-db-01": {
+   "zone": "db",
+   "ip": "10.66.30.31",
+   "classification": "simulated"
+  },
+  "hr-ws-01": {
+   "zone": "user",
+   "ip": "10.66.10.41",
+   "classification": "simulated"
+  },
+  "hr-app-01": {
+   "zone": "app",
+   "ip": "10.66.20.41",
+   "classification": "simulated"
+  },
+  "hr-db-01": {
+   "zone": "db",
+   "ip": "10.66.30.41",
+   "classification": "simulated"
+  },
+  "ops-ws-01": {
+   "zone": "user",
+   "ip": "10.66.10.51",
+   "classification": "simulated"
+  },
+  "ops-mon-01": {
+   "zone": "mgmt",
+   "ip": "10.66.40.51",
+   "classification": "simulated"
+  },
+  "ops-backup-01": {
+   "zone": "mgmt",
+   "ip": "10.66.40.52",
+   "classification": "simulated"
+  },
+  "ops-sensor-01": {
+   "zone": "mgmt",
+   "ip": "10.66.40.53",
+   "classification": "simulated"
+  },
+  "api-gw-01": {
+   "zone": "app",
+   "ip": "10.66.20.51",
+   "classification": "simulated"
+  },
+  "idp-01": {
+   "zone": "mgmt",
+   "ip": "10.66.40.61",
+   "classification": "simulated"
+  },
+  "demo-app-live": {
+   "zone": "app",
+   "ip": "127.0.0.1",
+   "classification": "live_local"
+  },
+  "sf-labfs-live": {
+   "zone": "app",
+   "ip": "127.0.0.1",
+   "classification": "live_local"
+  }
+ }
+}

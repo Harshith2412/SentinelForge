@@ -1,0 +1,263 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "1ef3be57b57d6be381cec36b6f224a9bc26be45a3c555e12c2f3cc64eb438054",
+      "version": 1
+    }
+  ],
+  "job": 8,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": null,
+    "dry_run": [
+      {
+        "after": [
+          {
+            "action": "allow",
+            "dst": "app",
+            "id": "R-010",
+            "port": 443,
+            "src": "user"
+          },
+          {
+            "action": "allow",
+            "dst": "app",
+            "id": "R-011",
+            "port": 8443,
+            "src": "user"
+          },
+          {
+            "action": "allow",
+            "dst": "db",
+            "id": "R-020",
+            "port": 5432,
+            "src": "app"
+          },
+          {
+            "action": "allow",
+            "dst": "*",
+            "id": "R-030",
+            "port": 22,
+            "src": "mgmt"
+          },
+          {
+            "action": "allow",
+            "dst": "*",
+            "id": "R-031",
+            "port": 3389,
+            "src": "mgmt"
+          },
+          {
+            "action": "allow",
+            "dst": "mgmt",
+            "id": "R-032",
+            "port": 443,
+            "src": "mgmt"
+          },
+          {
+            "action": "allow",
+            "dst": "app",
+            "id": "R-040",
+            "port": 443,
+            "src": "vpn"
+          },
+          {
+            "action": "allow",
+            "dst": "app",
+            "id": "R-050",
+            "port": "*",
+            "src": "assessment"
+          },
+          {
+            "action": "allow",
+            "dst": "db",
+            "id": "R-051",
+            "port": 5432,
+            "src": "assessment"
+          },
+          {
+            "action": "allow",
+            "dst": "internet",
+            "id": "R-060",
+            "port": 443,
+            "src": "app"
+          }
+        ],
+        "before": [
+          {
+            "action": "allow",
+            "dst": "app",
+            "id": "R-010",
+            "port": 443,
+            "src": "user"
+          },
+          {
+            "action": "allow",
+            "dst": "app",
+            "id": "R-011",
+            "port": 8443,
+            "src": "user"
+          },
+          {
+            "action": "allow",
+            "dst": "db",
+            "id": "R-020",
+            "port": 5432,
+            "src": "app"
+          },
+          {
+            "action": "allow",
+            "dst": "*",
+            "id": "R-030",
+            "port": 22,
+            "src": "mgmt"
+          },
+          {
+            "action": "allow",
+            "dst": "*",
+            "id": "R-031",
+            "port": 3389,
+            "src": "mgmt"
+          },
+          {
+            "action": "allow",
+            "dst": "mgmt",
+            "id": "R-032",
+            "port": 443,
+            "src": "mgmt"
+          },
+          {
+            "action": "allow",
+            "dst": "app",
+            "id": "R-040",
+            "port": 443,
+            "src": "vpn"
+          },
+          {
+            "action": "allow",
+            "dst": "app",
+            "id": "R-050",
+            "port": "*",
+            "src": "assessment"
+          },
+          {
+            "action": "allow",
+            "dst": "db",
+            "id": "R-051",
+            "port": 5432,
+            "src": "assessment"
+          },
+          {
+            "action": "allow",
+            "dst": "internet",
+            "id": "R-060",
+            "port": 443,
+            "src": "app"
+          },
+          {
+            "action": "allow",
+            "comment": "temp debug",
+            "dst": "db",
+            "id": "R-900",
+            "port": 5432,
+            "src": "user"
+          }
+        ],
+        "desc": "restore approved ruleset v4",
+        "op": "set",
+        "seq": 1
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 8,
+    "impact": "removes unapproved paths",
+    "params": {},
+    "plan_hash": "1ef3be57b57d6be381cec36b6f224a9bc26be45a3c555e12c2f3cc64eb438054",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "high",
+    "rollback_strategy": "re-apply previous running ruleset",
+    "safety_scope": "lab zone ruleset only (never host firewall)",
+    "status": "completed",
+    "target": "env:network",
+    "timeout_s": 60,
+    "title": "Restore approved firewall policy",
+    "verification": [
+      {
+        "control": "NET-01",
+        "target": "env:network"
+      },
+      {
+        "control": "NET-03",
+        "target": "env:network"
+      },
+      {
+        "control": "NET-08",
+        "target": "env:network"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-06"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 8,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "restore approved ruleset v4",
+        "result": {
+          "path": [
+            "network",
+            "running_rules"
+          ]
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 9,
+        "checks": [
+          {
+            "control": "NET-01",
+            "evaluation_id": 729,
+            "reason": "user->db denied by default",
+            "status": "pass",
+            "target": "env:network"
+          },
+          {
+            "control": "NET-03",
+            "evaluation_id": 730,
+            "reason": "only approved inbound paths allowed",
+            "status": "pass",
+            "target": "env:network"
+          },
+          {
+            "control": "NET-08",
+            "evaluation_id": 731,
+            "reason": "running ruleset equals approved version",
+            "status": "pass",
+            "target": "env:network"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

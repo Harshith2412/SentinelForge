@@ -1,0 +1,81 @@
+{
+ "_note": "Synthetic fixture shaped like NetBox /api/dcim/devices/ results. Not exported from a NetBox instance.",
+ "count": 3,
+ "results": [
+  {
+   "name": "fin-db-01",
+   "status": {
+    "value": "active"
+   },
+   "tenant": {
+    "name": "Finance"
+   },
+   "role": {
+    "slug": "database"
+   },
+   "platform": {
+    "name": "PostgreSQL-sim"
+   },
+   "primary_ip": {
+    "address": "10.66.30.31/24"
+   },
+   "custom_fields": {
+    "sf_external_id": "EXT-291EE7D6",
+    "owner": "m.ferreira",
+    "criticality": "critical",
+    "zone": "db",
+    "os_version": "16"
+   }
+  },
+  {
+   "name": "ops-ws-01",
+   "status": {
+    "value": "active"
+   },
+   "tenant": {
+    "name": "Operations"
+   },
+   "role": {
+    "slug": "workstation"
+   },
+   "platform": {
+    "name": "Ubuntu"
+   },
+   "primary_ip": {
+    "address": "10.66.10.51/24"
+   },
+   "custom_fields": {
+    "sf_external_id": null,
+    "owner": null,
+    "criticality": "low",
+    "zone": "user",
+    "os_version": "22.04"
+   }
+  },
+  {
+   "name": "api-gw-01",
+   "status": {
+    "value": "active"
+   },
+   "tenant": {
+    "name": "Engineering"
+   },
+   "role": {
+    "slug": "app"
+   },
+   "platform": {
+    "name": "Debian"
+   },
+   "primary_ip": {
+    "address": "10.66.20.51/24"
+   },
+   "custom_fields": {
+    "sf_external_id": null,
+    "owner": "e.vance",
+    "criticality": "critical",
+    "zone": "app",
+    "os_version": "12"
+   }
+  }
+ ]
+}

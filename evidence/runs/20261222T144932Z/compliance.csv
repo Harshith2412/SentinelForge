@@ -1,0 +1,63 @@
+control,title,csf,sp800_53,pass,fail,unknown,not_applicable,exception,coverage,evidence_sources,run_id,evaluated_at
+INV-01,Asset has an accountable owner,ID.AM-01,CM-8,24,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+INV-02,No duplicate or stale inventory records,ID.AM-01,CM-8,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+IAM-01,Active user has an approved identity and owner,PR.AA-01,AC-2,13,0,0,6,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+IAM-02,Disabled users cannot obtain new sessions,PR.AA-01,AC-2,2,1,0,16,0,0.6667,SIMULATED,24,2026-12-22T14:49:35Z
+IAM-03,Privileged accounts have required MFA policy,PR.AA-03,IA-2(1),2,1,0,16,0,0.6667,SIMULATED,24,2026-12-22T14:49:35Z
+IAM-04,Group membership matches department baseline,PR.AA-05,AC-2;AC-6,16,0,0,3,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+IAM-05,Privileged access grant has valid approval and expiry,PR.AA-05,AC-2;AC-6,2,1,0,2,0,0.6667,SIMULATED,24,2026-12-22T14:49:35Z
+IAM-06,Dormant accounts are identified,PR.AA-01,AC-2(3),13,0,0,6,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+IAM-07,Service account has owner and scoped access,PR.AA-05,AC-6;IA-5,2,1,0,16,0,0.6667,SIMULATED,24,2026-12-22T14:49:35Z
+IAM-08,No unauthorized administrator membership,PR.AA-05,AC-6,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+IAM-09,Offboarding revokes applicable sessions and grants,PR.AA-01,PS-4;AC-2,0,1,0,18,0,0.0,SIMULATED,24,2026-12-22T14:49:35Z
+IAM-10,Administrative changes are audited,PR.PS-04,AU-2;AU-12,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+NET-01,User and database zones are separated,PR.IR-01,SC-7,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+NET-02,Management interfaces restricted to admin zone,PR.IR-01,SC-7;AC-17,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+NET-03,Unapproved inbound paths denied,PR.IR-01,SC-7,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+NET-04,Unauthorized outbound path detected or denied,DE.CM-01,SC-7(5),1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+NET-05,Internal API access restricted to approved clients,PR.AA-05,AC-3,1,0,0,23,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+NET-06,VPN peer scope matches policy,PR.AA-05,AC-17,2,0,0,1,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+NET-07,Expired or revoked VPN peer loses access,PR.AA-05,AC-17;AC-2,1,0,0,2,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+NET-08,Firewall configuration drift identified,PR.PS-01,CM-3;CM-6,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+NET-09,Assessment zone isolated from management network,PR.IR-01,SC-7,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+NET-10,Network sensor reporting within freshness threshold,DE.CM-01,SI-4,2,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+END-01,Supported OS and version inventoried,ID.AM-02,CM-8,19,0,0,5,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+END-02,Endpoint monitoring agent heartbeat is current,DE.CM-09,SI-4,19,0,0,5,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+END-03,Required security package and version present,PR.PS-02,SI-2,20,0,0,4,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+END-04,Unapproved listening service identified,PR.PS-01,CM-7,21,1,0,2,0,0.9545,SIMULATED,24,2026-12-22T14:49:35Z
+END-05,Remote administrative access meets policy,PR.AA-05,AC-17,20,0,0,4,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+END-06,Privileged local group matches baseline,PR.AA-05,AC-6,19,0,0,5,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+END-07,Required host auditing enabled,PR.PS-04,AU-2,19,0,0,5,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+END-08,Sensitive configuration file permissions match policy,PR.PS-01,AC-3;CM-6,23,0,0,1,0,1.0,LIVE_LOCAL;SIMULATED,24,2026-12-22T14:49:35Z
+END-09,Critical package updates are tracked,ID.RA-01,SI-2,20,0,0,4,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+END-10,Quarantine state and allowed management path verified,RS.MI-01,IR-4,0,0,0,24,0,,SIMULATED,24,2026-12-22T14:49:35Z
+VUL-01,Asset has current assessment report,ID.RA-01,RA-5,4,16,0,4,0,0.2,SIMULATED,24,2026-12-22T14:49:35Z
+VUL-02,High-risk finding has remediation owner,ID.RA-06,RA-5;SI-2,1,2,0,21,0,0.3333,SIMULATED,24,2026-12-22T14:49:35Z
+VUL-03,Finding deduplicated across repeat reports,ID.RA-01,RA-5,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+VUL-04,Critical finding has documented SLA,ID.RA-06,SI-2,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+VUL-05,Overdue open finding escalated,ID.RA-06,SI-2,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+VUL-06,Finding closure requires independent reassessment,ID.RA-01,CA-7,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+VUL-07,Risk exception is scoped and unexpired,ID.RA-07,CA-5,0,0,0,0,0,,,24,2026-12-22T14:49:35Z
+VUL-08,Exploitation and exposure attributes trace to evidence,ID.RA-02,RA-3,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+SEC-01,Secret reference has owner,PR.AA-01,IA-5,3,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+SEC-02,Secret access follows least privilege,PR.AA-05,AC-6,3,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+SEC-03,Rotation due dates are tracked,PR.AA-01,IA-5,3,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+SEC-04,No raw secret leaked in generated evidence,PR.DS-01,SC-28,1,0,0,0,0,1.0,LIVE_LOCAL,24,2026-12-22T14:49:35Z
+SEC-05,Certificates have adequate remaining validity,PR.DS-02,SC-17,3,0,0,1,0,1.0,LIVE_LOCAL;SIMULATED,24,2026-12-22T14:49:35Z
+SEC-06,TLS trust chain validated,PR.DS-02,SC-8;SC-17,3,0,0,1,0,1.0,LIVE_LOCAL;SIMULATED,24,2026-12-22T14:49:35Z
+SEC-07,Certificate registry identifies revoked or obsolete credentials,PR.AA-01,SC-17,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+SEC-08,Synthetic sensitive-data canary detected in unauthorized location,DE.CM-09,SI-4,1,0,0,0,0,1.0,LIVE_LOCAL,24,2026-12-22T14:49:35Z
+APP-01,Internal API requires valid authentication,PR.AA-03,IA-2,2,0,0,22,0,1.0,LIVE_LOCAL;SIMULATED,24,2026-12-22T14:49:35Z
+APP-02,Cross-department resource access denied,PR.AA-05,AC-3,2,0,0,22,0,1.0,LIVE_LOCAL;SIMULATED,24,2026-12-22T14:49:35Z
+APP-03,Administrative API route requires privileged role,PR.AA-05,AC-6,2,0,0,22,0,1.0,LIVE_LOCAL;SIMULATED,24,2026-12-22T14:49:35Z
+APP-04,Untrusted input rejected safely,PR.PS-06,SI-10,2,0,0,22,0,1.0,LIVE_LOCAL;SIMULATED,24,2026-12-22T14:49:35Z
+APP-05,App security event forwarded to controller,DE.CM-09,AU-6,2,0,0,22,0,1.0,LIVE_LOCAL;SIMULATED,24,2026-12-22T14:49:35Z
+APP-06,Application dependency finding tracked,ID.RA-01,SA-22;RA-5,1,0,0,23,0,1.0,LIVE_LOCAL;SIMULATED,24,2026-12-22T14:49:35Z
+OPS-01,Required backup exists within retention interval,PR.DS-11,CP-9,1,0,0,0,0,1.0,LIVE_LOCAL,24,2026-12-22T14:49:35Z
+OPS-02,Backup restore validated in isolated destination,PR.DS-11,CP-9;CP-10,1,0,0,0,0,1.0,LIVE_LOCAL,24,2026-12-22T14:49:35Z
+OPS-03,Control evidence is recent and hash-verified,ID.IM-01,CA-7,1,0,0,0,0,1.0,LIVE_LOCAL,24,2026-12-22T14:49:35Z
+OPS-04,Required configuration baseline is versioned,PR.PS-01,CM-2,14,0,0,10,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+OPS-05,Unauthorized configuration drift detected,PR.PS-01,CM-3;CM-6,13,1,0,10,0,0.9286,SIMULATED,24,2026-12-22T14:49:35Z
+OPS-06,Change execution requires valid approval per policy,PR.PS-01,CM-3,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+OPS-07,Post-remediation verification recorded,RS.MI-01,CM-3,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z
+OPS-08,Failed change has rollback outcome or escalation,RC.RP-01,CM-3;CP-10,1,0,0,0,0,1.0,SIMULATED,24,2026-12-22T14:49:35Z

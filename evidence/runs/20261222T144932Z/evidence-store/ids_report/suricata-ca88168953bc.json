@@ -1,0 +1,13 @@
+{
+  "records": 3,
+  "rejected": [
+    {
+      "line": 4,
+      "reason": "not an alert record"
+    },
+    {
+      "line": 5,
+      "reason": "malformed: JSONDecodeError"
+    }
+  ]
+}

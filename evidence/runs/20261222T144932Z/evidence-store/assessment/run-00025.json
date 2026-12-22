@@ -1,0 +1,5720 @@
+{
+  "evaluations": [
+    {
+      "control": "INV-01",
+      "hash": "6adcf593c154a88e2acc2a24bb88ad9653e3ebdcad26f0afc39e427951df7fb0",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "bffac0a1c001f72406a9d96fe76b6d8b77c1d6615b2afb8f33b12fdfcf59e8b3",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "INV-01",
+      "hash": "60e11a91b49c14982c30a34a6536e880ed5fddbbb0c90e2aad492b0ce633272a",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "49a1dcde9015cdc4117ca0732a939f3a7658f90c11b1bf33d247c6942a3aa6ff",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "9ce29e5bf347cbf6a485d8b6e427b06e0a01ab23a8e316339a2e527fe503daea",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "acf15f993e27e4046e56f3aca8dc437f79ecd0d694c32e6f0d0cf748892b74b7",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "e8c73f34abb7a86adaadcdec97d1ae773ff77ba7947d92a3cc32fe0a5eef3895",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "f85b2f36f529881c43c6dfac654d46731ed8a75c0d88fe3f14b9fad9917fb4fc",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "6ee4f1dc60e676ae1945dc6d53c4111512e6f48e783a2e16a9a9ce8268410e36",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "74d77c0cbe2463743c9b088703f81870f39c58be0b4c4f6b5082a00a78963f06",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "c60685ec7e20139b10f5fac90f1f8842c455a0e631802189e8451f2f6c4e04a0",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "4dbbd5b8ada3ac2a2d643e3e8f1c966f27f82a5480932e52ba9dca9946c07011",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "da3635d58e27307d60518556b901cc38ad1aac10447793c3d88d9b88cdb99ceb",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "128467cd982186b0c568ecdf92c7c1f07759a04c2ea8eed1e706804293f61ac4",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "57c5eac61eac149ced5a1727a43b7706b4794b444388e0db5ab77b8aa761d6ea",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "38b07f641eb8ac8cf163b2007c32a952990094b0e8e8d3c1e6963ada867b7a95",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "972dfc37c27fc313292c0172072d7f87611d96ff35d8d4f99317bd43c479eb68",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "315d832c5479a46efedc16a176c21a2a363d3dd8afac190d91b5b900634feff5",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "933d806dc381e6e24227edaf6c83c50ff1d9d85e86585fc526666d415a520991",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "cb92a0c5df4a5f3addbf63d3e68cf0c39d76fccd3e5e759afe17c1cf9289184f",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "7299af6b14738740c4087638ba0d011f9ff940f20a636ea7b7c13395c00db7bc",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "a35b91bcb983229e5420ffa4f2afb30c7538f2ee332785b6cc2b397c52d6c13e",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "INV-01",
+      "hash": "779b47d6ab92a560d3e6f0c20363ca350c55c666ff57fc86e1498f258a449e0e",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "INV-01",
+      "hash": "b6269651cc050f163953356ff6cc18d118348e235c7be0ebfdcb180dd6102a43",
+      "reason": "owner is an enabled identity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "INV-02",
+      "hash": "f5309632c113245151d71d8ec668e972274a7457cf54f59f15478ecdfa92b6de",
+      "reason": "no duplicates or stale records",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:inventory"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "a03b1a766a428f44b109ca45e0f9cca3fb663788ac56e04e7b984820fbcd233a",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:e.vance"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "48923e0163806bae25b3cf7d4a03565ffa68125825c32188b181a102cfab7741",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:k.osei"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "82cc6aa3ce674853278bc5a603562fea9788ffe2705cb213d7c3df6b498e4ec2",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:eng_mallory"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "f67cd7fbbff4c6b7b99825ef2679f9db39e48ef5be8f8f8bf390339808af4351",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:r.ndlovu"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "d7cf484f8c3a33768021268f60434dd39b7e3d1a533df634385cfa1b7edb193e",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:it_admin"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "f8a8ef61d1327217144dda6117d088482266fb5ec2029711b4c572b7b5f1c00c",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:sec_admin"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "59e6c4080ef8536f71b3dc6a8484600a80a18503eba11ade26001d1f29325995",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:it_root2"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "062fe0a6a58790716a65b0df0d17e0d554d55760a3716de1235d51778532cde2",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:helpdesk_sam"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "cbbb627503bde1d831c719a880c5f1c28781841413d48c9f804842b5a1c0a3ef",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:a.haddad"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "bcbde2891fc75298994a356691583c83f3f246f7b653312e07088afc05500e02",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:m.ferreira"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "b9fe96798bbc85132471ed7c3249707677831de115643c0f765a3eb87b34bcf5",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:fin_dev"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "d68b50e0f64485ee827741836cbec89dda811dd15ffc34ca1243e6a28c14b0f5",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:l.mbeki"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "b7a8b72bacd7cac2eea041095c00c61890dba2454f1dd1edfdbec5ac8cbbf1f1",
+      "reason": "identity disabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:hr_leaver"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "be4565f3fa42a027dd9316bbd7505710b4e18d3148a295a9d259daa9899dcae6",
+      "reason": "identity approved with owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:t.nakamura"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "4d026536c194391b993f6ca1fba362ab08d8e8cf037e341fdf5e167d570de972",
+      "reason": "identity disabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:old_jdoe"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "82853ec390b0b126d2210163d4b6f6175f47962d4c7558ec62bf3a014164d82e",
+      "reason": "identity disabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:tmp_contractor"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "04d420f1ddcbbe2f14f6beab582ed8fba81209a05fb0c8aedae4bab8bbe38ac8",
+      "reason": "service identities evaluated by IAM-07",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_backup"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "318bc8939fbc53a8534fbc0157f2b5ac8e98d12b5509c55e7cf903d19ac44e38",
+      "reason": "service identities evaluated by IAM-07",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_collector"
+    },
+    {
+      "control": "IAM-01",
+      "hash": "d66430f74bd918d6165c836365ea133db01671ddf7b710675da15d484af669e1",
+      "reason": "service identities evaluated by IAM-07",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_report"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "be35ae3f84a6c3bda3c1f4111bf09a51512156bc2e26adf5c025f76f42889a7a",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:e.vance"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "457b94600bb807448abdb37347569bf4ca9f9892c813e222dce39a8836dccafa",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:k.osei"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "cde91adc24cba7b79301d5e3ef33a8f6bbc32c348179bf3ccc100fd369eac7f6",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:eng_mallory"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "4dea56171fdf7bf102c80571225086f220ec8c7bb824b9e960cb283a3c5317d3",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:r.ndlovu"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "7373b8e97d5ebd07520ae46586e99e29e302e99aa9a4d6a5f9b6fdf7a21e15f8",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:it_admin"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "03af6b8c3be94bd78b4609596039a992818a8c00e4b763c8ee778f22ae5e88fa",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:sec_admin"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "8d5e239c85380a794e3f520555777df7664781ecd5cebf12e08c8738fedb40bc",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:it_root2"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "5db5dcab44a3294035550121d19b3eb4e6def5483b331d272f888749c3721132",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:helpdesk_sam"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "52665b01bc27e6b7c313b9c94e35e5673116bf6989bea209e4d4e73d27a64fc9",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:a.haddad"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "da105faa65ab4a36a74257c76aae8130d84d90c7b1b1950b9bda028fa82bbc12",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:m.ferreira"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "3d1141c648adebfe416cd203e030416c682d86988b7fcde7be595e39759bc462",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:fin_dev"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "087a00e7f3e13a517f96f485fb3a11ff02562c1a10d403cca65558986fdf9f02",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:l.mbeki"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "ab4ac4d6072e373d57ed5a533fe5a4f0f8f526206b8167e11030b77fbd56a45e",
+      "reason": "disabled identity still holds sessions or policy permits new sessions",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "identity:hr_leaver"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "d179a816fecf993f8032a2bcb721555702d53a8799942a8996fddfe4311ac7d7",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:t.nakamura"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "817aca7faa95c25347a3fc0c023313084b771171b301f69e5c4595cdee8540a0",
+      "reason": "disabled identity has no sessions and policy blocks new ones",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:old_jdoe"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "df3ca66a6b752e236ca88eb89c44ae4de5066286d5b823cf519e87e02c5aec24",
+      "reason": "disabled identity has no sessions and policy blocks new ones",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:tmp_contractor"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "6182843f760f5b689c20e5c8b7501ca94060a106593b5d35cc560a44498d0fc4",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_backup"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "25ea5728f36d4c1ab2ff4329ac9be07d5a8f4f37628968b1d9652135a26340db",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_collector"
+    },
+    {
+      "control": "IAM-02",
+      "hash": "41c67f47ed92c18c9e77405d1f95b61957360f0c9c82b89d7a791db10d1b916d",
+      "reason": "identity enabled",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_report"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "1a4c5780c39847d636b61729ef7a43f2a349b705e78e39bf1fcde2a6a67945c7",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:e.vance"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "610a87ad949362bc8ba547aa6196f5ec3dfa9d762fb1eca31abb3e2ee44d2832",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:k.osei"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "e614540ba2acd73f47e3764ea2c4d484d3fddda3883706be9f7019ec1dd64986",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:eng_mallory"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "65fb2d6c75a59490742f3c69246a8df4546fff76d620845f67a758b0a9af7cc6",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:r.ndlovu"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "e32fb5d9028bc91666564fb647937b8d5f426c9424b279b56576eb1bbe62941f",
+      "reason": "MFA enforced",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:it_admin"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "d864ab83eb893c0dde27978e26ac9a4d08d2f9357234115eaa1fc330363568d6",
+      "reason": "MFA enforced",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:sec_admin"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "7f041fd61b52d69d2188d38cae6d89b1856158086a17eafd50dc3459df62f04a",
+      "reason": "privileged account without MFA",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "identity:it_root2"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "9095e77aa73e0f01e6df3ccedbd00b82959e108f418333e425a54fdd22f5db9a",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:helpdesk_sam"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "3318877b75f906953b04619f76969bdf265e19ca9e8fd9901c3a4fd86bac3bdc",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:a.haddad"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "a94b106fd9abbcb587dda79401b1f6667372d0f3d792e23708315dfeef61479d",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:m.ferreira"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "eaa07f7d20ec5d0e1da2d5cfaeb07f616dda20035bf16b13f02196c019cb70e8",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:fin_dev"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "c506e188add66a4f60cf770e2722d26d23c32f880d947b645c930b928ccba23f",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:l.mbeki"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "92ced6c2e1b40be08f0532300b9ecd1be92251beb15d092e51364a7a18972ea7",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:hr_leaver"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "2ac41ad1a89a2cd9d3821cb459c2ef087b897bc10367b1631bcd0ea672d72ae8",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:t.nakamura"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "0f125654a71a5d20949fb4da581610b3bece79adf706d36f85db72f29471c304",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:old_jdoe"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "f5573c2e0ba612aa538be6375df52787da07e876faa97404d687277734bfe1f8",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:tmp_contractor"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "8f543ca71c65f072b3f0eb1cad2237987fa4ef9eadf4b8a07efee77d14b929eb",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_backup"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "9cdda477c5ef7d96b3493d1f7c7216058c2a673fbf4a5200b1bf401390f605a7",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_collector"
+    },
+    {
+      "control": "IAM-03",
+      "hash": "b3b0e249f990542be5e34f73f661c4c7f26c3f255cbe4fb7965a457bff67d71b",
+      "reason": "not privileged",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_report"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "211533852acd159f48f7de14ba22acf5b37fd44b38cb01993f7565b3918cf11c",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:e.vance"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "ad762175c3b68f84ebda0e3a83f1ddc572fb474fd348791658f9a124bed2359f",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:k.osei"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "1213d3750a9c68c05f6ee4d19ef3dc1bdac90c44a42db1e4c8b8b6504b5e09ca",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:eng_mallory"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "a23e140e864cbaa104fc8b08e80718209e890d9641db3db67df1d87ce8d7a6f7",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:r.ndlovu"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "dc3b5705c44cc29a0330e29853bf2666ad059b9d326cdde58aedc58a49369cdd",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:it_admin"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "158ef0a6cbc59f4d5868d242b3f88619c0e4abee6b034b4126dc4918657818db",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:sec_admin"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "20634916594ecf1d8ee9838e6bb27dd6eed24657de77a1038f8a1519e04102c4",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:it_root2"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "aa136ce06b241c486489204d941990b2aa0ceefefbe3caea9ff638ff7c145cff",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:helpdesk_sam"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "74fdc420cb696ad1e25dff5cbaa344f65201818d06c570ae836b951100f6845a",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:a.haddad"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "58d32399feaa7808ed0aceb148727c56aed3b6e848dffdebbac182e51d6ac6a9",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:m.ferreira"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "5af7c37bd64c688629c03c1fa47d5519dcad6d7888f79ff0a3a593346e970652",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:fin_dev"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "a04f87d7c5350d5e540b1303ae2f76cabc5416ae584046cde08eac57f5ecd0f6",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:l.mbeki"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "7854d10623a16aaf2830ea37e0d9a3fa788e8d3acf6c7537dcdf1b73945a2336",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:hr_leaver"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "57ece988726e8a8ed3b4edfe6f8fd1a99d9f49b5f0aab05d6d7121fcdf1d160d",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:t.nakamura"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "7fb8452e73e4d116b88f61928fb3bc9c100da8c9bf9325968eb5a75a210d801a",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:old_jdoe"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "f7cedf0e59877632601237466f9251c19a4feeb76ca0e4db2860baa52758d185",
+      "reason": "membership matches baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:tmp_contractor"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "cf4336821d822acd52bfbab434417ff114bd8de4b751fe52a6ce3f716fab0e4f",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_backup"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "6671143af5518274d54d764edf9035a2a0468cf11d09b0f00d99d2cc679bf752",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_collector"
+    },
+    {
+      "control": "IAM-04",
+      "hash": "85ec24f1abc76215278a99688429ebc65343e0811d5b37788f5a313f1555ea7c",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_report"
+    },
+    {
+      "control": "IAM-05",
+      "hash": "975d836cbe2f47121e0a0e77d188ce0902b80596143eb82d297d10273f404471",
+      "reason": "approved and unexpired",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "grant:GR-001"
+    },
+    {
+      "control": "IAM-05",
+      "hash": "3620395a95dfc29a87f623de7c2f7e19ca6b225803928ce8632fa1697bf5036f",
+      "reason": "approved and unexpired",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "grant:GR-002"
+    },
+    {
+      "control": "IAM-05",
+      "hash": "aa2b9a576cc7beb1adec236858ae35b06db1a914b09969cb7054c6f211d73142",
+      "reason": "non-privileged grant",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "grant:GR-003"
+    },
+    {
+      "control": "IAM-05",
+      "hash": "defc5a8f5ecdd510617caa68562c703c5aebfe26afe8277b9af4dfac56524169",
+      "reason": "privileged grant unapproved or expired",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "grant:GR-004"
+    },
+    {
+      "control": "IAM-05",
+      "hash": "bcba5d0850c9abdf314fda5900be5a920f10999abde4d1d42416a6bcd9247611",
+      "reason": "non-privileged grant",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "grant:GR-005"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "c895f94d2748d680ec1ffa9bf36dc2e0de678180828d6cb4f331256add2a94ac",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:e.vance"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "79162f8f5b398a72a733244e7d1917a00c2ce661ef8c5edcf537f5e0210a28d3",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:k.osei"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "4efc1c2b0bf1cec31b878024ba89b4b2bb87c9788c0d97166b18cbe939268f69",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:eng_mallory"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "9257c43c7de2e0ebf04ee12ff019e6de240d93960c783a67f145feaebf96c6aa",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:r.ndlovu"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "e74f7c5cf78c42f223a61c619a959aaa4aba79d50f711e44460bda58eb30beee",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:it_admin"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "e2b85acc4e65573e503d44737f4c2fd0328f88676fd56e7873989ce5014ee7d9",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:sec_admin"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "be39ce0a4b6583a08aabb2bc726961b5810e387c4684ac432e174527e04024e9",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:it_root2"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "69dd3e664e8cbf6e0fb419bd5ebd11ca66838287d808ecb522372e9e8957f948",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:helpdesk_sam"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "e214c1f0dbe34829b1fc898fc73d0b2100b5f8399f03fc5a430dd4acfe723789",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:a.haddad"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "304598051f6ed976762f82ce4cc2e8c9c3179e6f57fe7e6b250f5d36e3e33571",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:m.ferreira"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "267c07068e4cfa8b090b459ec4226c6a5edab97d8b5433aa8795114b5fa0ceab",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:fin_dev"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "cf33ac311c0f4ac4c77584a1ce5a8a0d270bed2065fd76e4dbc8f4e16a28bafd",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:l.mbeki"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "d86b81f1eb6711bb67a23ee8dee16e468ed491986430f4a3125c404e9126a468",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:hr_leaver"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "613c0e8c7327e49d27a44cf76a614bbb4453b955fb7cb7d6bfe05a430eee9ca1",
+      "reason": "recent activity",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:t.nakamura"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "ec322bd61c2b8632032121fab26c236076bf727e4eb9c2b2b9f587b303438089",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:old_jdoe"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "fc7ee2e0a859a2d8efe0c81ffaa208eb653dd05578459e64f8370c72c482a179",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:tmp_contractor"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "80485e3054f9ba461af2ea2b2cc624f1cc3fe52b76c074f4ec6ec88459ca1adb",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_backup"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "c2f47339d7c37172eba9ffeb388dffc13bb2de2ec5d66ada3d5d08b6cc6ccb36",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_collector"
+    },
+    {
+      "control": "IAM-06",
+      "hash": "c1b655051468b7eaea689153afbc3816dede1d17c014c3a7a9aaacf8022794c9",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_report"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "4865d73b797f24f4a922a3570d1918e4104db7b043c492dd55cea91be276edaf",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:e.vance"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "62fc58dffd07b754e2fe7bc99aeca94c86007c8f003cb55c2701a5a4abd536a0",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:k.osei"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "72eb979774beacba37855248815852c8730f03d4408381e0f70949dec16458ce",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:eng_mallory"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "ce7d03b98c93d0f27e5346c3a04469beb5f8c3e793e8481cf4e6d8c2c35d9b73",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:r.ndlovu"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "cc39739d1564d04e4806d1ab40da4158384ebd69976aa76fdc2baba77eb689d6",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:it_admin"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "bdcd5490c662b541f28dd85598af45b7d3e3e912f60c1c35ece47c9568c6c481",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:sec_admin"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "dab13cce7b749f6d3124d06a5825c0a02199a4967b93ae28707e222fec0bc0ab",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:it_root2"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "6ccbd6657f216359636d1c78ef11ff9ec32eec15c596c49d143a5dfd8b0f1659",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:helpdesk_sam"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "e1e905165152b202a7df65871a9abd437d4ffc4a5d8f20be3cbb7706aba782ca",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:a.haddad"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "96ccffa2f7c8987d1b240a0638b19f95ed841e3ea5b51a625458d6713bc29eec",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:m.ferreira"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "d6fc74713a574f512cb792f1514415142badfa02c97868a625931a96cea4a7a8",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:fin_dev"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "ccafae0a71bf6a016ba7a77848a4f559b9c394c5a6f6ebb68c0f8d011d0e8611",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:l.mbeki"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "7d41ddca57ff850f9852ce768f7f0ac32d343882f7dff8fb79f8ec2d63de3feb",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:hr_leaver"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "d75c848b94fdc76a5bd3d8922fa9cfcc3014d88fca83be4dbc01d5d20b45b9f3",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:t.nakamura"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "96784ad893d35694324233a8697be95727de727c55245725d29ced99950e8f87",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:old_jdoe"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "d2fc6af2d7a1eebbdbbaeb5899418b98b7f28fee0328f25eed7b539d539e25e4",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:tmp_contractor"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "1adca62fbd98bf0f906f71a585a9b5cc7e76d9da7027a97af13b360a2f313b15",
+      "reason": "owned and scoped",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:svc_backup"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "db4d641f2eb61e2c55fe1d0cc4c3fbc25e6dbf5f6345424a6ca7dd0294101e7b",
+      "reason": "owned and scoped",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "identity:svc_collector"
+    },
+    {
+      "control": "IAM-07",
+      "hash": "72e484fbdb001fadf2e5e48cca9b90657803568eb14cd773de68e68d324829b9",
+      "reason": "service identity hygiene issues: no owner, unscoped access",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "identity:svc_report"
+    },
+    {
+      "control": "IAM-08",
+      "hash": "bb3540bd23cccac16614ff019c9d3893b464a48a0fa8071bd23e18fe18c3ae34",
+      "reason": "administrator membership matches approved list",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:idp"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "465ad3e2f98de408f294e111cf9e17a1b091fc6f626a306bcc82497214d37d65",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:e.vance"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "ec0a057bd639439fe88989bccc6bd06890aa928e23bff5ed04152710294747bf",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:k.osei"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "5a091731db53d8f9da83d4112847618bf0be6165a397eb83c6c4e665ed6ce591",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:eng_mallory"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "93d83bf359a973318aea82233eaf7f81c284aa5bacf66c49fcce3578f570d687",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:r.ndlovu"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "0c0efd3d845fc9c95660e9e04369584892bb58f1eee1b84644b55d5970795f48",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:it_admin"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "3c16df0af2e8cdf60431facd43c920b6ddac63f8cc7552d7aab98214f0677703",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:sec_admin"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "463bf675f618ad5b3138860f6c41784426c0353243bdad407e6ea34629d3764e",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:it_root2"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "10c02c520d9b424e670243e102260ff457712c618222d1c744e607ea8531e3dd",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:helpdesk_sam"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "a3849feb673679e0639698e8017b21957dc2d1179a76a1a694152982233a8cec",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:a.haddad"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "7a0b6ec092cf6fd904d2788e99b33463b234725ada445813b01dbc2772fbd7f6",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:m.ferreira"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "7f3b0034a45061678997e573cbf341dae64c5ab7a95ec9a164b6ace70b35b6cb",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:fin_dev"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "4edfac883fe35c160ea5ca9d1cf3a1195486525d78d88ad406cecea8ec199328",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:l.mbeki"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "363b9ac68c62e81e81d36fef63ecf916602ddaf8191ba8e25f6582bd6e7c5b22",
+      "reason": "offboarding incomplete",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "identity:hr_leaver"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "b4c535d92ee59b8ec253c42bbb8f5bbab00755d4dc74790103d5743afe03513c",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:t.nakamura"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "141ee084532f086cc81baaee06f5fdb28061687b3245ed731a04dc9ee822ab78",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:old_jdoe"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "492c12a9a9be41cd8279e098a60e2ba99b51c6065896b9fce40ec416007f2feb",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:tmp_contractor"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "4323fabeedf1780b5937ba3e3a6ae26baeca3b5e8bd240c8654aff0ee870bee9",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_backup"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "e441366be34c2d22a499a129e2b643a72c78a7546b87f60d43441aeaf1423cbf",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_collector"
+    },
+    {
+      "control": "IAM-09",
+      "hash": "d7b825b2f00b7e3208eb0f8092c03067a07ba49c9ab685e20b437cf391b89be6",
+      "reason": "not offboarded",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "identity:svc_report"
+    },
+    {
+      "control": "IAM-10",
+      "hash": "7f52b58fd41b45551dd0c6c71f1ae3a8c50848a5afd11fb7070b76225dee224b",
+      "reason": "IdP admin audit enabled; platform audit chain verifies",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:idp"
+    },
+    {
+      "control": "NET-01",
+      "hash": "817ab41d5bd2d7fc22556e5a564c70506db9cdf3afdcfd5b9703190a2c317a2f",
+      "reason": "user->db denied by default",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:network"
+    },
+    {
+      "control": "NET-02",
+      "hash": "c59c2124b1d390d1236f545de68ac0bf0240d256b0804f7965b16f075a1babf1",
+      "reason": "management ports reachable only from mgmt",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:network"
+    },
+    {
+      "control": "NET-03",
+      "hash": "73baa66485f8f767b81c16c250e7ffd5e70a52ef24682916ec1198483d1602b3",
+      "reason": "only approved inbound paths allowed",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:network"
+    },
+    {
+      "control": "NET-04",
+      "hash": "1a3e1070e3e5104cf91facebd71334de2dc92c1d2974e92668d29f7ed28f9a52",
+      "reason": "all observed egress matches policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:network"
+    },
+    {
+      "control": "NET-05",
+      "hash": "3f9408907479ecc56135c2b223550ced8c26b0c28526e3d7e49a7c0ff4864fa4",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "44e108c4b666ac60ada92c03ef6a71336341d7dc4e3007791261bb8698cc4744",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "NET-05",
+      "hash": "399a4f80e04522db190033152f25d792439984da6f2b5d9a09b76080cc2ac12e",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "1e83a6b62ab3415a2abb07ef30d2674918a3dc41dd2dbc8604260208a3547ec3",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "3b18349f6f0a55e7b94d47e217799d58c100d42891751e79a07344767b8f5cee",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "9a3444fb77b3eec393b636819ebdce98c5c56ce51c0f210d356dd52354c324dc",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "29ff568d500689866a76fcdb76fbdd3922b89024a3f7d43a68754430f3f79f06",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "77f3e8fb9503ca8f20e28aad763492e762835cc0fb187412f32a4cc9d77bf271",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "96da1e6b5ff8b542d9a26eea815de348f26a99538da15e814daeca33b0f47355",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "7d4d9101523a991d155adfd552663915c365287d9f6fb30b44caaf98b0d9519d",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "a957d521af75be1b0adb9abdbdb493838fd436aaf041a12ad7b9cfb3b32f03fd",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "1c51fc1613048612b7dcdb3a067209483b72595dd1d8d97c46589b4f96d91c27",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "3595243ad3d6e51038e1cacc3bcce268b26478c274f44905c641ddb940907870",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "00a80a70613efdc478c53b73afcb28f287860e8d8cd90bf1e6ea9cecdfde876f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "97a7c2ffa61c1898ee38d6b920d5dc651456b194657c623c67860eb669f08fac",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "d7c3fef271e448885bc2b7f0181a09b454d23084a9d868fc9815d3b0f3f0bd0d",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "2aaf10146e662de5bad64bfd8b6b514cd4bb48237231d67c8d656f0546da039f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "c587101cdd9bd23a6a33f9c0f97bdf36c90b0f4810ee6a9220c61ca66bb3e4e2",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "bc8df82f8d281e00011aca3a960a87eb20e1d742b54240e323f029d52c87fa06",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "82b0c016d4f63aae625ffada77e52ae905f13ffd436b1db98012ed89fe499d48",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "7a2c45db7b23aae905457425ef1efea6138a9ddf28499dc65689d706695560ce",
+      "reason": "only approved clients",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "482e31e3b058f592c162f3ca2d49b703db32154d0acf8d9219805423af20f3c3",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "NET-05",
+      "hash": "a2e0fbb1a664b26456837cb3c21ac4278e78ceff9ac1864815f3c9a79a974921",
+      "reason": "asset exposes no registered internal API",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "NET-05",
+      "hash": "3d19666c2d9db62ea7af612680457d423eea52c9e0c7e2e8bf30d0a5bdf050d4",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "NET-06",
+      "hash": "2dbb2c940db54a41f1e1d12caecc9f95b5672b7af72ce8c23f29c33b8661f5b7",
+      "reason": "peer scope within approved scope",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "vpn:VPN-001"
+    },
+    {
+      "control": "NET-06",
+      "hash": "4ba3ea554d4b450ff764b7834bef2eb5440824f116996d1e6f85908130ecc1f5",
+      "reason": "peer scope within approved scope",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "vpn:VPN-002"
+    },
+    {
+      "control": "NET-06",
+      "hash": "304f13af3f8202c38ed9f4338e0b8efcc2012ec72b73b38a7eef982ce3f3a712",
+      "reason": "peer revoked",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "vpn:VPN-003"
+    },
+    {
+      "control": "NET-07",
+      "hash": "08b62e5f6b570cae94485290fc8cedafdacbddded7ac5f632c7fe33f88dc03d9",
+      "reason": "peer valid",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "vpn:VPN-001"
+    },
+    {
+      "control": "NET-07",
+      "hash": "295a559a342160b62a4f2feeb0be1f3d2f234f2db4a81848bac0f8da5c81545c",
+      "reason": "peer valid",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "vpn:VPN-002"
+    },
+    {
+      "control": "NET-07",
+      "hash": "3f05c590bb87f98ae6eb66dcddcb758e5d02d56df28790c6c95366c1dd4b1a7d",
+      "reason": "expired/revoked peer has no access",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "vpn:VPN-003"
+    },
+    {
+      "control": "NET-08",
+      "hash": "511a76e949488176f14f55a52d01ead25f3f4c1fce993f8d01bf78dec7475fa9",
+      "reason": "running ruleset equals approved version",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:network"
+    },
+    {
+      "control": "NET-09",
+      "hash": "8c36119de0d54b9468b04b910d708fd255730546d878a08f340cf8679121aca5",
+      "reason": "assessment zone isolated from mgmt",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:network"
+    },
+    {
+      "control": "NET-10",
+      "hash": "031efe949062791afa23784f40ccfa6524a18bfa7821657ff8f7958c6de01791",
+      "reason": "sensor reported 3 min ago",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "sensor:ops-sensor-01"
+    },
+    {
+      "control": "NET-10",
+      "hash": "907280acbb02dc3d6a3e58feab15ef61d65e47d939eaca314dc3ebf4f1b365ec",
+      "reason": "sensor reported 4 min ago",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "sensor:ops-sensor-01/zeek"
+    },
+    {
+      "control": "END-01",
+      "hash": "cd482c1626d7461fac5f5500761a1c4e4e58f221e35dc3af5fdfcbae07929b1c",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "af6b4ab66961e37e44ae5413b01f1513b034eee6dc36eb594b3c0e0d6e7f83ae",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "END-01",
+      "hash": "14001a5e7b798c0f8bfebba117eb19e31ad7968ec2410f99baf2901b6b7bcb0f",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "0fd836e7c54c7bfd76d2d6d81d6ca021c7b0d1d1c224ddeb7723f56508535eff",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "a4242750051307918fdd8bdee7182db2bc9dec2633ee9dbf2e84a2a4134b4190",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "63e4b2989622340e8992cd2a271a72ca886c5ef90cc1dfeac0dd29638abe22f0",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "44d427309c942f6d42db26d9da5a11941c2e72dfeae9d9cbb58252fb9bca1e1a",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "b52962a6d2cb9817561e396ed7c285f9cceeab5bc457894b0a35eb4119e1ddd9",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "4ea2ca80d76fe07803e3d58639cec049b58046de25dab784a2d9f1ed0eefe63e",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "f0ce6a3940fa178d98e867d54f6e25af0efd285b9fae05169b970036a8806d14",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "b63881ed6bd471597c54cf0bce93332cfce01c47e3a2592477c72671322ccc96",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "e745e0728958a104a57d9145007322738a2eed27964e12f43d9f84fa84533086",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "6db02691d116c55dfb1cf594cb2ab4c9b22ec691aa00da392f36707c3e1cbd2a",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "b216d379b5db90a22838c4c73e53fef0138b50884c71bdf2fc5d9457e067016c",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "94a211a1b519f02b8853af1bf34c9c8d94f18a1aabcab2685839e5a7194570cb",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "6aec7c39a14c13b14fd7dd1f334e03312e9a6ed7d744e1849cfdf0e838e8dcde",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "1d7122734f576f5d79025e9233f7a7bbb3facfbc492c7b10f7d4192706898bcc",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "6927bde33a2a5da3062493b3db3d93ae8ebb680ddcafd8a29311675667bb4ec8",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "e531a1decbad219fa3de79079c4c9fc90c9532b7cdfca0f140f408cc26b0eeb8",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "9c872d0c5a2be63bf2cbc09799b54bb822a3d7b0cf8f3ba2c61dee8baf80c441",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "ed7f6b28791d01e8addfa04dccb390ab0f0e4171280c88af483220e5feaf411e",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "1b3393fc44b6ff8530b3ebeff66f2e2e1d0dafb46347629267e8d7dbc2f8709e",
+      "reason": "supported OS",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "END-01",
+      "hash": "c0f98cacfb53afa6a52db45a93eafafb2ce22aae25c0261a2adf7c6e97d548cb",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "END-01",
+      "hash": "ec39bfecac14ca36276edac5ef1603bb1413e1363f3e677bc989a62b06570308",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "END-02",
+      "hash": "5b14e911ecd5d2da5a9aa4d4b21b3191a51a6730a18b2130e8d35cc91001cf34",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "ca6d50508298057d962a390fad83aa934b645fe3219988a2fb991ce9e7bbe220",
+      "reason": "heartbeat 0 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "END-02",
+      "hash": "8b4ec76c8f64349fd5b7557723193bf383e563e5f8aeb93d3e77e5f416bf43b3",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "4a6615c8cd31a3da501d33464e57447b7ae42c53eee01a2ab84758f961031638",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "cf59a01f64a792403ea994edd5d610dbf9118f310c6594ff2c0cc82b4e17def3",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "756ad76ba7005bd6e2a50a09dbfd0177e48b994437dfccffc419f771da7c04c8",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "4bc39cfbe9a34f39f3f80b9f91d1b4079da76b7a615fe112e564ec836c56901e",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "9975be141d97425bf4e7af5a3cb6eb91c84a83ea8633e2c917f1fb5471223e36",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "6a4b0fac7ece5e77ceb1a50bdd13a4081a02981a2c888a417c9cf52828f74877",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "1beb7705eac9ade2f4bd4b65447be01105d5a50a3fbd00b7ad9997d0bc1eca24",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "ba9269faf0d98a1b330f97b7e38f07f15f704fbf74321f08ae8f857e80efdc76",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "70351a0c533f24f753a9ee4c34a4ec276307ebc7e0beca8e237745c3cd9e7d6b",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "09208514ce738c3baf9f54726550b9fd24aca4683f5663e400cd391dddf9639c",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "2d0f7af9635d0b2f309094b41d94d6aadc5c295c2597fbd483fdf8bc3694e9dc",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "4922bf5c7ff272e5d735c728d73219898b6bc417069af61176091feab7b64dca",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "ee44ef1a65a3052e0cf79c9ed70553d8e93cf012f1996295a4ed3dd520d7c9bc",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "991e36c561af3ada056569bbf3ad8cb206b72f640aa03f9d93bb9a0dff8007ca",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "f941a6066c4b642f45b22db7ecee6a03e45af58e2792906b6fb0d0f34c6a30bb",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "9c056e9197c6e912911396ab2e4a8abc04a0300b1a75279445c0ee11a23ec2fc",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "3712b34036752c4d326b925aad2a68489d61f140ad3ba0395c62396304ea9283",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "19ca4feccab35d061efac015825b43027df55fb9fbbfd59fbfa5faffa9d87273",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "24298d75630bfc62c9aea5690d787925000d63635550d9a27f4cd2c96fe98f33",
+      "reason": "heartbeat 5 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "END-02",
+      "hash": "b8717df22edd38ff75a67e6585ea63a28669adad07a594e35e853eec46995be5",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "END-02",
+      "hash": "d2a7b577c3df5b0ba28447720ba75b812976f9c6664ba48bbcec5ec7ba67b7f6",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "END-03",
+      "hash": "b2dd34f9e382b736b2a5e827e67703b120276943ec026055603ce4577fcc544f",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "e58dccc4c63ed55fa7a7554b6432a59c27d75f04a8810b79fe6330dbacf5a652",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "END-03",
+      "hash": "79842bb03f6554d709896384dfe989d5b88dbb692ff6dab86ba7135e46853236",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "1dd3d76e51980b9f25dc72c00dc1386eaa2a3721181a8a89d3ce4f074a8883cc",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "8ec5ce720484ce93ce2255d8bc9ce3d58730d6200af875ef5d5cf5ee448371eb",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "a94b44379eb0f29497db0fafcbcadf4e07ae62e19402c2f95008752737529cda",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "57b78d5616252a9b1940b59fb20e683a3543cdd7eae9c1940ceb213d117c5ae0",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "05b5147e7b42c24cf7ed2b7b3bc0b1d111247986c187ab919ee8ee9c5a73a876",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "61964d041dff5fc2913a61c1f4958fa6193fe095b6a06a6070ddf3828bc16f2c",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "ce8d5eff45144cfe2d646c76e8126e00da93aa8054c0e6ccf4f9a0b6a214e444",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "e5b7257720e51d8f364570e41b284e97635638f1b27f998d204656d78d789a9c",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "4971915684da2af5edeb33d5c565a27a3a3478f093e60fd11775ccff4c88ec8f",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "9cc7fd20cb8f1d1bd16ed5c85430b819dacfb630a5a5f397b07f9b54f0a45859",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "baf1e432ebbd1040a2acb0fd4a2a9008f59df91c3209c89a621642b266e53bd8",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "d2163aff159803ecba02870d5498f62400cee5021b90312ae88237fc75a758f8",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "0962bc717a3333a7c8baa94f227cd4341784e792ebf4f4c73567158cd9d9330a",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "cb0f08b2cbfd43151b001fccf30ab40f6fa471abe0b99218e3e01bdc858535c4",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "be366ea6e87b669c690c86271ded3269e87a15a9e3ad8dc201f52851030baf42",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "7adcee056dbc8f9f718550d66b8f74c55fa0c25e2af15e3475ba6e382a7d4a9a",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "6927477e37cb476c6d07fe70d335bd31c1f4c7e9d35b0b0a7b979f1dcf190caa",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "c1577b1b4f10dbe1467035a203a0db95844f1685930514e1bee04e2ea55dec4e",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "e5bd2bca2967e98c6eed994db868040b5832aabbae488a1a291e9a736f236b2b",
+      "reason": "required packages at baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "END-03",
+      "hash": "fc96126dd86ef6197ad573b9a0e58c1de7fd8cda058ebfeab7f08cfff0edd184",
+      "reason": "package inventory not collected for live host-process assets",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "END-03",
+      "hash": "3164f67f6814c036eca774462465a41be38cae6a17f5df4a929abfc660e0a3b6",
+      "reason": "package inventory not collected for live host-process assets",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "END-04",
+      "hash": "4629daaa078442eff0701132c8675dd9605ee417a7e8e0c074ad005351c15191",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "05f8a3b69489c59fb3ef33ca2f479b40ae14eeb56e21b3825c88c50630813c41",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "END-04",
+      "hash": "0fc9a3dbc2fe9a997901a34f3d64e92fc29ea3746c1f9e938877e1a699c583b3",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "e4f16f49ebdb80b33fa2845663d113cc30779df954b91f0e053529407f36eaa4",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "09920f8d4bcd7343dfb8484cb354d6f0a7c8726959364ab82de551f1767f6664",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "0b75699b4ad991f3bba8ca26d229c9f2859571e003b186482196ab07df997358",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "a2842a2505bbf917b982dce126a62069f14e1722c65f6e7a602b70f73ac3e48b",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "9a5837ecaeb933e55ed2b0f1135e72f7836b5ab5a6d05c7480f5771018b41f45",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "57de89c1f651d0a514bfac20e5ff04c9121206d9175c60835947ca294c6681ea",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "26c4a48b5e855238d39f1b881628c1f61dc8c2fb3955fb015cbae56c9d6caf02",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "a5d59f59a465aaccc0e697dfe9343d83400a20ccd6d5af636fd73d76de122428",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "0a7eb668c64720d17fb9c41a5f770a5119352b5e9cda6b862ee5a35ee48bb674",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "ea5e50ce323e52c7465a6ca09d39b4afba3ac31080a519f96e8b1a83a459394b",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "0cb11d951efb984c01ad8faf1a8a08f4365e61d8d74e3fe98afd97aa04a7190c",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "59b91a2f0ee9a6aa5fdde3d5b252f7d82181dc24103b16a6cde5bab7b3c7da9e",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "ab98eda70994ba37d69ce5c82343746ee74dfe40eacb6331499c2fade90b2c41",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "50fff94da455faf3b0b709536d5c9b24a390160ceacab55d029759bdf6b76554",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "2acdba3752c4ffb579e9cd53f09a4e2663038a2407ac142585a04caf8b67f503",
+      "reason": "unapproved listening ports",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "ab07d1043e4ea6f2f92417745803a8dd97e86bf70ec30d5b02f7dcd0d602052b",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "8c9fddf02af53ff348e4dc8bd056518c253f3afd7f2ecd7d713e4771b4f87171",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "59bfec88491892d65a1697490fb4c7a47a293f41f9d8df5b903b3ae5dcab4320",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "ee07736909944d78638c3481f7f36d5e5653b040e748d93be2eebfe9546e1588",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "END-04",
+      "hash": "b34b19077b76226eda66f12171977d9740ebfcc3735e1d0fd744d6d93ef03c5d",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "END-04",
+      "hash": "6a4b3f6ef6706916758de909628f3583265d18b2bbd7d6b6e96e06030dea2f19",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "END-05",
+      "hash": "1f8e5dbe78db4c7321ab88d368961d81639bcab9c3277d334eed8909a6a51222",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "6b0b82b8e1c2679fa3fb5a82f46528fb49df6b902b70190ebfc91eb0ef0d6ff6",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "END-05",
+      "hash": "04ab849edfbee83859f45e165618bcaec5e923ad7c0c611ee5b1f379d85df368",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "679b1dd70d780daddf18dcb09f87e8baf5eb98fe309f41d91935992d958bb0bd",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "d0b77186d68ce436864045febe5638ad5ed81b738bd7394017e0d0fac9509d67",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "a07a4fea6a4a3e00847516210d1ec1a23579017c68ff99037c12cdacce44ae4e",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "f57fca16519d6169951132f59a06e2bab1657b938e8ca87f8f6536a5d97f2e9e",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "0cd956724df99fe3987e2e7cdf7df53ce8cac66fa2a433f4032b83559b230fdb",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "438655d97c1638b00f8819cbed2ee6332c9086b8bfd80f16cba10c561e4dcb0c",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "d7d555fed82f103edfff91fd2aab70448cb1f387a4fd51d3e295a0e7aa864324",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "b60c22af1dd5b8c6fbc3dc51d485f0354c0bfd76d0e7c7828d76a5b1c1a3b61c",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "ab5bfedf7fae67335f195ca3ae12fd4b7b8bb46c56f43f154ba07d5c1302ff1f",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "d4fc2ee1c9a4ced796d2b3958f04dfcd693e38e5528aa9109c6298bb67a449af",
+      "reason": "no remote administration service",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "664183f8ef89bf18b48c81103b968f09c2cdc79fcb70d4549fd73ab68d3bcbb7",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "401057b023b43dd0b76c6fe008547146cfd4fe5ffb70efd492adc755bedd8fa5",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "4469ebe214f3ad9653ebb44d22def5d9e388486aa2fbcff58cb7ab0342d0f6e4",
+      "reason": "no remote administration service",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "1164071beb2dd3b398fbcc9af9abf02bd781c3ddbe6cc61736aa0177539d87b5",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "bb1673f04f29fec60c8f38a80202e967d4bfe2a3bd3fafb8478e9c295ffcf792",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "4f10a2ab4d72936fb88c436e8156aa5fb6ffd568f44fdecbb3d715c87f4aa8e6",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "c2e230aab8ce02e4d42d1aa4d935eb6b14a65404901cacd4442b039368ed805c",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "accd199a628609118ac80ac50f6ae5ef82dc0d6a1c1e30974309009e510a344a",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "b7789df020c2a70bea840585d14ba244115100f7e744447749a513fe105a38bc",
+      "reason": "remote admin restricted to mgmt with key auth",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "END-05",
+      "hash": "ef1126e892a332cf522ca03fa3b4f868b0d5bc0caaedf17aa03e1893fc9b724e",
+      "reason": "no remote administration service",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "END-05",
+      "hash": "b2211d6532bed68074871ab499c19fc956ed502f3a44ab99da1abe8447ab974a",
+      "reason": "no remote administration service",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "END-06",
+      "hash": "d3d230b48ff225f2e5cc917a28d7d33930444ab40b28d1533331519d9138bdd9",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "52c9d2c8a426ecb5b8fffc7be4f0482b34effb6061db8787983b374557d5b5f1",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "END-06",
+      "hash": "792c9a3acd070b2854a28c04af2a7e3873fbf7899d5713acb3cb8c81229aad99",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "e18716b7db7cb4fde625f9f0d160df191701610cfaee9f46e155025f342bb854",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "f14b486e36418cc032f2964d583ca3c05abb84c606df8efa6b87c133aa1b5f34",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "6ab856d9b2c95fbb74638b5df3411d52134bb05da33cbb5f6c29fa23768f137b",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "e7a9ba1586886dc7e6be9490cc4f9b60276c341bba5da706c5951c84fa4ad583",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "c54a1037448811eabcddaf6f67b2a6fd56016d52a2a85b6e4d050033564130f3",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "bd2fc6e29396f7825ccf930ecb7ee9ddbfcd737c4847107c729919468215c806",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "8555a4900b5c0c70fc5698110a6b373524f7566d9228a47b344b20e74e3a32db",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "14c5e1b88c29debf0765282227b40b792a13c544872408ff05b9bdf08623e318",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "c1d4070243c13d97bebd304e5cba98017dc1962c30826cdd69b03d1d757211fe",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "1b381aafb2242515042b483ba1503d28dff49154732288f40e25f313a9f9b42c",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "be8deb90f1f8a603c55131f87766e28892ae1911f7b156e011e1da4346199170",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "608f7b6a8317e636da52c55dc7726be051556c3b40a767a2fa12c2ebdc5301b2",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "3dd78141dc5dcfc4d9847ca36493ae6bfc1cad9661a9a461c238a8945050a364",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "e3e315ab41bc96274ac3a3a9390aed773cc82323a293f8868131cd28976fee71",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "5c9783209220c605a826653301bea8104414d71ee1fbe3731be3a733991586dc",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "841a660af17bfa4d6e811ee4db4bfdd8768509c139a051c0850461399b28c32d",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "f2ef8568cbff23ba5ce409156964b4c311f93dc396899103dd09ca9f2a06926c",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "4cd8dfff0c8663168a2470749f18ede0db1bdf224bdf659e211eaf5b4f5f6022",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "c347f89a48c100a7db6d7e79069f94ab670c7a802135665810136f147707e2b2",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "END-06",
+      "hash": "75e99dcc38372c3274a10f170b3265d2dc203953d60c312bb5fc80d05ff4fa6b",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "END-06",
+      "hash": "e7431c434ede1bc0c61755fb47b693acfd54fc402841a1c43518472e0060179d",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "END-07",
+      "hash": "f99f0c92380b68f77582e9aa8a81c2c2797d96965507994aaa22ecf90f59a6cc",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "1819de0c6977a70c0c8012b146d9906c1a33d7571ed86a3428d5e87ffbb9aa55",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "END-07",
+      "hash": "45b168905d9278f1d4067249b33bb6988e6feaf0aa44edc58f2d1a10476094c4",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "3cfd5883dbba0a16f5427ce765281bcc690a432178c96b8a7c53bad03b1d7898",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "54691ce98a96119483f04987096a72aacc84f7aa214c2de89849104a457c1fe2",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "4debd375181e000f8616caa74c145f366f8cfac845eb811b07d5dc0e8a09bcdc",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "c9451f9a6b150b1bc3901cd98ee3d30074069b12d7bb3d91c1f26c1cfbe6c50b",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "faac76621a141c47b2e6470602cf61f6927151ca787d732b391341e9466bf5e4",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "c0fcd1af53a9c878f022a37200093ae3bd538616ee285a4a8d173945e99cb77d",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "293b08a75b7b16e2a30fdfff49f31d8d443843ab1597e8ead448b6be40f2e3b9",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "9994dc927cbfd5cec92f9d520ed3d1f4ca212e04f68a686813402f19fcae1ae6",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "502e0ab6e0622c179c8d8eb9901bdd0a8ba136f6edd29af185626a29a3a11dd5",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "9a1a0085122daea7428fc112acf45d995d9ba11ffb2a4f1b4deaeef0ee80d494",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "a8567abd77f1c2f6156237007f100900982f1dc1ab83e36dce81a6fee6c213a5",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "35d0d1458899f48e97c7e9ffceaa6fe4d487f7b844e3e355195d8b77ac8a52d4",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "854f5b8e92a13bcfe707fcb160b0adf3568af4e222d0084105d94cde35cf9f89",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "30afd5a1c0d93334de387f64e6a3cdcc3cc1522259ef4aeaf88ad0cc1a1169db",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "c0ed067dad9949a90fb512b38888abdd71349c27e0924bbb543681daa43936cd",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "7aaeef17e174770d445874b88f54c67c1143c60089333585b9211951d0f7f27e",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "f2b3672f18a8a27003b402560730c97f8a5c78f8e8cbbdb05f820ae91dccccd1",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "202217e2f440b7be2a3d5b296fe27fa9cfa8b8f852208d9f50a91e42a55aa1e4",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "f1c6fa40d29e70ef438fbfbdedde63e47457ed4b140cad81d6ee4464aaf5ff76",
+      "reason": "host auditing enabled",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "END-07",
+      "hash": "c1d0dc04250c78cdcf16022189928794373c24e0cc1914c54cc3eea79a9f0dcc",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "END-07",
+      "hash": "47fe37aa9a5071c124cbeb9ce214427275801799e465e748e007d19b119e8d44",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "END-08",
+      "hash": "79574128ee0dfc07d61a6ae28140f5a38a8a5cf840ebd3485c681b783cecd060",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "1318a0eff94e30941835cb8510c3c86108498817b0a3b68676231c9edd360638",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "END-08",
+      "hash": "5b0043e561dd42cf134f0545e160cec8728a09b2e727e86b70d21ff8cb1cac42",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "f7e5f0edc476d9079e9980380de53bfc1233054eb16594d2d53c78356231258e",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "4573d28bd5431bb6f54723cd8eb542018e3857b30f67bdf94230fb2771c0c02a",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "57ed019400cc8ec41afa9db1d90490ec31ef92784931d98cdfce91e785190659",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "2c87b5e3e78fbe7b3d9087fb37ff0f15bd53ba3b7e6edcdc5bfd4a01d2161845",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "ae867d3aebba74b9decb128f1d354b807792d1dcc8da9edd071433f89f17988f",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "8644fd0c2efe75c6f20343349d7059c446e539166f67cdee401c65a16b02caf5",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "ef5b5cf63aa6ce44d3ec20e29a15cb71e043678e79d207039ae2aa7640baef74",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "d87400fa183bef3b4ce46ed2c61fbe0ad72bd78abb9c9fa2755cadc29becfde1",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "a80be8aad0ee75df281d087c1f9d75d378ee001123591f614058a30399fe30cd",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "764c4f41117e5787a5d3d8a69a2a56d871449e949e247f986f0226e1c9e73a15",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "9fcf0aa0caf619c3fdd221dee6ab2d32913991d4f30c4390e31c3ee0cf549ce3",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "1ae84ab2d6376958c43669963724be526f4ac623d8dfcfd8ee1933cea9c3e993",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "985bea554936fcf683116dcd71a6fa845d43c4aa426a99bb12b2d4ec36ea1c64",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "b74fb22493ea7f740c5d7f7f2dc72d2b85ba7dc517e7555842b71a5fe9916e45",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "bb64f6c5937d30cbda2949fe0f8dea0eaf8f5acbd2aa60abd20a53b6a83d612f",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "51aea9ec94a57b45b91248e96844364e8983aca2fd59ace6489f378a270ab420",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "51180a284da0a371fcca2af47a3399024fc76890d562cd0255f7a592985d65d8",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "d60cbd68fe2d647689a8fff4d7618efbe96662a59be83f1ac46f52c3c4936f09",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "68a0d34ac4dca11159688816aa315874f821d515ba12c396d110c11bb662cc22",
+      "reason": "file permissions match policy",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "END-08",
+      "hash": "6836ce2f0e45b07d8346d2eb328b1d141ab3994cdeeebe2b7ddfbf4c6c7cfe9a",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "END-08",
+      "hash": "9d91f33b1dd340bdd4e056e5b6862968f563593e4a0ff12af5cc46dc5a460ec4",
+      "reason": "file permissions match policy",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "END-09",
+      "hash": "d07b11d2df1105a9134e0d51206e22808ce6878f3903d0859efde00ea3273f13",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "6fc280afc83432fede3384fcf69844967b87e518930d92c38a37783d07df31e9",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "END-09",
+      "hash": "a1d25dafb33e615c4b0f033640847b2f055a92bfb0b3feedf322b3b6da88cb85",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "69f7d565870c38cc04195c9ba40a1a187de3ae0a6fc5c6384c0c6f2184b8ded0",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "ea29efcb2d22ba5e9d7e9acb8d03af4a5d3886d655603dce2111df0893871162",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "27ba99ffa9e3e89f44bd6a26f6cffc014c8013e543094170ca6740482377dc94",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "9c0ca95f664f47c9d03951747e1e164bc9de75a7c544f74da25b60195d76a62d",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "2d8945660a81856aa727017fd4380755c13e388cae68d22dc1583e347941e4a1",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "0fc6f40f9c313e71a11b796ac417a5180f6c27ff163da141a5c7c06edd6ac97a",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "30bc28dd7994d31b6fcf77cf15a8a1fb6429508220b2b70cd4ba17dc3a44606c",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "bc2c3ef3b52c0af01bcd1eb80e3f5371552833b52117bdff0bc38e4fb8e14ad9",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "5e9546757ec8fbe59fd87f420febebb8b97a367632770d1be0e3a3cdfb125eb2",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "a12e90f8728f0098f2c940c40c7f520baa45e7749d077328761369d67cb0bf36",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "1a7ffa0a30e9c47f83f71d7dc8b6c928b1f0cc24a039470881d4ae49a5440fa5",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "bac6707f2cd687e0da1220fc5987052b58d33998c6458f6082841d1ae3e639fa",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "397ad376dfb29ffcda9f0d14811dbb41751046e06beebd0ba3e0b3f3d932ed86",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "6bf2c4178f7eefda631f1f9150e7e61ef4b63ee215eb2351dd3a4f348f8a1f14",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "46297370d4a1ddccb709a50bb39343dc27cd0b6d95cbe93096f27a12a8cf1e8b",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "e34e5908ebcb2fa43564fa101ef3cf39ae9a23dfd47fed21045cf91e371dc1c3",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "7c2029f129e7ed194664a8d8294b317a2f3394ba27238d7e86824b99956cedc6",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "ae1c90538820bf10cfc0421aee3956d47c9d1c4ed1172f8a2bacdb9a1ec13b06",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "7473ae0760b26311cdcc578e0a24e1491b96195011ae8ccd512bff7b0427909c",
+      "reason": "no critical updates outstanding",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "END-09",
+      "hash": "d4dce712ba66b23e6bf70c4cc06c97f36d803c22c3809533fc77488bb9455c18",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "END-09",
+      "hash": "fbfe8a2702b971e417126a1e7a49fa9eb926e6369fcf11402ee79b74662f2376",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "END-10",
+      "hash": "bef7d68d90e9e1932e95b3159d9d69c26c3e2321a66017c00792c4932c575b55",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "ed9beb00436878574a5871314a3b0771cdad50ed1bfa2952b708d2b5884e7295",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "END-10",
+      "hash": "3c4e17829671bc4f818a7013476c2fec806d47be4fd5b3734188bcad12307a8b",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "3ce160785edfa49158982f628b5c9eea8b874218009575b64ddc98a4eaeeec3f",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "0c449df8963b406665b772ec9c3a11af9adfdea5b3bb30afa2481af8979824de",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "2adb8c98a918a85d6998e8ec6e56b2f63ede9335180d3f2b6a9cbd34c3ab8c3b",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "ffa18638930478e8f2a7c0ba67fab440eb38f20dc43c0ec781d74d30774e744c",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "58d76d86e4f35a6557402b0c31218af6f1c16a36f5cb9f992480dc574b62647c",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "340838600202a958f358c89d1fe700d0afc0f6a9116719cd90371c957902bb5d",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "be1e7b33267b0563f9b79d2c44e570e99e37ad37da417917a99aa19466802f81",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "85b5f246047ec2f627476a12708d7d40964cad11f674026c6db84c23fee14681",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "bb82425a54aca02d22badaf2628cdb9a94e501bce12db2d6a5bd3144deb0531c",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "b86e1849c7c8204495c981fd4efba3004b393ad7b39d42641a58c3920a020599",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "db9da26be89baf878766036803fcf574457cea110329ffd2ed8c4c089241b139",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "8ebc4ede95a204793e77c4b25c63ba6dd73bedec7121a49528a27b60013e4511",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "a576805d0c7274f3644c21fbfb4e512f64f8840d641137bbfd1889d8caa40c36",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "0fc6f71e334651bd6f95d20a15e14ca6b608a1e9cc075447980ff9419d05f0bd",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "6a4e67a0a3602ca47a076bb6d3a46cbf7ec2645402b7c867a4953650c581d97e",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "a4bb0d9ad26d8e5f570c3ef00e676bfda4a9a5c6ea986ed1b2455e34da1102b6",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "5b4b1deee260eb53bd76f29bc390c1e31217b5928f1b033aa6f1354e2e35c360",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "ba564acc4a42e4dd6b7cbe69e9bf9bfd90238a91f9aafdcaf69eb7863321775e",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "55a6ae72442804356892dccf084e7267003d5a2cbf54c6c4ce2174e77684d219",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "END-10",
+      "hash": "9b966e7d09ffd5df329b9fe0ca91ecf2b62fc2e3f0e228a76c73405149ef3504",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "END-10",
+      "hash": "af1e7c3e02ccd909cb0dd8cea177ea3a0583084640127e10de9e8d3eb558b2d5",
+      "reason": "not quarantined",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "022f5e100163874cd65954c400a15e60ad9763148c7c81476ab517ddbb20a67d",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "1f34275fe83c8fef6c682bfc187217ea83dcb647665817cf60ee19d54b8cf0e3",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "9e30910dcf35a681cdab1890cbc319e66a9c21f5bac9c42a267ac17062b03399",
+      "reason": "current assessment report present",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "14bc3dda74c1d0a39aaed06580ab8d0f69b5894e90e9ed1215a5b8371ff043b2",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "486c2864536aa14b7153a879abc2ec799e72bda50876fdf3e4434ad0cee71f34",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "ac5e5cf70fadb0b5bd35d2c0c994256b22d54ff2b74cb1c6d47bf04742ad57f7",
+      "reason": "current assessment report present",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "8123ec35200a8da03c836e5255502ac695db9106691e25bac6480f0a1fbda161",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "ec3f556b993a56255d05b5aa5e08dd811cd6ab281065f470c7bc85009e2e1363",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "2cb1943b0d6bb32b0702a21ec23c94f32d4bcf0378562c400c1e9a19af70dfb6",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "99bbd5e6397ee3165d2d7a36b6abe44fdbadfa0ef626773fa5ec5a61c4bdb8cf",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "64e08f080f681f61b82ca32e34494e1b660aecbe2b9870118c5b379e4696cf6b",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "da45d8518ce325a1efd74a52ce5e86a0446b58c1fbcacfb160479e28b93eb237",
+      "reason": "current assessment report present",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "cb809202895ef3d3ed8d18857b2bf1a056bb675c872262de206894a010dec62e",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "d8c51cefd27a899387c586978e2e6372a0225d5e37df5882e3900c9ccc1138f5",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "2a6bb31b63271136319092092ee4f96ae6b268e95ec5c9eff321b94f9c62cb94",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "62155274a98393c295e3b67595636b2b6bf3bbebc9be1b511523400b00099156",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "4a69c1a6aae763f86f5ba8d55747b33cdf5e418461c24677918f1792ab0f7237",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "813322eaae5bd7e427da4e757bc6e93d584cc7c27b48440be10ec0b63d6d0b31",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "fbd5e279a7c53d08ca2d1d50a7f58f5ed48499b713683f22ff3c13b09b80d2e3",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "e9662c1188d21fdee57c6c14db24747eff294e0259352607b9192a8fc9a5bf3b",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "a4d1cf6af14024c6ff45bb694260780e647bfeb0891cc9dc61d2b266a233ec5b",
+      "reason": "current assessment report present",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "abeeaddc9c4cf58fc135de72f67d64c2d3aab858536652298a480e74a4295691",
+      "reason": "no assessment report within freshness window",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "3d99873d986dfc1ffd01341ba3d49fa42ba510bc8dc2be3dc9a05827dce41e8f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "VUL-01",
+      "hash": "c30e8ab8510fcebdc0445402a5e2f7b2e50b434f9493e83f2defb6eebd4fb866",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "a89079626923a9c52cad189919f4b12f88a318774ef8292c650a6b432c770c7d",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "ea915f7ae9eb827088f884420d5107f2a3e070925b5930f466b17d862c890e4f",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "e7f972db35ae8748f1a22ac709d95c14bb7cb8366401e87bc120b20e368caa4d",
+      "reason": "high-risk findings without owner",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "4de5acbab832e069798f5a736847d55a484bcbc971a77fdfeeef2bf1c40700ac",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "236216618a530b54ecfcb953ecca2af856a8bde1832dfb8ceab4ea840a354969",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "c3bccb9a79623866479dbc88dad34856ea6707330b586b2ead32aa9e0cc42b4d",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "585737c1895890eab79a34d0e89b4fa2bdc76a9078b85d8d3328ef05252c29f5",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "8bd0cb6c5037b312bcb7ef1ece4e07ee08547bdefedfb822049bde9433c689d0",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "c9d4695e64331e775ed3d42ad21318ad37760448f1334231ff2c1602d9934c7f",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "72300bef9f7cf961ec0c3205386fb9c80df2ab1c548f550006116252e512cd96",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "1a7fc1543e70643c76b1cc22ee6935e50104b873b317d6a37a09d7132d437e1b",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "a66e19d6cef7dc8760b7b5fef899467c20f94777d9acef747bedf98c27d9bed2",
+      "reason": "high-risk findings without owner",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "7e4bd268bb848d4c1d90300413f2fd748c5335ea3d7fb2bcf3148f29df0d31f9",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "700bbf3863c7a81e26548fed6372f329f788bf12c040cc4c20f16fd7696a462f",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "14ce4405d27a3f84e928787a25ebdee47477747eef8b0c5fab3da6e21fa171c0",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "291a24569165cb5fcb4961a0a3f0333943e7857535c13161336a7f415b366ab7",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "0b85a48defa3a11eae55bc0931930fd1d5d7467f0ac1d6d32c30e35d9fe41f68",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "c84542dacba1b54f728c6f17dd05e88d6088f563ca028c96ce68b4e24adc955d",
+      "reason": "all high-risk findings owned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "1ffc7a2b001159cb789614bdacc6238121880f876b97c15ce4faff860b2933a8",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "39d8634009575f9d51dd826bbb3e3b20f73d0090fc8555bec1f47b5704379ebe",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "ce3dda9df454e8cc6f9b022ef765f7fea63407db77bf7614101048bfac5ad1ad",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "d24196416e7ec899e3a109ed19990d4e865c630f39df33eaff7efa29f6e61feb",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "d4b78d6ab6472ac060718cca6f859a8aa00ba09ffa82e657909f8e8f7840b1cf",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "VUL-02",
+      "hash": "56497d55be0496f440e2d5205e19856f0f7dc71c8b793470bcacea9d2a2a2fd4",
+      "reason": "no open high-risk findings",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "VUL-03",
+      "hash": "d960d0cc1fbc294a8f809e9aef114bf4f39a7956b2a7f27fbe19ae9607ef4882",
+      "reason": "no duplicate open findings",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:findings"
+    },
+    {
+      "control": "VUL-04",
+      "hash": "fe801a6ef7e445fb50a42d1300c76b2aef05f4693a46a2ae39daebfb7da8268f",
+      "reason": "critical findings have SLA",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:findings"
+    },
+    {
+      "control": "VUL-05",
+      "hash": "37b45e76c3b09919e1dc5b0aef1fabc11a82d38914260b572b9a35db42b93d33",
+      "reason": "no overdue findings",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:findings"
+    },
+    {
+      "control": "VUL-06",
+      "hash": "459a0bbbc2956580393c1f6a87c0b8ff8490301b92939ea09caffe623e9b3e4d",
+      "reason": "closures independently verified",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:findings"
+    },
+    {
+      "control": "VUL-08",
+      "hash": "e041a07b099d5b9c67aaa18fc954f33bc425917e82e76db0a0d8a7cddc5b11cb",
+      "reason": "attribute provenance recorded",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:findings"
+    },
+    {
+      "control": "SEC-01",
+      "hash": "f82c186c41915665cbe6ef21078e244b80a0eb22184c58058b9d7a9f5b2992f6",
+      "reason": "secret has owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-DBCRED"
+    },
+    {
+      "control": "SEC-01",
+      "hash": "6f6cfc36687900ec7802efbf466bf399a6e4ecce50be97fdf42dfcbbab2ce7d2",
+      "reason": "secret has owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-APIKEY"
+    },
+    {
+      "control": "SEC-01",
+      "hash": "59ca60e2cd994f12ef2be059aba3f30e620eeb442c99a49e9029510c6fda5466",
+      "reason": "secret has owner",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-HRSMTP"
+    },
+    {
+      "control": "SEC-02",
+      "hash": "9b798fb4738c3e689c5bd8fbc6d8b6d885cf05e8b8566532535f7c0de7c3e482",
+      "reason": "accessors match approved list",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-DBCRED"
+    },
+    {
+      "control": "SEC-02",
+      "hash": "8afe1612c7941407e7cec2fa2d802a536c50683644f6c24f2823c424d197803b",
+      "reason": "accessors match approved list",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-APIKEY"
+    },
+    {
+      "control": "SEC-02",
+      "hash": "79f836a48988a5d1559d151efcaec4a504263e1d1b5e7e14029f24804733805d",
+      "reason": "accessors match approved list",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-HRSMTP"
+    },
+    {
+      "control": "SEC-03",
+      "hash": "85f9fe3720ad8142739d2700a2ecd37e7c7fca9c1729e61a1c1d21f8f51dce8f",
+      "reason": "rotation due in 90 days",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-DBCRED"
+    },
+    {
+      "control": "SEC-03",
+      "hash": "11c8f1ed3f1cb27763e3891bb328da3599c6d5e8b314bfe823c5b93a6820c8a3",
+      "reason": "rotation due in 90 days",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-APIKEY"
+    },
+    {
+      "control": "SEC-03",
+      "hash": "7e32556c39b12305949c21f448ae7b76a66b717453273a298e540f2faa267b31",
+      "reason": "rotation due in 70 days",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "secret:SEC-HRSMTP"
+    },
+    {
+      "control": "SEC-04",
+      "hash": "a23f0eb013958a9ca8dab73492802fc06c774c14e9713088338a116a4c3cac79",
+      "reason": "no secret patterns in evidence store",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "env:evidence"
+    },
+    {
+      "control": "SEC-05",
+      "hash": "16b221c99f2ee0d84d96bdcee871145a8b744b3b12b679c1dba5ab5ddea93e05",
+      "reason": "90 days remaining",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "cert:CERT-API"
+    },
+    {
+      "control": "SEC-05",
+      "hash": "994d525bf4177d6f43a3a4abc04d0b256391882321dbd9c6aa2c03e14a1d5656",
+      "reason": "200 days remaining",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "cert:CERT-IDP"
+    },
+    {
+      "control": "SEC-05",
+      "hash": "aad5e00e19685a14089df1a7ea52e7c1908016d3facc21985186390e73f3cc63",
+      "reason": "certificate revoked (see SEC-07)",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "cert:CERT-OLD"
+    },
+    {
+      "control": "SEC-05",
+      "hash": "497b7ae4894f9457107d69f9056c2a9e569d40af330e9e662a8110984cef907e",
+      "reason": "89 days remaining (policy >= 30)",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "cert:LIVE-demo-app"
+    },
+    {
+      "control": "SEC-06",
+      "hash": "240ece20289cf3266cdc6c54a1bc0f8233792b1819979b2f96f2fa24c0e01b44",
+      "reason": "chain valid",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "cert:CERT-API"
+    },
+    {
+      "control": "SEC-06",
+      "hash": "f48a2eeb811b373a1f9bd328dbfb7768712f627616c8bb6ed9e5c06fb037515d",
+      "reason": "chain valid",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "cert:CERT-IDP"
+    },
+    {
+      "control": "SEC-06",
+      "hash": "cad40923e0bb291c5f8f2755a1aff7068941cfd36dcd4cbe3955b0c0fd414373",
+      "reason": "certificate revoked (see SEC-07)",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "cert:CERT-OLD"
+    },
+    {
+      "control": "SEC-06",
+      "hash": "312c1cc7131238678fa057fc7b46ed82b0e9d63aa08f897fb3d1edf368273b36",
+      "reason": "openssl verify against lab root succeeded",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "cert:LIVE-demo-app"
+    },
+    {
+      "control": "SEC-07",
+      "hash": "7700aff9418299c32dd5652e451f0c26f99715935c45fd851b40566629e68259",
+      "reason": "registry flags all revoked/obsolete certificates",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:certs"
+    },
+    {
+      "control": "SEC-08",
+      "hash": "395f68f753c0837971e82b63bdde02442d07b4d02c1e65f2cf9662368d37198c",
+      "reason": "all planted canaries detected",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "env:dlp"
+    },
+    {
+      "control": "APP-01",
+      "hash": "786d461ab881cb1b7f0becdda1b08586c7d12adf7c8e7e26de5a49a3088685c8",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "5d961294a032abb2c8e2afbed6e908d81775df8a0b25871f0b51080f45228881",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "APP-01",
+      "hash": "d7d1e4df350965adf088f9ad90315c184e76acb069922e8f2ad850a0d5298d77",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "28b181fdcae608039a3963fa3819c37284b15a81172a0b07bf93b006d90831b9",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "08c53c8ccc325aaf8a0ba0ff407d33d59c916debdc7902cb3c8b1fd7f3e39885",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "d3ebd5a85fa56e01a600f0a0837511582019286dc85f41b7b68991cc1031ec8e",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "1302dfb969eddc28c9128e21d910b2d8cab59c2f5694f5770826ed662a0fc97c",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "8c506565bc262741e0eb84fb88e982de34b99d05868e7340740a3ece470909aa",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "780f7b307a85731eace0b4a16710c8223f85ce89fb141ac208916c3a1052fa50",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "4d9aa6aa41697bff9bb2201d14412021d5726c87586c0e14ab32afdb6f791ec4",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "c977793baf3660953046f416ebbb986b27d91f677b4d40f023ac06d21af2e16a",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "e065f81b188d6c93561a4cd6f1c9f7a684eeafa67a966ed29c8c05b40e9a9b46",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "8dc15e7a9a8571ff711013abbe874553d0beeac7016519d84d37deb297fdfaee",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "5c05c0846e462c284f0997ece82f806197452665e6e37de66ea30fa02b8161e1",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "db2716fa7ec973f3a2b7b4647de2b53728ffd6e1f4bea62ee2eddaaabddd5a6c",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "a9bcd598160fb3e51e9cd53d359ba44eac78efe257be492ad88039b1efd273b5",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "9ab6181539f595cf6ac87beb2dbd1da698cf9b81a7c28e758ad5de2eaa00588d",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "a99e4487023272de235602022b1045825e613e61fd0aafbf185d9ccc0d433f2d",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "14ba8ace3e5935e5aecda65425ea1f7fce8cedccc8dc0e526b4557604ccac9d4",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "ee7ab0efb218f5ccff584386cf385a76f86e0d86a8dc8097f36552a3b491d59f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "27dd05d7ddcdf14679530f6d43d121df510dd7f1bf3b46aa3b1f49b44fcb7006",
+      "reason": "auth_required enforced",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "8141f372d04c2413b491c13371c40a75e04a7d2cf2d07291340b9486acf17048",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "APP-01",
+      "hash": "71f3b863f10a3c668a429451179202945194e4b0885e229e98c4f21770e9b028",
+      "reason": "probe auth_required=ok",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "APP-01",
+      "hash": "4e91b043170043949fa6d05990c3a8728b0be11b2e68aa5078750faeb537fcf5",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "APP-02",
+      "hash": "0d9a15a7cd1e2bdc5845dadedd42993ae6d7574897aa671de1ac38230a9b7b66",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "e9f5916cf2ac29d65f872b5d184eba681248094455131be85828460d20eac663",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "APP-02",
+      "hash": "a64316e32e6382268a0e8c439f631257c725af153d10c723a28c11308eebed8f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "232103eee828823eb67d721b22794f5f813395184ae64f6a95792c478ac3041f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "d00e9dbec026b72cd150e56f4fec62711c75134b63208eb68aa251939a6b3e32",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "cf4fb82a92061771e0ce1161a58b07799212715e63ddcbbfe8ea6f3e5996ac98",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "8e0dcd747641d9cc2a7e84fc052eab1ec84339ae7b9cdd08ade4ec9d854b42dd",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "8804aac4a8351bc7c4a5f85be7bce51f258d77cc21e7e8624ab657415c9f1c0b",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "7c6f60b8e134101acb4adf64176d2a17a55d4eb79c89d56340cc61daa84e7837",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "fea70227dab8daab12276a72c555347f9d9f15ccbff2becf6991609338a1c5a7",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "4c78b7de906f11f1f71f84be159f35e8108fa6371c79935dec82bc28651365ce",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "d82530a5b226de2c1d2963f32b0e654b952ef9495a243e2e7c9db27d4af34e75",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "7369bf47f266a6b324b6404d50701e5941b3885a970c94fdc92adea84a8564d6",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "114fdda1b022421626fb85a19efc8413084f944f1354d49d1dc8ec7ee6006590",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "316b3db294b635572a0ca63bcd49e766648b42ff1d7378d4a0d66e42c0db2c2f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "3166417afb4dd1cf5a76f7a2286ff175b306f4a4a5bc246f1aae8f0dc19ab67b",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "ceadab69f9792b4a413548a967202025b643120849e6a281119100af359af796",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "255e26f229aea1056b12b79a53db3f8739141e6cadbaf8d74e08a3df0b5bb0a4",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "c96e85fa3be27f9e04554b35676011540b6569ebdf462ce938d3be24eecd5c1c",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "1c0113fea0db9aeb4df8948bd684881191be854edd0d059abdfba26b9daaeadd",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "cc8f052fecee1f493d7bf1b0c7b295cc155c0186674605c29287bcb60137e851",
+      "reason": "dept_isolation enforced",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "e2888d2c259442d05968d3ee2e572ebeedbfaa5657a119a869b06668bbdf2245",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "APP-02",
+      "hash": "4cd6fd7379c18069e3d3480cad86bb228afc0f613c6808e48baef364605e9c36",
+      "reason": "probe dept_isolation=ok",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "APP-02",
+      "hash": "dc383475fb50ef20ece7ec1f3756e0ad7bee6fddbc780e8e8f2148bac4455ba2",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "APP-03",
+      "hash": "bfedf8e21f2822a539bcd630264a606fdaa03a77bfd49c720bf843cef4e45343",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "3fab65302d03cf629ae136821a0e670b10e264e58a6ea29b486bddc5a8da91ea",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "APP-03",
+      "hash": "3389b47aa5e17dd5065e7029f1f749fc249e170ed8754eedf6efb794f37928fb",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "7cc4ee317cabcecf43b178cda265e669a07c7a690d8519c7c77986cf3829e1d7",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "9c36824873fe6b6d023e6bc1d95b1d8e5b71052b036610c04dccacbb3d3f5648",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "d5cd80a47114218ac3e66154d5242f4e38c697677b0450fa0feb7bce0e33b52c",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "c84ec9a8e86b1162fab7ce0daf813e8ea707c402a33f8486371581703e0d3020",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "43acad5d41415eaa3732ae9d643eb2283ce4e94ecc8bcd58353e3ff46c320c9e",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "81355ecbb8b3c655a66ee68872182fbbd747416abde1a1533e16b537fab3d8e3",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "0d6a78b7afada50c90328a6d3ca070af4fc31016e68612a44d4cee1a01077d0f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "38b497c100467c6f6c9ae3275cc747d244b5848200efe25539665facc2b92cf6",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "70c5bebbbb58b4354719825519c8f34f7cee1e5b96a902c0e0ba7bd3f2008bdc",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "83820251670b479cff3183c9241ce5e990b44fad6c0eb7f3da8df565bff03b09",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "bfbdbb4dd3ce9437b06acd8f04a86b05becb014651d107fc4608220809cdd9eb",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "17e59766cb0de24a2ea94256c81f3f84ab5009998ea196d569ff799bfe5778f9",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "9dc9b5044e28efd06c0de55eacff9181c4f23e96a9f4b27ca3131585116a31d8",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "36bc7bce0f6318326bde3de4d9c3f1db40463111704df7b6d9e248fe0065f6f6",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "db2a97815301f12c1f4e7be8168feeba3223c94124ec92c82120b6a768e2bf2b",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "bb92b16e3fd183a003b7831a92f90771ff719120195993126758ebe183ff5d88",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "5d3a5bd0214c52bbce36e549204dd5385b3424a4e59a4a280a4e744c30fcccac",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "6b93f9c6ef6e45b45bd35e268e565c8921f89c3ba73818959a035b46e79bbc1b",
+      "reason": "admin_requires_role enforced",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "3547d3168dcc56f9c4a0b5c81b86d65d1ccd09702c030a484ddd59f9c7d2b121",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "APP-03",
+      "hash": "db0424bb63a3b213c0ca971d0ff52dea174a724e047375d24a6fc4a4379c950f",
+      "reason": "probe admin_requires_role=ok",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "APP-03",
+      "hash": "467dd31d877a02c0244c093f96d6ca84f09b5bcdcba707d83b36f4a3c737158f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "APP-04",
+      "hash": "28f84eb30d67f2883392f490caf39e1fb00460953e79abcf6202b3d84852bbd5",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "814f52734fd88f276e01bcdfef3b0086bc6aa406425983d3ccec53c6123d9cf1",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "APP-04",
+      "hash": "1bcc30cbcb3e51e766669a604960935ae340d5cb43248edfeda169062d7ab079",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "9e926ab88b87ed0de8051b930f4fc960800e44d8da2b6c4349055416b4ede2d8",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "febec40190e9fe02a15fbf1ca01199c9574286d640dfeb2c2248310825b99233",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "8bf900b7365389376c775fcb8028a7ea5a3794df65d77320ed542560d1938e5f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "cc3be402562576aea52666ab49f97fcd4c65c5dc9e176f731bf9a4f3b1fe963b",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "6f47131fbe40fc42fdc9bf0f1ad7bfdf9ec77508ee9f30d52804a7bb4e30a9e4",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "2b69784118c8e8dc548d2a55573ca73a1d07abeea7d68714a77cc522f9142f75",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "a40857db0505e11bdd52768da84b762be0ace13cc5a285cdc9fb9bc2faa53af6",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "2eea5b792437d489d944a132f43c2f8a81d417fecec8848d86f2296419e4e096",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "54472de54b718ce9efc71d438c7a0fa06b2d16218ed0fe56453fd6d9f13efb4f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "27b79c8eb83d41f4a9f276b1bf53ddaa3c8c45a3d17e9c34290d1745d5af44e0",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "efadbb73cd002eff74bc67797535544c7e68eb6ae14863528e64823a1f1b8bc0",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "8117c7712d338533055a18235ea169e514fcabd95b19c431d36999d9b97d8a75",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "269089180061fbe952125183544365323409e37b23fc02005331bb5ecf7e85c8",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "fa95977f2b4d9b547304132207451e03c26e373bdbc6ebee71796cad063e2d87",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "4a49ce424d0397a4d9d3c6f8b5b0b1b9101dfee8a0e20ea46cd70a5378f491a0",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "f0c7b115cfbda940ee5aedd0db3a8292c2599bb7155a3698cd2b0b9673a39614",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "635b6c79345aa28a27461298f3fa81f783dae4f64bc0ce1f20b68fb2e0fc0d89",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "620766f8b455b619967ad3854093b84d64bd05529f9f3728e073529edaaff413",
+      "reason": "input_validation enforced",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "63e9a792ff0f005086a91dd2a359c147c716a32e9ac6a8c814596d587f411539",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "APP-04",
+      "hash": "a5066b814f61f3bc9e4e212c16bbe0365c5c746bb3ddaf5d6f4ba8c310036e9d",
+      "reason": "probe input_validation=ok",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "APP-04",
+      "hash": "05d27546ac1327fa5d3fe2006516237aec32178d59748b985e2fec67ce160e5d",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "APP-05",
+      "hash": "76e6500f2d01ca470e31f97992f4b81850de41269086a9101f3cbf32d293ddb0",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "46c22ea0ac5bd163d0e879df4a12e30acea7442755fe6606fd74f23a36b91d77",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "APP-05",
+      "hash": "d5cbd242495a9ab931c587cb3d19b5a19818a1f2b37f7663e053ab733497de57",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "36fed6ef45441d85f4d8df85bad51ff92cf3319e273422a2d836baf80cce40b7",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "ed0ce2dc4707eb413883ca49322ffe2bd51097639339b7db162a7ea95f01e91c",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "9921a59685e040d83ac2cceda07059cd0f64d2e8a5644330af518bafbe0f8386",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "bba05b4e615a61ce2beef2c2f21615a4f5025b5f47628e96c059d43285747905",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "553c81731cefbaa2d3ceed5f22a67fdf49141f41d84ede6064ba2eafa340d50e",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "1877770021b01e144bbb62250d9726462f4d0eaae5633e069d14e8b494a762ac",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "2abdcec899cad4b2d6e81c5b69cfef6ac6e069523b78d8a95595827ce9d64e96",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "7d683295d52726bd527f5111dff48d87b575aa37e3c6a06c83ae309cc1b69582",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "5a4f05b0ccc740e6c70ab4ff4670f4448112eb5f3ae288a4ba1cec9b00cd8587",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "e6249b60a5aaa11dd4a8971e172589cb86c30c609756a489a3020206a3566e5c",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "149081cce88fdef2c09fb9a9436a99b0708829a8e9992269eee619a643b9e090",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "d62742063967d0767b42a838b9fa2615968f7a75076ec030c3f99d2a0058d0ae",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "523795622fd269f74265f1d465fc5b5cdb5984600a160ed875e684b1e59143bc",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "0237b0086d5a964a4cfad9561b6a1bd1fbec738f932ff9ae985ccc4a842a7261",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "51ed12fdd486b10edce7c9593e830de5bb5792e67ae1467ff89b766a81a8dafe",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "96e89cce4464c31f6de60d80dc638fe4431e99191d4f4078cde04e67f630c057",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "49ba5d37524d4f5338921628df78f76a134a3759ab9b48ad3470238b015c647b",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "2d706a80c7b8613393039c6e2f992e205ade5a172638b7c742b174f71365c3b1",
+      "reason": "event_forwarding enforced",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "633d5e462fc8895590c497b20fb6a9d67098913b7f3d7b13b369f24fbe296680",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "APP-05",
+      "hash": "1fe616c6c67e23024f0d073c846c4fa285087266ae3dc0e76042c7a5473ab82f",
+      "reason": "probe event_forwarding=ok",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "APP-05",
+      "hash": "2a054d8953548c6324c1db2d25186dca019c47b1b821406be51dd04df5e282e2",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "APP-06",
+      "hash": "c7747140f97550fea8f06dacf7d38dac42022f7c476ee2d0564c1785bda8be11",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "1549b83daa5f60b98dcab39fbd292e8e483dcc5061033b833f74e36bd2bd453a",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "APP-06",
+      "hash": "8f446fad8f1347f6b9a387b573c1a03bb4073d8592d8cde40e27996dd49622b2",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "ae132c8178b8c3243691d1efb20b11ea8d08cb822a1ba70763a76d947daf8571",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "71f3d35a80e0b396f2ab8665cda29fe407228cf5bc5c43a7498ee71fad30cbfa",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "61e9591d5f44721b9f45715bcb2cff1c46f87d1392e7aef7c25c86ba7f423de3",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "748d6e5f1f7ba5a51c16299cc1513e84ae33769252bb44ec9292af4c7b592902",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "87f06899a6bc23e48f8b73d5ca985994b755ae5b03cf9f0557a26561fde6eaf0",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "c975108e40838bbb9f93bc8db9881341beedfb23b17657b28f58e0bcbe721d70",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "82b4a007d2ee270b37d7ec1fbca15548cef4fbc38e2ca2e6142b90c8f518d8e5",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "c267c2277cf51f882d18f7790c6c54d2d433b1884e006339d4b5d05afc4d5876",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "2ea476e62f47dac363acb2fa40dcc9df12cc48c79c0220ba595ffd2ee15b1fd2",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "b60956c901789217af5d53e14288d32ae5c680db8236c88102b13bbc5d79b17f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "37c9a281012218a056ddd9c9335a814f368411cc01e98162776281ad8ad9e6f1",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "62b8f8188e7228fc1b84449d85184b17420ee70da7a3e74bab8e4ae61c4fed79",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "9475dc8250f0ca18a4864cccf2baa5f7dbbf2f7781b9bfa06ca36205e476be07",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "fd3be4ebcaff076c2eea2f3a9ad3a972b00301844c353b57a15cefa30dad1aaf",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "77d982a4dc8d6adc31b48adc427d362ddf91a6b42a53b0abb0f3096869ad4fb4",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "cb3d01c89ea21b29c86cc0b117631bb0b92e6ab84603d1a705ebbae0caa7fe1c",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "be2b2df00875534f078a60dbdad3f46862e6f8fd4d339f89851b4a5734e02a1d",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "1c9026cb39f4002d268d5e274b27a461770204c688de1b5d1da71716aaf0f58a",
+      "reason": "dependency findings tracked",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "e71db503f5fedfad31875474b9fe64c060295acb8dcb0d05d4eeb7a795e02dff",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "APP-06",
+      "hash": "f4c7ec045ca3abcfdb8c9500b5616d61b94c1f698b6949651efcc71f07742ef7",
+      "reason": "dependency tracking for the demo app is handled by CI dependency audit",
+      "source": "LIVE_LOCAL",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "APP-06",
+      "hash": "de3a81909d4c9b282af329bb81247437d7cd50abe7b45e5644856680d3ce0723",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "OPS-01",
+      "hash": "ccb7d3cb522050cd2dc1e786b053861a984f56d8440d4083bf9a6275329f3fd1",
+      "reason": "newest backup 0.0 h old (limit 24 h)",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "env:backup"
+    },
+    {
+      "control": "OPS-02",
+      "hash": "d57fe8b44b6cd8089965d83bcb66db6469485cc347851a7bf4153de77ff3a238",
+      "reason": "restore validated in isolated destination",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "env:backup"
+    },
+    {
+      "control": "OPS-03",
+      "hash": "1fbedccf1cc6b359e008f8e1e299aa6f3e58e63454f6c5d90c22cd06af88480d",
+      "reason": "all evidence hashes verify",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "env:evidence"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "b17d360f05aaea78f237ff32b8bbc7f2db1569526175f48750d0291d814f683d",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "adc0261fcfb147dab06fff87f3c6b7c0daffc0c17123faea72d7edf8b09c9f4b",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "260f0b11bc4309dee60c6b65de0e6732fccdd9d783bedd1ef003c0e68fd2b52d",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "53031c6a1bd8810375afe62e38a86654e770cbcb1e00b363af143cb8217d7dee",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "db9f0bdb1a218035e1221b582fad821beadabbec67de18bcce1f7543a494e091",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "26a68c81957525f42a4e3bdaca5d138c50a9f92fe5a018b1293bd160df59987e",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "2eb1a40114d7a3112cd01d9c2d810171e28fca7b854dedb699d58e4cc0d9d5f4",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "3ab99e613848d1afa78fdbd1f902c949654ac9f00f9eaa4d7efa8b1f020695ec",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "b21884768e5e29fef4f60af93de94fda97bed1d95dabdd7b0c234d5039ea8aa8",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "4593e5c94d4184be60bd043b419a22567062618cf02306179bac617bd4c5aebd",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "9974bad286f5548d67967f9a282709132ee619e001d70a97df732475e6ebfbeb",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "d880b343bef2063825f291d6552d55ecb643aa79a4ca80f786d6a53f7db7015e",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "88de7df8e62398d6df7e947ad0787230cf7821771668e9f4ee102e6773aa31cb",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "c9970046c745c7d8b4c47c8b06afa5cd6e67ce780adcff01b38e8cc368b7bf3c",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "f5593d1589771e17f595c44aa72b25fff99098154ea7abda0dd2fa30fc184fa1",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "ca2af0b19297257716dfcf3721f505aabf5917ddac5cdad75a762ad451c498a1",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "1a077af031ea144ce350d1d5cfc631d7011d99fe8de31845d31b05af897a7069",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "26b27f77dd12db7e7e8245856c017e9517f913539e922e096c659179b9964f65",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "3536752116b0be914583e9beb54c171bc394f36a452dce78dd7479f4571273e0",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "ff36a9b3065781c02d242323ddf2df456e73f52fe380636528b30be91d564f59",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "f8dfedb39fb54af75c8aacee05e32410fc6b378fd018f39238fb428ac4d2907f",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "6a63a338a61ee7bd26ad7d78c12745378a4d897803faf1d214eaae8c970fb0fa",
+      "reason": "baseline versioned",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "6374687e18be5b56c477ff03641d8ddaf8b570358bd9c2a3d57d63bd5171e1f1",
+      "reason": "live asset configuration is the repository itself",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "OPS-04",
+      "hash": "1e1dc5cb6b3b29b11357329a5a4779c38e6b97dd3a432cc81b89b338debe9865",
+      "reason": "live asset configuration is the repository itself",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "e8def638ac9d7df6e7e5a85be05a2fdb77c66f5385fe408fd8a158b3ad79807f",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "0e55eb99c328968bc67de7911be4ac276ac0548a26b420de9bead309ae6eb9c5",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:eng-ws-02"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "2952a8839d59a8c7147ab4f6bca6d509cb0700bca60828be170c5d875faf7796",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "c73f67cd6ac99affeafbbaf0df2eda318266847ca6e69e0132b416f0d3a63ebb",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-git-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "de9dd089e1cc87f875059806977f445fec0e8d9886285c0c90a395b378fd48fe",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:it-ws-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "e54c5e9102d511bc9c11ee66782bb09167272eebf363002d59dab9c22dcd2c27",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-siem-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "d20b0f1e02a09da20a7970c81aa6b48253c10b8bf0d46bfc10a6239782207c30",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:sec-scan-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "921c6816b6f81ee4cdaaa7d63be880a7e24053e7fecc779c53b75073ef0ab7cd",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:mgmt-jump-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "dc500e3a5c2f494bdeb6b422bc813a50f102660232802684cac15f3711bd0395",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fw-core-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "b8a7f3299d29ac78db758d8f35225d3bc2306b2245765111d460445d8075f1a9",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:vpn-gw-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "ed893937b46e72e28ba41aa928e6a57d240a256d2bb41756926d6c7df80c8d7e",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:fin-ws-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "d4178d9ef2a932b85d643d98df72c103b28d3cdfc23b9eb2ef88de255b5942da",
+      "reason": "configuration drift",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:fin-app-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "a9a058595318d3dd6e3970791b8aff6d6a68f8f01b6cff4f35bf1103ab3d1a5e",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:fin-db-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "bf2ceb54f711e03758872d3b1a84870742355be4540aa9843b9a9f40ba7f17ea",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:hr-ws-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "089b4b07e23a612e5a01f663c9bee648468642eac5e281f400474c3ea15f07f4",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-app-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "b5b954edac76dc83585acee794df9f28e787185866297663e780a3cd320eb6bc",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:hr-db-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "29557a20523194e12a977b5cab61dfd6562e7666f8082aec20aa67f97a003927",
+      "reason": "outside control applicability",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:ops-ws-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "f52dd91d5cdb0884a691847fd8a0a1d4fe03baf7edfb98e199f2c6221116ca92",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-mon-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "c84becf77e00c5c60c177f7aeeb1387454d703c85af8c1f7efd7f912fb814892",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-backup-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "a91613330df4f30677db68c32d056c1f12c07bd336408f0d2469be4528974e94",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:ops-sensor-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "dfa020e5399518e14576da8c050c4621bf4464e3186cb4d2a8d662c47e1c0d1f",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:api-gw-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "4eb6f679e1df1618594c49e383ca443e5f3287f9d68d75d6d7745b519b733b88",
+      "reason": "running configuration matches approved",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:idp-01"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "87ca6f6c6780b44db9a896acdcd23ce93a8b45e38e419dcf8c94b3ed67da5e17",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:demo-app-live"
+    },
+    {
+      "control": "OPS-05",
+      "hash": "f6434df71c0d9a24976dce448ee2e81af8ff6dbb97a7fed9ecbb152c548a4acb",
+      "reason": "not applicable to this target",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "asset:sf-labfs-live"
+    },
+    {
+      "control": "OPS-06",
+      "hash": "30768f0cb6c2f306651cbd6c3534e6dbab9135b67fecd8700b9e5f3f51e9ab7b",
+      "reason": "all changes carried valid approval",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:changes"
+    },
+    {
+      "control": "OPS-07",
+      "hash": "1d5b274772398581c32a404b7c7b08ea3fcd5019fdb42dc501c1f9edc9fc2ef4",
+      "reason": "verification recorded",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:changes"
+    },
+    {
+      "control": "OPS-08",
+      "hash": "b527cfcb49cf35fa178ee52ec552ae42c98aeabbc2a2b91561563d32a6781b09",
+      "reason": "rollback/escalation recorded",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:changes"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 25,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

@@ -1,0 +1,137 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "a076a50c02e3e63e6c8dd63bdc4b73077f10c2b5510bafab08cff985d19d6e91",
+      "version": 1
+    }
+  ],
+  "job": 3,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "Operations",
+    "dry_run": [
+      {
+        "after": false,
+        "before": true,
+        "desc": "disable old_jdoe",
+        "op": "set",
+        "seq": 1
+      },
+      {
+        "after": 0,
+        "before": 0,
+        "desc": "terminate 0 session(s) of old_jdoe",
+        "op": "set",
+        "seq": 2
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 3,
+    "impact": "user loses access; sessions terminated",
+    "params": {},
+    "plan_hash": "a076a50c02e3e63e6c8dd63bdc4b73077f10c2b5510bafab08cff985d19d6e91",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "medium",
+    "rollback_strategy": "re-enable identity (sessions are not restored)",
+    "safety_scope": "one lab identity",
+    "status": "completed",
+    "target": "identity:old_jdoe",
+    "timeout_s": 60,
+    "title": "Disable unauthorized or dormant identity",
+    "verification": [
+      {
+        "control": "IAM-01",
+        "target": "identity:old_jdoe"
+      },
+      {
+        "control": "IAM-06",
+        "target": "identity:old_jdoe"
+      },
+      {
+        "control": "IAM-02",
+        "target": "identity:old_jdoe"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-02"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 3,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "disable old_jdoe",
+        "result": {
+          "path": [
+            "identities",
+            "old_jdoe",
+            "enabled"
+          ]
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "terminate 0 session(s) of old_jdoe",
+        "result": {
+          "path": [
+            "identities",
+            "old_jdoe",
+            "sessions"
+          ]
+        }
+      },
+      "name": "apply:2",
+      "seq": 2,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 4,
+        "checks": [
+          {
+            "control": "IAM-01",
+            "evaluation_id": 719,
+            "reason": "identity disabled",
+            "status": "not_applicable",
+            "target": "identity:old_jdoe"
+          },
+          {
+            "control": "IAM-06",
+            "evaluation_id": 721,
+            "reason": "not applicable to this target",
+            "status": "not_applicable",
+            "target": "identity:old_jdoe"
+          },
+          {
+            "control": "IAM-02",
+            "evaluation_id": 720,
+            "reason": "disabled identity has no sessions and policy blocks new ones",
+            "status": "pass",
+            "target": "identity:old_jdoe"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

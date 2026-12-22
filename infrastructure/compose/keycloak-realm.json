@@ -1,0 +1,65 @@
+{
+ "realm": "sentinelforge",
+ "enabled": true,
+ "sslRequired": "external",
+ "roles": {
+  "realm": [
+   {
+    "name": "admin"
+   },
+   {
+    "name": "analyst"
+   },
+   {
+    "name": "operator"
+   },
+   {
+    "name": "approver"
+   },
+   {
+    "name": "auditor"
+   },
+   {
+    "name": "service"
+   }
+  ]
+ },
+ "clients": [
+  {
+   "clientId": "sentinelforge-ui",
+   "publicClient": true,
+   "standardFlowEnabled": true,
+   "directAccessGrantsEnabled": false,
+   "redirectUris": [
+    "http://127.0.0.1:8080/ui/*"
+   ],
+   "attributes": {
+    "pkce.code.challenge.method": "S256"
+   },
+   "protocolMappers": [
+    {
+     "name": "audience",
+     "protocol": "openid-connect",
+     "protocolMapper": "oidc-audience-mapper",
+     "config": {
+      "included.client.audience": "sentinelforge",
+      "access.token.claim": "true"
+     }
+    },
+    {
+     "name": "departments",
+     "protocol": "openid-connect",
+     "protocolMapper": "oidc-usermodel-attribute-mapper",
+     "config": {
+      "user.attribute": "departments",
+      "claim.name": "departments",
+      "multivalued": "true",
+      "access.token.claim": "true",
+      "jsonType.label": "String"
+     }
+    }
+   ]
+  }
+ ],
+ "_note": "No users with passwords are included. Create users via the admin console or kcadm with your own credentials. STATUS: deployable-not-run."
+}

@@ -1,0 +1,343 @@
+{
+  "api_latency_ms": {
+    "/api/v1/assets?limit=50": {
+      "max": 6.087,
+      "p50": 4.964,
+      "p95": 5.381,
+      "raw": [
+        6.002,
+        5.354,
+        5.025,
+        4.973,
+        4.884,
+        5.11,
+        4.912,
+        5.176,
+        6.087,
+        5.403,
+        4.938,
+        4.923,
+        5.028,
+        4.901,
+        5.169,
+        5.15,
+        4.908,
+        4.98,
+        4.94,
+        4.931,
+        4.982,
+        4.894,
+        4.977,
+        4.903,
+        4.944,
+        4.972,
+        4.902,
+        4.853,
+        4.979,
+        4.919,
+        4.839,
+        5.008,
+        5.011,
+        4.956,
+        4.853,
+        5.018,
+        4.845,
+        5.11,
+        4.93,
+        5.075,
+        4.91,
+        4.985,
+        4.946,
+        4.998,
+        4.951,
+        5.005,
+        4.865,
+        4.895,
+        4.801,
+        5.11
+      ],
+      "samples": 50
+    },
+    "/api/v1/findings?status=active&limit=50": {
+      "max": 20.751,
+      "p50": 18.475,
+      "p95": 20.148,
+      "raw": [
+        19.695,
+        18.903,
+        19.076,
+        20.653,
+        18.728,
+        18.402,
+        19.465,
+        18.849,
+        18.338,
+        18.337,
+        18.486,
+        18.248,
+        18.379,
+        18.529,
+        18.303,
+        19.661,
+        18.382,
+        18.299,
+        18.176,
+        18.092,
+        18.388,
+        17.993,
+        18.321,
+        18.456,
+        18.121,
+        18.205,
+        18.195,
+        18.474,
+        18.393,
+        18.375,
+        18.473,
+        18.142,
+        18.371,
+        18.928,
+        18.476,
+        18.9,
+        18.304,
+        19.593,
+        20.751,
+        20.22,
+        19.305,
+        18.81,
+        19.108,
+        18.943,
+        18.952,
+        18.807,
+        18.735,
+        18.463,
+        20.061,
+        18.878
+      ],
+      "samples": 50
+    },
+    "/api/v1/status": {
+      "max": 27.858,
+      "p50": 15.175,
+      "p95": 16.577,
+      "raw": [
+        27.858,
+        16.425,
+        16.389,
+        15.938,
+        15.942,
+        16.271,
+        15.975,
+        15.728,
+        15.944,
+        15.449,
+        15.389,
+        15.059,
+        15.236,
+        15.046,
+        15.633,
+        14.947,
+        15.034,
+        15.175,
+        15.434,
+        14.97,
+        16.804,
+        14.991,
+        15.072,
+        15.063,
+        15.114,
+        14.947,
+        15.386,
+        14.944,
+        15.128,
+        15.214,
+        15.403,
+        15.0,
+        15.22,
+        15.006,
+        14.988,
+        14.946,
+        15.099,
+        15.023,
+        15.181,
+        15.127,
+        15.166,
+        15.139,
+        15.73,
+        15.459,
+        15.175,
+        15.119,
+        15.515,
+        15.124,
+        15.072,
+        16.701
+      ],
+      "samples": 50
+    }
+  },
+  "approved_change_to_verification": {
+    "median_ms": 21.85,
+    "method": "perf_counter from execution start (after approval checks) to job record incl. apply, independent re-assessment, rollback if any, evidence",
+    "p95_ms": 74.76,
+    "raw_ms": [
+      21.85,
+      27.76,
+      28.19,
+      40.85,
+      20.8,
+      120.66,
+      19.5,
+      21.32,
+      22.43,
+      24.39,
+      21.09,
+      22.11,
+      19.39,
+      21.0,
+      19.68,
+      20.36,
+      74.76,
+      21.13,
+      22.25,
+      19.56,
+      27.35
+    ],
+    "samples": 21,
+    "unit": "ms"
+  },
+  "assessment_throughput": {
+    "evaluations_per_run": 714,
+    "evaluations_per_second_median": 1430.6,
+    "median_seconds": 0.4991,
+    "method": "full assessment (all 62 controls, all targets) via API, sequential",
+    "raw_seconds": [
+      0.4974,
+      0.5015,
+      0.4991,
+      0.4858,
+      0.5497
+    ],
+    "samples": 5
+  },
+  "backup_restore": {
+    "classification": "LIVE_LOCAL",
+    "median_seconds": 0.0211,
+    "method": "tar.gz SQLite snapshot -> isolated dir; checksum, integrity_check, row counts",
+    "raw_seconds": [
+      0.0211,
+      0.0227,
+      0.0254,
+      0.0206,
+      0.0205
+    ],
+    "samples": 5
+  },
+  "environment": {
+    "arch": "x86_64",
+    "cpus": 1,
+    "python": "3.12.3",
+    "system": "Linux-6.18.44-fc-v4990-x86_64-with-glibc2.39",
+    "timezone": "UTC"
+  },
+  "limitations": "single small lab dataset, 1 vCPU sandbox, SQLite; not representative of production scale",
+  "observation_to_alert_ms": {
+    "method": "POST event -> response containing created alert id (ingest+rule+persist)",
+    "p50": 8.001,
+    "p95": 13.406,
+    "raw": [
+      10.139,
+      8.738,
+      8.452,
+      8.446,
+      8.246,
+      11.018,
+      58.774,
+      8.187,
+      8.03,
+      7.973,
+      7.705,
+      8.511,
+      7.882,
+      7.688,
+      7.729,
+      7.52,
+      7.666,
+      7.475,
+      7.939,
+      7.654
+    ],
+    "samples": 20
+  },
+  "risk_and_findings_before_after": {
+    "open_findings_post": 29,
+    "open_findings_pre": 52,
+    "priority_post": {
+      "P1": 1,
+      "P2": 5,
+      "P3": 21,
+      "P4": 2
+    },
+    "priority_pre": {
+      "P1": 1,
+      "P2": 6,
+      "P3": 43,
+      "P4": 2
+    }
+  },
+  "rollback_outcomes": {
+    "counts": {
+      "failed": 0,
+      "needs_attention": 1,
+      "rolled_back": 1,
+      "succeeded": 19
+    },
+    "forced_failures": [
+      {
+        "evidence": "jobs/job-00018.json",
+        "forced_failure": "postcondition_failure",
+        "job": 18,
+        "plan": 18,
+        "rollback": [
+          {
+            "detail": {
+              "before_state_restored": true,
+              "post_rollback_checks": [
+                {
+                  "control": "END-04",
+                  "evaluation_id": 746,
+                  "reason": "unapproved listening ports",
+                  "status": "fail",
+                  "target": "asset:ops-mon-01"
+                }
+              ],
+              "reason": "post-condition verification failed"
+            },
+            "status": "rolled_back"
+          }
+        ],
+        "status": "rolled_back",
+        "target": "asset:ops-mon-01",
+        "workflow": "WF-11"
+      },
+      {
+        "evidence": "jobs/job-00019.json",
+        "forced_failure": "postcondition_and_rollback_failure",
+        "job": 19,
+        "plan": 19,
+        "rollback": [
+          {
+            "detail": {
+              "reason": "post-condition verification failed",
+              "rollback_error": "injected rollback failure"
+            },
+            "status": "failed"
+          }
+        ],
+        "status": "needs_attention",
+        "target": "asset:fin-app-01",
+        "workflow": "WF-15"
+      }
+    ]
+  },
+  "transport": "in-process ASGI (fastapi TestClient); no network stack"
+}

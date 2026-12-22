@@ -1,0 +1,95 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "5ff47bb9eb91520f5664d59297af578b59ca59c1d366ca3869d4960c3db2137c",
+      "version": 1
+    }
+  ],
+  "job": 10,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "Finance",
+    "dry_run": [
+      {
+        "after": "3.0.13",
+        "before": "3.0.2",
+        "desc": "upgrade openssl 3.0.2 -> 3.0.13 on fin-app-01",
+        "op": "set",
+        "seq": 1
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 10,
+    "impact": "service restart",
+    "params": {
+      "package": "openssl"
+    },
+    "plan_hash": "5ff47bb9eb91520f5664d59297af578b59ca59c1d366ca3869d4960c3db2137c",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "medium",
+    "rollback_strategy": "downgrade to previous version",
+    "safety_scope": "one package on a lab asset",
+    "status": "completed",
+    "target": "asset:fin-app-01",
+    "timeout_s": 60,
+    "title": "Remediate outdated package",
+    "verification": [
+      {
+        "control": "END-03",
+        "target": "asset:fin-app-01"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-10"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 10,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "upgrade openssl 3.0.2 -> 3.0.13 on fin-app-01",
+        "result": {
+          "path": [
+            "assets",
+            "fin-app-01",
+            "packages",
+            "openssl"
+          ]
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 11,
+        "checks": [
+          {
+            "control": "END-03",
+            "evaluation_id": 733,
+            "reason": "required packages at baseline",
+            "status": "pass",
+            "target": "asset:fin-app-01"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

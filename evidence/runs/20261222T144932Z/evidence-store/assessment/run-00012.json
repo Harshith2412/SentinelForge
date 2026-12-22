@@ -1,0 +1,16 @@
+{
+  "evaluations": [
+    {
+      "control": "END-04",
+      "hash": "0fc9a3dbc2fe9a997901a34f3d64e92fc29ea3746c1f9e938877e1a699c583b3",
+      "reason": "listeners match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-build-01"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 12,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

@@ -1,0 +1,101 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "517fcb87be6d2641279e780fb4701396814beff18e66d94a644ebac6f80716fd",
+      "version": 1
+    }
+  ],
+  "job": 16,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": null,
+    "dry_run": [
+      {
+        "after": "(live/db action)",
+        "before": "5EB76EDF9594EDBF8D2320D306E0800DF4271B29",
+        "desc": "issue 90-day certificate from lab root via OpenSSL",
+        "op": "live",
+        "seq": 1
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 16,
+    "impact": "service reload",
+    "params": {},
+    "plan_hash": "517fcb87be6d2641279e780fb4701396814beff18e66d94a644ebac6f80716fd",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "medium",
+    "rollback_strategy": "re-install previous certificate",
+    "safety_scope": "one certificate",
+    "status": "completed",
+    "target": "cert:LIVE-demo-app",
+    "timeout_s": 60,
+    "title": "Renew expiring certificate and verify trust",
+    "verification": [
+      {
+        "control": "SEC-05",
+        "target": "cert:LIVE-demo-app"
+      },
+      {
+        "control": "SEC-06",
+        "target": "cert:LIVE-demo-app"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-14"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 16,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "issue 90-day certificate from lab root via OpenSSL",
+        "result": {
+          "chain_valid": true,
+          "not_after": "2027-03-22T14:49:34Z",
+          "serial": "5EB76EDF9594EDBF8D2320D306E0800DF4271B2A"
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 17,
+        "checks": [
+          {
+            "control": "SEC-05",
+            "evaluation_id": 742,
+            "reason": "90 days remaining (policy >= 30)",
+            "status": "pass",
+            "target": "cert:LIVE-demo-app"
+          },
+          {
+            "control": "SEC-06",
+            "evaluation_id": 743,
+            "reason": "openssl verify against lab root succeeded",
+            "status": "pass",
+            "target": "cert:LIVE-demo-app"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

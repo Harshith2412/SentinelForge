@@ -1,0 +1,94 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "6fd6dfdb8a2331c53ee39892766ea71c1929a40a28476ad2f4487d28c731fbe9",
+      "version": 1
+    }
+  ],
+  "job": 20,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": null,
+    "dry_run": [
+      {
+        "after": "(live/db action)",
+        "before": "snap-20261222T144935067392Z",
+        "desc": "restore snap-20261222T144935067392Z into isolated destination and verify",
+        "op": "live",
+        "seq": 1
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 20,
+    "impact": "none on production data",
+    "params": {},
+    "plan_hash": "6fd6dfdb8a2331c53ee39892766ea71c1929a40a28476ad2f4487d28c731fbe9",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "medium",
+    "rollback_strategy": "delete isolated restore directory",
+    "safety_scope": "isolated restore directory only",
+    "status": "completed",
+    "target": "env:backup",
+    "timeout_s": 60,
+    "title": "Restore dataset from verified backup to isolated location",
+    "verification": [
+      {
+        "control": "OPS-02",
+        "target": "env:backup"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-17"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 20,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "restore snap-20261222T144935067392Z into isolated destination and verify",
+        "result": {
+          "counts_match": true,
+          "db_sha256_match": true,
+          "dest": "/home/claude/SentinelForge/var/evidence-run-20261222T144932Z/restore-tests/snap-20261222T144935067392Z-job20",
+          "integrity": "ok",
+          "ok": true,
+          "restore_seconds": 0.0068,
+          "snapshot": "snap-20261222T144935067392Z"
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 22,
+        "checks": [
+          {
+            "control": "OPS-02",
+            "evaluation_id": 748,
+            "reason": "restore validated in isolated destination",
+            "status": "pass",
+            "target": "env:backup"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}

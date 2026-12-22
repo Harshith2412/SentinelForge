@@ -1,0 +1,481 @@
+# Generated during build; statuses reflect what actually ran in the build environment.
+manifest_version: 1
+tools:
+- name: keycloak
+  capability: identity
+  status: fixture-tested
+  classification: CONTRACT_TESTED
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.keycloak.org
+  profile: local-core
+  adapter: backend/sentinelforge/auth/tokens.py (TokenVerifier + oidc_key_resolver)
+  evidence: []
+  notes: OIDC verification path (iss/aud/sig/exp, realm_access.roles) tested with locally signed RS256 tokens; compose service defined but container
+    runtime absent in build sandbox.
+  commands:
+  - docker compose --profile core up -d keycloak
+- name: freeipa
+  capability: identity
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.freeipa.org
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: 'Directory import contract is identity sync (core.sync_identities); FreeIPA needs a full VM. Path: export users/groups via ipa CLI JSON
+    and map to identity records.'
+  commands: []
+- name: samba-ad
+  capability: identity
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.samba.org
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: Requires Linux VM with Samba AD DC; ARM containers do not provide functional AD. Not attempted.
+  commands: []
+- name: jumpserver
+  capability: privileged-access
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://github.com/jumpserver/jumpserver
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: Bastion modeled as mgmt-jump-01 simulated asset; privileged-grant approval enforced by IAM-05 and WF-04.
+  commands: []
+- name: opnsense
+  capability: network
+  status: alternative
+  classification: SIMULATED
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://opnsense.org
+  profile: local-extended
+  adapter: lab simulator network.running_rules
+  evidence: []
+  notes: Appliance VM not available; zone policy modeled declaratively and evaluated by NET-* controls.
+  commands: []
+- name: nftables
+  capability: network
+  status: deployable-not-run
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://netfilter.org/projects/nftables/
+  profile: local-extended
+  adapter: scripts/render_nftables.py
+  evidence: []
+  notes: Ruleset rendered from approved zone policy and syntax-checked by our renderer tests; `nft -c` unavailable in sandbox; never applied to
+    host firewall.
+  commands:
+  - python3 scripts/render_nftables.py > var/lab.nft
+  - 'nft -c -f var/lab.nft  # in a lab VM only'
+- name: wireguard
+  capability: vpn
+  status: simulated
+  classification: SIMULATED
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.wireguard.com
+  profile: local-extended
+  adapter: simulator vpn.peers + WF-05
+  evidence: []
+  notes: Peer scope/expiry/revocation simulated; no kernel module or wg tool in sandbox.
+  commands: []
+- name: headscale
+  capability: vpn
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://github.com/juanfont/headscale
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: ''
+  commands: []
+- name: wazuh
+  capability: endpoint
+  status: simulated
+  classification: SIMULATED
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://wazuh.com
+  profile: local-extended
+  adapter: simulator assets.*.agent + WF-09
+  evidence: []
+  notes: Agent heartbeat/health simulated; Wazuh manager not deployable in 3.9 GB single-CPU sandbox.
+  commands: []
+- name: osquery
+  capability: endpoint
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://osquery.io
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: ''
+  commands: []
+- name: suricata
+  capability: network-monitoring
+  status: fixture-tested
+  classification: CONTRACT_TESTED
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://suricata.io
+  profile: local-extended
+  adapter: backend/sentinelforge/events.py (parse_suricata_eve)
+  evidence: []
+  notes: EVE JSON alert records parsed from lab/fixtures/suricata-eve.jsonl (hand-written fixture following EVE field names; not produced by a
+    Suricata binary).
+  commands: []
+- name: zeek
+  capability: network-monitoring
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://zeek.org
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: ''
+  commands: []
+- name: wireshark-tshark
+  capability: network-monitoring
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.wireshark.org
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: tshark not installed; no packet captures were generated.
+  commands: []
+- name: netbox
+  capability: asset-management
+  status: fixture-tested
+  classification: CONTRACT_TESTED
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://netbox.dev
+  profile: local-extended
+  adapter: backend/sentinelforge/core.py (netbox_to_records)
+  evidence: []
+  notes: Authoritative source for owner/criticality when present. Fixture shaped like /api/dcim/devices/ results.
+  commands: []
+- name: glpi
+  capability: asset-management
+  status: alternative
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://glpi-project.org
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: NetBox selected as single authoritative source to avoid duplicate records.
+  commands: []
+- name: greenbone-openvas
+  capability: vulnerability-assessment
+  status: fixture-tested
+  classification: CONTRACT_TESTED
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.greenbone.net
+  profile: local-extended
+  adapter: backend/sentinelforge/findings.py (ingest_openvas)
+  evidence: []
+  notes: Parses report XML result elements with defusedxml (DTD forbidden). Fixture is hand-written in the report format; no scanner executed.
+  commands: []
+- name: nuclei
+  capability: vulnerability-assessment
+  status: fixture-tested
+  classification: CONTRACT_TESTED
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://github.com/projectdiscovery/nuclei
+  profile: local-extended
+  adapter: backend/sentinelforge/findings.py (ingest_nuclei)
+  evidence: []
+  notes: JSONL export parsing; templates never executed against any host.
+  commands: []
+- name: openscap
+  capability: hardening
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.open-scap.org
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: Hardening controls END-05/07/08 evaluated by SentinelForge evaluators; OpenSCAP content not used.
+  commands: []
+- name: lynis
+  capability: hardening
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://cisofy.com/lynis/
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: ''
+  commands: []
+- name: ansible
+  capability: configuration
+  status: deployable-not-run
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.ansible.com
+  profile: local-extended
+  adapter: infrastructure/ansible/
+  evidence: []
+  notes: Playbooks written with check/diff support; ansible not installed in sandbox; YAML syntax validated only.
+  commands:
+  - ansible-playbook -i infrastructure/ansible/inventory.ini infrastructure/ansible/hardening.yml --check --diff
+- name: openbao
+  capability: secrets
+  status: alternative
+  classification: SIMULATED
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://openbao.org
+  profile: local-extended
+  adapter: WF-13 rotate (var/vault-sim, 0600 files)
+  evidence: []
+  notes: Secret rotation lifecycle uses a local file-backed KV simulator; values never enter evidence (SEC-04 scans for them).
+  commands: []
+- name: step-ca
+  capability: certificates
+  status: alternative
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://smallstep.com/docs/step-ca/
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: Replaced by OpenSSL-based local CA in this environment.
+  commands: []
+- name: openssl
+  capability: certificates
+  status: live-verified
+  classification: LIVE_LOCAL
+  version: 3.0.13
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.openssl.org
+  profile: simulation
+  adapter: backend/sentinelforge/providers/pki.py
+  evidence: []
+  notes: Local root CA, issuance, inspection, chain verify and renewal executed for demo-app certificate.
+  commands: []
+- name: opendlp
+  capability: data-protection
+  status: alternative
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://code.google.com/archive/p/opendlp/
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: Unmaintained upstream; replaced by bounded local canary classifier with an equivalent YARA rule kept in security/detections/canary.yar.
+  commands: []
+- name: yara
+  capability: data-protection
+  status: alternative
+  classification: LIVE_LOCAL
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://virustotal.github.io/yara/
+  profile: simulation
+  adapter: backend/sentinelforge/providers/labfs.py (scan_canaries)
+  evidence: []
+  notes: yara binary unavailable; equivalent signature executed by Python classifier over the real lab filesystem.
+  commands: []
+- name: metasploit-framework
+  capability: authorized-assessment
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.metasploit.com
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: 'Intentionally not integrated: no exploitation in default profiles. Gate design documented in docs/security/assessment-gating.md.'
+  commands: []
+- name: sqlmap
+  capability: authorized-assessment
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://sqlmap.org
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: Intentionally not integrated; APP-04 uses benign malformed-input probes instead.
+  commands: []
+- name: ciso-assistant-community
+  capability: compliance
+  status: fixture-tested
+  classification: CONTRACT_TESTED
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://github.com/intuitem/ciso-assistant-community
+  profile: local-extended
+  adapter: backend/sentinelforge/reporting.py (export_compliance)
+  evidence: []
+  notes: Exports control-to-framework evidence CSV/JSON for import; import into CISO Assistant not executed.
+  commands: []
+- name: defectdojo
+  capability: vulnerability-tracking
+  status: alternative
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.defectdojo.org
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: Finding ingestion, dedup, triage, ticket lifecycle and verified closure implemented natively (findings.py, WF-16). DefectDojo Generic
+    Findings export not implemented.
+  commands: []
+- name: restic
+  capability: backup
+  status: alternative
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://restic.net
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: restic binary unavailable; BackupEngine (SQLite backup API + tar.gz + SHA-256) provides create/list/restore/verify contract. Snapshots
+    are NOT encrypted (documented gap).
+  commands: []
+- name: borgbackup
+  capability: backup
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.borgbackup.org
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: ''
+  commands: []
+- name: sqlite-backup-engine
+  capability: backup
+  status: live-verified
+  classification: LIVE_LOCAL
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: ''
+  profile: simulation
+  adapter: backend/sentinelforge/providers/backup.py
+  evidence: []
+  notes: Real backup and isolated restore with integrity_check, row counts and checksum comparison.
+  commands: []
+- name: prometheus
+  capability: metrics
+  status: fixture-tested
+  classification: CONTRACT_TESTED
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://prometheus.io
+  profile: local-extended
+  adapter: GET /metrics (text exposition)
+  evidence: []
+  notes: Control plane exposes real process counters; Prometheus server not run; scrape config in infrastructure/compose/prometheus.yml.
+  commands: []
+- name: grafana
+  capability: metrics
+  status: deployable-not-run
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://grafana.com
+  profile: local-extended
+  adapter: infrastructure/compose/grafana-dashboard.json
+  evidence: []
+  notes: ''
+  commands: []
+- name: postgresql
+  capability: database
+  status: deployable-not-run
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: https://www.postgresql.org
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: Compose service and psycopg URL documented; all executed tests used SQLite (SQLAlchemy). PostgreSQL behaviour NOT validated.
+  commands: []
+- name: python
+  capability: engineering
+  status: live-verified
+  classification: LIVE_LOCAL
+  version: 3.12.3
+  license: PSF-2.0 (python.org)
+  upstream: ''
+  profile: simulation
+  adapter: backend/, cli/, scripts/
+  evidence: []
+  notes: ''
+  commands: []
+- name: bash
+  capability: engineering
+  status: live-verified
+  classification: LIVE_LOCAL
+  version: 5.2.21(1)-release
+  license: not verified in this build session (no upstream access); check before use
+  upstream: ''
+  profile: simulation
+  adapter: scripts/*.sh
+  evidence: []
+  notes: ''
+  commands: []
+- name: go
+  capability: engineering
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: ''
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: No Go toolchain; no component justified a second compiled language. Not included.
+  commands: []
+- name: powershell
+  capability: engineering
+  status: deferred
+  classification: NOT_RUN
+  version: null
+  license: not verified in this build session (no upstream access); check before use
+  upstream: ''
+  profile: local-extended
+  adapter: null
+  evidence: []
+  notes: No pwsh and no Windows lab; not included rather than shipping unexecuted scripts.
+  commands: []

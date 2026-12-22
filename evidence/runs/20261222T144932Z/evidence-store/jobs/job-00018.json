@@ -1,0 +1,121 @@
+{
+  "approvals": [
+    {
+      "approver": "amara.approver",
+      "decision": "approved",
+      "hash": "acd75fa6f1fb2a2b1a9d9a5043abb3166476b2895c4c333c815d9bc2ef379771",
+      "version": 1
+    }
+  ],
+  "job": 18,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "Operations",
+    "dry_run": [
+      {
+        "after": [
+          22,
+          9090,
+          3000
+        ],
+        "before": [
+          22,
+          9090,
+          3000,
+          6000
+        ],
+        "desc": "stop service on port 6000 of ops-mon-01",
+        "op": "set",
+        "seq": 1
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 18,
+    "impact": "service on port stops",
+    "params": {
+      "_inject": "postcondition_failure",
+      "port": 6000
+    },
+    "plan_hash": "acd75fa6f1fb2a2b1a9d9a5043abb3166476b2895c4c333c815d9bc2ef379771",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "medium",
+    "rollback_strategy": "restart previous listener",
+    "safety_scope": "one port",
+    "status": "rolled_back",
+    "target": "asset:ops-mon-01",
+    "timeout_s": 60,
+    "title": "Close unapproved network listener",
+    "verification": [
+      {
+        "control": "END-04",
+        "target": "asset:ops-mon-01"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-11"
+  },
+  "status": "rolled_back",
+  "steps": [
+    {
+      "detail": {
+        "approval": 18,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "stop service on port 6000 of ops-mon-01",
+        "result": {
+          "path": [
+            "assets",
+            "ops-mon-01",
+            "listeners"
+          ]
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "note": "simulated component reverted step 1 after apply"
+      },
+      "name": "fault-injection",
+      "seq": 90,
+      "status": "injected"
+    },
+    {
+      "detail": {
+        "assessment_run": 19,
+        "checks": [
+          {
+            "control": "END-04",
+            "evaluation_id": 745,
+            "reason": "unapproved listening ports",
+            "status": "fail",
+            "target": "asset:ops-mon-01"
+          }
+        ],
+        "ok": false
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "failed"
+    },
+    {
+      "detail": {
+        "reason": "post-condition verification failed",
+        "restored": true
+      },
+      "name": "rollback",
+      "seq": 110,
+      "status": "ok"
+    }
+  ]
+}

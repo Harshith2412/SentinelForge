@@ -1,0 +1,16 @@
+{
+  "evaluations": [
+    {
+      "control": "END-02",
+      "hash": "ca6d50508298057d962a390fad83aa934b645fe3219988a2fb991ce9e7bbe220",
+      "reason": "heartbeat 0 min old",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:eng-ws-02"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 10,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

@@ -1,0 +1,16 @@
+{
+  "evaluations": [
+    {
+      "control": "END-04",
+      "hash": "2acdba3752c4ffb579e9cd53f09a4e2663038a2407ac142585a04caf8b67f503",
+      "reason": "unapproved listening ports",
+      "source": "SIMULATED",
+      "status": "fail",
+      "target": "asset:ops-mon-01"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 19,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

@@ -1,0 +1,23 @@
+{
+  "format": "nuclei",
+  "result": {
+    "assets": [
+      "api-gw-01",
+      "eng-build-01",
+      "fin-app-01"
+    ],
+    "created": 3,
+    "rejected": [
+      {
+        "line": 4,
+        "reason": "host '203.0.113.10' not in lab inventory"
+      },
+      {
+        "line": 5,
+        "reason": "malformed: KeyError"
+      }
+    ],
+    "updated": 0
+  },
+  "sha256": "1f641c02226b5375357030390264376873e21907a601dcdb02a382dbcadd3d84"
+}

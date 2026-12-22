@@ -1,0 +1,5 @@
+{"template-id":"sf-lab-openssl-version","info":{"name":"Outdated OpenSSL banner (lab template)","severity":"high","classification":{"cve-id":["CVE-2099-0001"],"cvss-score":7.5}},"type":"http","host":"https://10.66.20.31:8443","matched-at":"https://10.66.20.31:8443/","ip":"10.66.20.31","timestamp":"2026-12-01T11:30:00Z"}
+{"template-id":"sf-lab-redis-unauth","info":{"name":"Redis without authentication (lab template)","severity":"critical","classification":{"cve-id":[],"cvss-score":9.1}},"type":"network","host":"10.66.20.21:6379","matched-at":"10.66.20.21:6379","ip":"10.66.20.21","timestamp":"2026-12-01T11:31:00Z"}
+{"template-id":"sf-lab-missing-hsts","info":{"name":"Missing HSTS header (lab template)","severity":"low","classification":{}},"type":"http","host":"https://10.66.20.51","ip":"10.66.20.51","timestamp":"2026-12-01T11:32:00Z"}
+{"template-id":"sf-lab-public","info":{"name":"Out-of-scope host must be rejected","severity":"high"},"type":"http","host":"https://203.0.113.10","ip":"203.0.113.10","timestamp":"2026-12-01T11:33:00Z"}
+{"broken": true}

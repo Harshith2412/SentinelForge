@@ -1,0 +1,81 @@
+# SentinelForge local-core / local-extended profiles.
+# STATUS: deployable-not-run. No container runtime existed in the build environment; image tags below were
+# NOT pulled and digests were NOT recorded. Pin digests (`docker compose pull` then `docker inspect`) before use.
+# All ports bind to 127.0.0.1 only.
+name: sentinelforge
+x-common: &common
+  restart: unless-stopped
+  security_opt: ["no-new-privileges:true"]
+networks:
+  sf_mgmt: {internal: false}
+  sf_app: {internal: true}
+  sf_db: {internal: true}
+  sf_assessment: {internal: true}
+volumes:
+  pgdata: {}
+  sfvar: {}
+services:
+  postgres:
+    <<: *common
+    profiles: ["core"]
+    image: docker.io/library/postgres:16.4-alpine   # unverified tag; pin digest
+    environment:
+      POSTGRES_DB: sentinelforge
+      POSTGRES_USER: sentinelforge
+      POSTGRES_PASSWORD_FILE: /run/secrets/pg_password
+    secrets: [pg_password]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    networks: [sf_db]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U sentinelforge"], interval: 10s, retries: 5}
+  keycloak:
+    <<: *common
+    profiles: ["core"]
+    image: quay.io/keycloak/keycloak:25.0.6   # unverified tag; pin digest
+    command: ["start-dev", "--import-realm", "--http-port=8180"]
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: sf-bootstrap-admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD_FILE: /run/secrets/kc_admin_password
+    secrets: [kc_admin_password]
+    volumes: ["./infrastructure/compose/keycloak-realm.json:/opt/keycloak/data/import/realm.json:ro"]
+    ports: ["127.0.0.1:8180:8180"]
+    networks: [sf_mgmt]
+  controlplane:
+    <<: *common
+    profiles: ["core"]
+    build: {context: ., dockerfile: infrastructure/compose/Dockerfile}
+    environment:
+      SF_PROFILE: local-core
+      SF_DATABASE_URL_FILE: /run/secrets/sf_database_url
+      SF_OIDC_ISSUER: http://127.0.0.1:8180/realms/sentinelforge
+      SF_OIDC_JWKS_URL: http://127.0.0.1:8180/realms/sentinelforge/protocol/openid-connect/certs
+      SF_OIDC_AUDIENCE: sentinelforge
+    secrets: [sf_database_url]
+    volumes: ["sfvar:/app/var"]
+    ports: ["127.0.0.1:8080:8080"]
+    networks: [sf_mgmt, sf_app, sf_db]
+    depends_on: {postgres: {condition: service_healthy}, keycloak: {condition: service_started}}
+  demo-app:
+    <<: *common
+    profiles: ["core"]
+    build: {context: ., dockerfile: infrastructure/compose/Dockerfile}
+    command: ["python", "-m", "sentinelforge.demoapp"]
+    environment: {SF_PROFILE: local-core, SF_DEMO_PORT: "8081"}
+    networks: [sf_app]
+  prometheus:
+    <<: *common
+    profiles: ["extended"]
+    image: docker.io/prom/prometheus:v2.54.1   # unverified tag; pin digest
+    volumes: ["./infrastructure/compose/prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+    ports: ["127.0.0.1:9090:9090"]
+    networks: [sf_mgmt]
+  grafana:
+    <<: *common
+    profiles: ["extended"]
+    image: docker.io/grafana/grafana-oss:11.2.0   # unverified tag; pin digest
+    volumes: ["./infrastructure/compose/grafana-dashboard.json:/var/lib/grafana/dashboards/sf.json:ro"]
+    ports: ["127.0.0.1:3000:3000"]
+    networks: [sf_mgmt]
+secrets:
+  pg_password: {file: ./var/secrets/pg_password}
+  kc_admin_password: {file: ./var/secrets/kc_admin_password}
+  sf_database_url: {file: ./var/secrets/sf_database_url}

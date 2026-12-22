@@ -1,0 +1,27 @@
+# STATUS: written, not executed (no GitHub runner in build environment). Actions pinned to major tags;
+# pin to commit SHAs in your fork. Mirrors `make lint test security-check evidence`.
+name: ci
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -m pip install -r backend/requirements.lock pip-audit==2.7.3
+      - run: bash scripts/doctor.sh
+      - run: make lint
+      - run: make test
+      - run: make security-check
+      - run: make evidence && make report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sentinelforge-results
+          path: |
+            var/test-results/
+            evidence/runs/
+            reports/

@@ -1,0 +1,89 @@
+{
+  "items": [
+    {
+      "count": 1,
+      "detail": {
+        "asset": "eng-ws-02",
+        "first_event": 8,
+        "identity": null,
+        "observed_to_alert_seconds": 21000.0
+      },
+      "first_seen": "2026-12-01T06:10:00Z",
+      "id": 5,
+      "incident_id": null,
+      "key": "endpoint:eng-ws-02:-:heartbeat.missing",
+      "last_seen": "2026-12-01T06:10:00Z",
+      "rule": "endpoint_visibility_loss",
+      "severity": "high",
+      "status": "open"
+    },
+    {
+      "count": 1,
+      "detail": {
+        "asset": "fin-db-01",
+        "first_event": 6,
+        "identity": null,
+        "observed_to_alert_seconds": 600.0
+      },
+      "first_seen": "2026-12-01T11:50:00Z",
+      "id": 4,
+      "incident_id": null,
+      "key": "network:fin-db-01:-:ids.alert",
+      "last_seen": "2026-12-01T11:50:00Z",
+      "rule": "ids_high_severity",
+      "severity": "high",
+      "status": "open"
+    },
+    {
+      "count": 2,
+      "detail": {
+        "asset": "demo-app-live",
+        "first_event": 5,
+        "identity": null,
+        "observed_to_alert_seconds": -0.503323
+      },
+      "first_seen": "2026-12-22T14:49:33.503323Z",
+      "id": 3,
+      "incident_id": null,
+      "key": "application:demo-app-live:-:app.input_rejected",
+      "last_seen": "2026-12-22T14:49:35.601236Z",
+      "rule": "app_input_rejected",
+      "severity": "low",
+      "status": "open"
+    },
+    {
+      "count": 2,
+      "detail": {
+        "asset": "demo-app-live",
+        "first_event": 4,
+        "identity": "ana.eng",
+        "observed_to_alert_seconds": -0.498049
+      },
+      "first_seen": "2026-12-22T14:49:33.498049Z",
+      "id": 2,
+      "incident_id": null,
+      "key": "application:demo-app-live:ana.eng:app.authz_denied",
+      "last_seen": "2026-12-22T14:49:35.597168Z",
+      "rule": "app_authz_denied",
+      "severity": "low",
+      "status": "open"
+    },
+    {
+      "count": 2,
+      "detail": {
+        "asset": "demo-app-live",
+        "first_event": 3,
+        "identity": "fin.analyst",
+        "observed_to_alert_seconds": -0.495944
+      },
+      "first_seen": "2026-12-22T14:49:33.495944Z",
+      "id": 1,
+      "incident_id": null,
+      "key": "application:demo-app-live:fin.analyst:app.authz_denied",
+      "last_seen": "2026-12-22T14:49:35.595208Z",
+      "rule": "app_authz_denied",
+      "severity": "low",
+      "status": "open"
+    }
+  ]
+}

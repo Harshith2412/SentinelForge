@@ -1,0 +1,88 @@
+{
+ "title": "SentinelForge control plane",
+ "uid": "sf-control-plane",
+ "schemaVersion": 39,
+ "panels": [
+  {
+   "id": 1,
+   "type": "timeseries",
+   "title": "HTTP requests by route",
+   "gridPos": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "targets": [
+    {
+     "expr": "sum by (route,class) (rate(sf_http_requests_total[5m]))",
+     "refId": "A"
+    }
+   ],
+   "datasource": {
+    "type": "prometheus"
+   }
+  },
+  {
+   "id": 2,
+   "type": "timeseries",
+   "title": "Findings by status",
+   "gridPos": {
+    "x": 12,
+    "y": 0,
+    "w": 12,
+    "h": 8
+   },
+   "targets": [
+    {
+     "expr": "sf_findings",
+     "refId": "A"
+    }
+   ],
+   "datasource": {
+    "type": "prometheus"
+   }
+  },
+  {
+   "id": 3,
+   "type": "timeseries",
+   "title": "Jobs by status",
+   "gridPos": {
+    "x": 0,
+    "y": 8,
+    "w": 12,
+    "h": 8
+   },
+   "targets": [
+    {
+     "expr": "sf_jobs",
+     "refId": "A"
+    }
+   ],
+   "datasource": {
+    "type": "prometheus"
+   }
+  },
+  {
+   "id": 4,
+   "type": "timeseries",
+   "title": "Mean request latency (s)",
+   "gridPos": {
+    "x": 12,
+    "y": 8,
+    "w": 12,
+    "h": 8
+   },
+   "targets": [
+    {
+     "expr": "rate(sf_http_request_seconds_sum[5m]) / rate(sf_http_requests_total[5m])",
+     "refId": "A"
+    }
+   ],
+   "datasource": {
+    "type": "prometheus"
+   }
+  }
+ ],
+ "description": "Uses only metrics exposed by /metrics. STATUS: deployable-not-run."
+}

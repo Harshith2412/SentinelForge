@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="sans-serif" font-size="11">
+<title>Failing evaluations by domain: pre vs post remediation (SIMULATED + LIVE_LOCAL)</title><text x="50" y="20" font-size="14" font-weight="bold">Failing evaluations by domain: pre vs post remediation (SIMULATED + LIVE_LOCAL)</text>
+<line x1="50" y1="250" x2="710" y2="250" stroke="#333"/>
+<rect x="56.0" y="250.0" width="14" height="0.0" fill="#a3271b"><title>fail pre APP: 0</title></rect>
+<text x="63.0" y="247.0" text-anchor="middle" font-size="9">0</text>
+<rect x="72.0" y="250.0" width="14" height="0.0" fill="#256b3a"><title>fail post APP: 0</title></rect>
+<text x="79.0" y="247.0" text-anchor="middle" font-size="9">0</text>
+<text x="91.2" y="265" text-anchor="middle">APP</text>
+<rect x="138.5" y="196.0" width="14" height="54.0" fill="#a3271b"><title>fail pre END: 6</title></rect>
+<text x="145.5" y="193.0" text-anchor="middle" font-size="9">6</text>
+<rect x="154.5" y="241.0" width="14" height="9.0" fill="#256b3a"><title>fail post END: 1</title></rect>
+<text x="161.5" y="238.0" text-anchor="middle" font-size="9">1</text>
+<text x="173.8" y="265" text-anchor="middle">END</text>
+<rect x="221.0" y="169.0" width="14" height="81.0" fill="#a3271b"><title>fail pre IAM: 9</title></rect>
+<text x="228.0" y="166.0" text-anchor="middle" font-size="9">9</text>
+<rect x="237.0" y="205.0" width="14" height="45.0" fill="#256b3a"><title>fail post IAM: 5</title></rect>
+<text x="244.0" y="202.0" text-anchor="middle" font-size="9">5</text>
+<text x="256.2" y="265" text-anchor="middle">IAM</text>
+<rect x="303.5" y="241.0" width="14" height="9.0" fill="#a3271b"><title>fail pre INV: 1</title></rect>
+<text x="310.5" y="238.0" text-anchor="middle" font-size="9">1</text>
+<rect x="319.5" y="250.0" width="14" height="0.0" fill="#256b3a"><title>fail post INV: 0</title></rect>
+<text x="326.5" y="247.0" text-anchor="middle" font-size="9">0</text>
+<text x="338.8" y="265" text-anchor="middle">INV</text>
+<rect x="386.0" y="205.0" width="14" height="45.0" fill="#a3271b"><title>fail pre NET: 5</title></rect>
+<text x="393.0" y="202.0" text-anchor="middle" font-size="9">5</text>
+<rect x="402.0" y="250.0" width="14" height="0.0" fill="#256b3a"><title>fail post NET: 0</title></rect>
+<text x="409.0" y="247.0" text-anchor="middle" font-size="9">0</text>
+<text x="421.2" y="265" text-anchor="middle">NET</text>
+<rect x="468.5" y="223.0" width="14" height="27.0" fill="#a3271b"><title>fail pre OPS: 3</title></rect>
+<text x="475.5" y="220.0" text-anchor="middle" font-size="9">3</text>
+<rect x="484.5" y="241.0" width="14" height="9.0" fill="#256b3a"><title>fail post OPS: 1</title></rect>
+<text x="491.5" y="238.0" text-anchor="middle" font-size="9">1</text>
+<text x="503.8" y="265" text-anchor="middle">OPS</text>
+<rect x="551.0" y="214.0" width="14" height="36.0" fill="#a3271b"><title>fail pre SEC: 4</title></rect>
+<text x="558.0" y="211.0" text-anchor="middle" font-size="9">4</text>
+<rect x="567.0" y="250.0" width="14" height="0.0" fill="#256b3a"><title>fail post SEC: 0</title></rect>
+<text x="574.0" y="247.0" text-anchor="middle" font-size="9">0</text>
+<text x="586.2" y="265" text-anchor="middle">SEC</text>
+<rect x="633.5" y="70.0" width="14" height="180.0" fill="#a3271b"><title>fail pre VUL: 20</title></rect>
+<text x="640.5" y="67.0" text-anchor="middle" font-size="9">20</text>
+<rect x="649.5" y="88.0" width="14" height="162.0" fill="#256b3a"><title>fail post VUL: 18</title></rect>
+<text x="656.5" y="85.0" text-anchor="middle" font-size="9">18</text>
+<text x="668.8" y="265" text-anchor="middle">VUL</text>
+<rect x="560" y="30" width="10" height="10" fill="#a3271b"/><text x="575" y="39">fail pre</text>
+<rect x="560" y="46" width="10" height="10" fill="#256b3a"/><text x="575" y="55">fail post</text>
+</svg>

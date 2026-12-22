@@ -1,0 +1,15 @@
+line-length = 160
+target-version = "py311"
+[lint]
+select = ["E", "F", "W", "I", "B", "S", "UP"]
+ignore = ["S101", "B008", "S603", "S607", "UP007", "E731", "I001", "UP017"]
+[lint.per-file-ignores]
+"backend/tests/*" = ["S105", "S106", "S108", "B017", "B023", "E501"]
+"tests/*" = ["S105", "S106", "S108", "B017", "E501"]
+"conftest.py" = ["S105"]
+"backend/sentinelforge/scenarios.py" = ["S105", "S106", "S108", "E501"]
+"backend/migrations/*" = ["E501", "I001"]
+# report templates and table-like test data are kept on one line for readability
+"scripts/generate_report.py" = ["E501"]
+"scripts/run_evidence.py" = ["E501"]
+"scripts/generate_docs.py" = ["E501"]

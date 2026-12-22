@@ -1,0 +1,16 @@
+{
+  "evaluations": [
+    {
+      "control": "VUL-05",
+      "hash": "37b45e76c3b09919e1dc5b0aef1fabc11a82d38914260b572b9a35db42b93d33",
+      "reason": "no overdue findings",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "env:findings"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 23,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

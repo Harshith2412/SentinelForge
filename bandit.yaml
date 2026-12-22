@@ -1,0 +1,2 @@
+# B101 (assert) appears only in scenario harness self-checks; B404/B603 cover fixed-argument subprocess use (openssl, git).
+skips: ["B101", "B404", "B603", "B607"]

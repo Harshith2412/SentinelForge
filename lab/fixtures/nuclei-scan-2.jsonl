@@ -1,0 +1,2 @@
+{"template-id":"sf-lab-openssl-version","info":{"name":"Outdated OpenSSL banner (lab template)","severity":"high","classification":{"cve-id":["CVE-2099-0001"],"cvss-score":7.5}},"type":"http","host":"https://10.66.20.31:8443","ip":"10.66.20.31","timestamp":"2026-12-02T11:30:00Z"}
+{"template-id":"sf-lab-redis-unauth","info":{"name":"Redis without authentication (lab template)","severity":"critical","classification":{"cvss-score":9.1}},"type":"network","host":"10.66.20.21:6379","ip":"10.66.20.21","timestamp":"2026-12-02T11:31:00Z"}

@@ -1,0 +1,32 @@
+{
+  "archive": "snap-20261222T144935067392Z.tar.gz",
+  "archive_sha256": "6c4df87eb59462a4e8d3f78a87078a6b8072c2c8eec24f5142074e89e7619d73",
+  "counts": {
+    "access_grant": 5,
+    "alert": 5,
+    "approval": 19,
+    "assessment_run": 21,
+    "asset": 24,
+    "asset_lock": 0,
+    "audit_event": 109,
+    "control_evaluation": 747,
+    "event": 8,
+    "evidence": 43,
+    "finding": 54,
+    "idempotency_record": 0,
+    "identity": 19,
+    "incident": 1,
+    "integration": 39,
+    "job": 19,
+    "job_step": 75,
+    "policy_exception": 0,
+    "remediation_plan": 19,
+    "risk_assessment": 56,
+    "rollback_record": 2,
+    "security_control": 62,
+    "sim_state": 1
+  },
+  "created_at": "2026-12-22T14:49:35.086893Z",
+  "db_sha256": "d8366a57b6c4875c6d25839ecfff89f27ad59669b897bb4cca3bcdc3d7fc9347",
+  "id": "snap-20261222T144935067392Z"
+}

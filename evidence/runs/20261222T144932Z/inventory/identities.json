@@ -1,0 +1,316 @@
+{
+  "grants": [
+    {
+      "approval_ref": "APR-100",
+      "expires_at": "2027-01-30T12:00:00Z",
+      "id": "GR-001",
+      "privileged": true,
+      "resource": "fw-core-01",
+      "username": "it_admin"
+    },
+    {
+      "approval_ref": "APR-101",
+      "expires_at": "2026-12-31T12:00:00Z",
+      "id": "GR-002",
+      "privileged": true,
+      "resource": "sec-siem-01",
+      "username": "sec_admin"
+    },
+    {
+      "approval_ref": null,
+      "expires_at": null,
+      "id": "GR-003",
+      "privileged": false,
+      "resource": "eng-git-01",
+      "username": "e.vance"
+    },
+    {
+      "approval_ref": null,
+      "expires_at": "2026-11-26T12:00:00Z",
+      "id": "GR-004",
+      "privileged": true,
+      "resource": "fin-db-01",
+      "username": "fin_dev"
+    },
+    {
+      "approval_ref": null,
+      "expires_at": null,
+      "id": "GR-005",
+      "privileged": false,
+      "resource": "hr-app-01",
+      "username": "hr_leaver"
+    }
+  ],
+  "items": [
+    {
+      "approved": true,
+      "department": "IT-Security",
+      "enabled": true,
+      "groups": [
+        "it-users"
+      ],
+      "kind": "human",
+      "last_login": "2026-11-23T12:00:00Z",
+      "mfa": true,
+      "owner": "a.haddad",
+      "sessions": 1,
+      "username": "a.haddad"
+    },
+    {
+      "approved": true,
+      "department": "Engineering",
+      "enabled": true,
+      "groups": [
+        "eng-users"
+      ],
+      "kind": "human",
+      "last_login": "2026-11-27T12:00:00Z",
+      "mfa": true,
+      "owner": "e.vance",
+      "sessions": 1,
+      "username": "e.vance"
+    },
+    {
+      "approved": true,
+      "department": "Engineering",
+      "enabled": true,
+      "groups": [
+        "eng-users",
+        "domain-admins"
+      ],
+      "kind": "human",
+      "last_login": "2026-11-30T12:00:00Z",
+      "mfa": true,
+      "owner": "eng_mallory",
+      "sessions": 1,
+      "username": "eng_mallory"
+    },
+    {
+      "approved": true,
+      "department": "Finance",
+      "enabled": true,
+      "groups": [
+        "fin-users"
+      ],
+      "kind": "human",
+      "last_login": "2026-11-24T12:00:00Z",
+      "mfa": true,
+      "owner": "fin_dev",
+      "sessions": 1,
+      "username": "fin_dev"
+    },
+    {
+      "approved": true,
+      "department": "IT-Security",
+      "enabled": true,
+      "groups": [
+        "it-users"
+      ],
+      "kind": "human",
+      "last_login": "2026-11-27T12:00:00Z",
+      "mfa": true,
+      "owner": "helpdesk_sam",
+      "sessions": 1,
+      "username": "helpdesk_sam"
+    },
+    {
+      "approved": true,
+      "department": "HR",
+      "enabled": false,
+      "groups": [
+        "hr-users"
+      ],
+      "kind": "human",
+      "last_login": "2026-11-28T12:00:00Z",
+      "mfa": true,
+      "owner": "hr_leaver",
+      "sessions": 2,
+      "username": "hr_leaver"
+    },
+    {
+      "approved": true,
+      "department": "IT-Security",
+      "enabled": true,
+      "groups": [
+        "it-users",
+        "domain-admins"
+      ],
+      "kind": "admin",
+      "last_login": "2026-11-28T12:00:00Z",
+      "mfa": true,
+      "owner": "it_admin",
+      "sessions": 1,
+      "username": "it_admin"
+    },
+    {
+      "approved": true,
+      "department": "IT-Security",
+      "enabled": true,
+      "groups": [
+        "it-users",
+        "domain-admins"
+      ],
+      "kind": "admin",
+      "last_login": "2026-11-29T12:00:00Z",
+      "mfa": false,
+      "owner": "it_root2",
+      "sessions": 1,
+      "username": "it_root2"
+    },
+    {
+      "approved": true,
+      "department": "Engineering",
+      "enabled": true,
+      "groups": [
+        "eng-users"
+      ],
+      "kind": "human",
+      "last_login": "2026-12-01T12:00:00Z",
+      "mfa": true,
+      "owner": "k.osei",
+      "sessions": 1,
+      "username": "k.osei"
+    },
+    {
+      "approved": true,
+      "department": "HR",
+      "enabled": true,
+      "groups": [
+        "hr-users"
+      ],
+      "kind": "human",
+      "last_login": "2026-11-30T12:00:00Z",
+      "mfa": true,
+      "owner": "l.mbeki",
+      "sessions": 1,
+      "username": "l.mbeki"
+    },
+    {
+      "approved": true,
+      "department": "Finance",
+      "enabled": true,
+      "groups": [
+        "fin-users"
+      ],
+      "kind": "human",
+      "last_login": "2026-12-01T12:00:00Z",
+      "mfa": true,
+      "owner": "m.ferreira",
+      "sessions": 1,
+      "username": "m.ferreira"
+    },
+    {
+      "approved": true,
+      "department": "Operations",
+      "enabled": true,
+      "groups": [
+        "ops-users"
+      ],
+      "kind": "human",
+      "last_login": "2026-07-14T12:00:00Z",
+      "mfa": true,
+      "owner": "old_jdoe",
+      "sessions": 0,
+      "username": "old_jdoe"
+    },
+    {
+      "approved": true,
+      "department": "IT-Security",
+      "enabled": true,
+      "groups": [
+        "it-users"
+      ],
+      "kind": "human",
+      "last_login": "2026-11-25T12:00:00Z",
+      "mfa": true,
+      "owner": "r.ndlovu",
+      "sessions": 1,
+      "username": "r.ndlovu"
+    },
+    {
+      "approved": true,
+      "department": "IT-Security",
+      "enabled": true,
+      "groups": [
+        "it-users",
+        "domain-admins"
+      ],
+      "kind": "admin",
+      "last_login": "2026-11-25T12:00:00Z",
+      "mfa": true,
+      "owner": "sec_admin",
+      "sessions": 1,
+      "username": "sec_admin"
+    },
+    {
+      "approved": true,
+      "department": "Operations",
+      "enabled": true,
+      "groups": [
+        "ops-users"
+      ],
+      "kind": "service",
+      "last_login": "2026-11-25T12:00:00Z",
+      "mfa": false,
+      "owner": "t.nakamura",
+      "sessions": 0,
+      "username": "svc_backup"
+    },
+    {
+      "approved": true,
+      "department": "IT-Security",
+      "enabled": true,
+      "groups": [
+        "it-users"
+      ],
+      "kind": "service",
+      "last_login": "2026-11-27T12:00:00Z",
+      "mfa": false,
+      "owner": "r.ndlovu",
+      "sessions": 0,
+      "username": "svc_collector"
+    },
+    {
+      "approved": true,
+      "department": "Finance",
+      "enabled": true,
+      "groups": [
+        "fin-users"
+      ],
+      "kind": "service",
+      "last_login": "2026-11-23T12:00:00Z",
+      "mfa": false,
+      "owner": null,
+      "sessions": 0,
+      "username": "svc_report"
+    },
+    {
+      "approved": true,
+      "department": "Operations",
+      "enabled": true,
+      "groups": [
+        "ops-users"
+      ],
+      "kind": "human",
+      "last_login": "2026-12-01T12:00:00Z",
+      "mfa": true,
+      "owner": "t.nakamura",
+      "sessions": 1,
+      "username": "t.nakamura"
+    },
+    {
+      "approved": false,
+      "department": "Engineering",
+      "enabled": true,
+      "groups": [
+        "eng-users"
+      ],
+      "kind": "human",
+      "last_login": "2026-11-29T12:00:00Z",
+      "mfa": true,
+      "owner": null,
+      "sessions": 1,
+      "username": "tmp_contractor"
+    }
+  ]
+}

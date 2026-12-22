@@ -1,0 +1,1346 @@
+{
+  "coverage": {
+    "denominator": 366,
+    "formula": "pass / (pass + fail + unknown + exception); not_applicable excluded",
+    "numerator": 341,
+    "ratio": 0.9317,
+    "sample_size": 714
+  },
+  "disclaimer": "Mappings are author-assigned NIST CSF 2.0 / SP 800-53 r5 identifiers for a fictional lab. This is not an audit, attestation or certification.",
+  "generated_at": "2026-12-22T14:49:35Z",
+  "profile": "simulation",
+  "rows": [
+    {
+      "control": "INV-01",
+      "coverage": 1.0,
+      "csf": [
+        "ID.AM-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 24,
+      "run_id": 24,
+      "sp800_53": [
+        "CM-8"
+      ],
+      "title": "Asset has an accountable owner",
+      "unknown": 0
+    },
+    {
+      "control": "INV-02",
+      "coverage": 1.0,
+      "csf": [
+        "ID.AM-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "CM-8"
+      ],
+      "title": "No duplicate or stale inventory records",
+      "unknown": 0
+    },
+    {
+      "control": "IAM-01",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 6,
+      "pass": 13,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-2"
+      ],
+      "title": "Active user has an approved identity and owner",
+      "unknown": 0
+    },
+    {
+      "control": "IAM-02",
+      "coverage": 0.6667,
+      "csf": [
+        "PR.AA-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 1,
+      "not_applicable": 16,
+      "pass": 2,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-2"
+      ],
+      "title": "Disabled users cannot obtain new sessions",
+      "unknown": 0
+    },
+    {
+      "control": "IAM-03",
+      "coverage": 0.6667,
+      "csf": [
+        "PR.AA-03"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 1,
+      "not_applicable": 16,
+      "pass": 2,
+      "run_id": 24,
+      "sp800_53": [
+        "IA-2(1)"
+      ],
+      "title": "Privileged accounts have required MFA policy",
+      "unknown": 0
+    },
+    {
+      "control": "IAM-04",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-05"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 3,
+      "pass": 16,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-2",
+        "AC-6"
+      ],
+      "title": "Group membership matches department baseline",
+      "unknown": 0
+    },
+    {
+      "control": "IAM-05",
+      "coverage": 0.6667,
+      "csf": [
+        "PR.AA-05"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 1,
+      "not_applicable": 2,
+      "pass": 2,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-2",
+        "AC-6"
+      ],
+      "title": "Privileged access grant has valid approval and expiry",
+      "unknown": 0
+    },
+    {
+      "control": "IAM-06",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 6,
+      "pass": 13,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-2(3)"
+      ],
+      "title": "Dormant accounts are identified",
+      "unknown": 0
+    },
+    {
+      "control": "IAM-07",
+      "coverage": 0.6667,
+      "csf": [
+        "PR.AA-05"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 1,
+      "not_applicable": 16,
+      "pass": 2,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-6",
+        "IA-5"
+      ],
+      "title": "Service account has owner and scoped access",
+      "unknown": 0
+    },
+    {
+      "control": "IAM-08",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-05"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-6"
+      ],
+      "title": "No unauthorized administrator membership",
+      "unknown": 0
+    },
+    {
+      "control": "IAM-09",
+      "coverage": 0.0,
+      "csf": [
+        "PR.AA-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 1,
+      "not_applicable": 18,
+      "pass": 0,
+      "run_id": 24,
+      "sp800_53": [
+        "PS-4",
+        "AC-2"
+      ],
+      "title": "Offboarding revokes applicable sessions and grants",
+      "unknown": 0
+    },
+    {
+      "control": "IAM-10",
+      "coverage": 1.0,
+      "csf": [
+        "PR.PS-04"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "AU-2",
+        "AU-12"
+      ],
+      "title": "Administrative changes are audited",
+      "unknown": 0
+    },
+    {
+      "control": "NET-01",
+      "coverage": 1.0,
+      "csf": [
+        "PR.IR-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "SC-7"
+      ],
+      "title": "User and database zones are separated",
+      "unknown": 0
+    },
+    {
+      "control": "NET-02",
+      "coverage": 1.0,
+      "csf": [
+        "PR.IR-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "SC-7",
+        "AC-17"
+      ],
+      "title": "Management interfaces restricted to admin zone",
+      "unknown": 0
+    },
+    {
+      "control": "NET-03",
+      "coverage": 1.0,
+      "csf": [
+        "PR.IR-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "SC-7"
+      ],
+      "title": "Unapproved inbound paths denied",
+      "unknown": 0
+    },
+    {
+      "control": "NET-04",
+      "coverage": 1.0,
+      "csf": [
+        "DE.CM-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "SC-7(5)"
+      ],
+      "title": "Unauthorized outbound path detected or denied",
+      "unknown": 0
+    },
+    {
+      "control": "NET-05",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-05"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 23,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-3"
+      ],
+      "title": "Internal API access restricted to approved clients",
+      "unknown": 0
+    },
+    {
+      "control": "NET-06",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-05"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 1,
+      "pass": 2,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-17"
+      ],
+      "title": "VPN peer scope matches policy",
+      "unknown": 0
+    },
+    {
+      "control": "NET-07",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-05"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 2,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-17",
+        "AC-2"
+      ],
+      "title": "Expired or revoked VPN peer loses access",
+      "unknown": 0
+    },
+    {
+      "control": "NET-08",
+      "coverage": 1.0,
+      "csf": [
+        "PR.PS-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "CM-3",
+        "CM-6"
+      ],
+      "title": "Firewall configuration drift identified",
+      "unknown": 0
+    },
+    {
+      "control": "NET-09",
+      "coverage": 1.0,
+      "csf": [
+        "PR.IR-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "SC-7"
+      ],
+      "title": "Assessment zone isolated from management network",
+      "unknown": 0
+    },
+    {
+      "control": "NET-10",
+      "coverage": 1.0,
+      "csf": [
+        "DE.CM-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 2,
+      "run_id": 24,
+      "sp800_53": [
+        "SI-4"
+      ],
+      "title": "Network sensor reporting within freshness threshold",
+      "unknown": 0
+    },
+    {
+      "control": "END-01",
+      "coverage": 1.0,
+      "csf": [
+        "ID.AM-02"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 5,
+      "pass": 19,
+      "run_id": 24,
+      "sp800_53": [
+        "CM-8"
+      ],
+      "title": "Supported OS and version inventoried",
+      "unknown": 0
+    },
+    {
+      "control": "END-02",
+      "coverage": 1.0,
+      "csf": [
+        "DE.CM-09"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 5,
+      "pass": 19,
+      "run_id": 24,
+      "sp800_53": [
+        "SI-4"
+      ],
+      "title": "Endpoint monitoring agent heartbeat is current",
+      "unknown": 0
+    },
+    {
+      "control": "END-03",
+      "coverage": 1.0,
+      "csf": [
+        "PR.PS-02"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 4,
+      "pass": 20,
+      "run_id": 24,
+      "sp800_53": [
+        "SI-2"
+      ],
+      "title": "Required security package and version present",
+      "unknown": 0
+    },
+    {
+      "control": "END-04",
+      "coverage": 0.9545,
+      "csf": [
+        "PR.PS-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 1,
+      "not_applicable": 2,
+      "pass": 21,
+      "run_id": 24,
+      "sp800_53": [
+        "CM-7"
+      ],
+      "title": "Unapproved listening service identified",
+      "unknown": 0
+    },
+    {
+      "control": "END-05",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-05"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 4,
+      "pass": 20,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-17"
+      ],
+      "title": "Remote administrative access meets policy",
+      "unknown": 0
+    },
+    {
+      "control": "END-06",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-05"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 5,
+      "pass": 19,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-6"
+      ],
+      "title": "Privileged local group matches baseline",
+      "unknown": 0
+    },
+    {
+      "control": "END-07",
+      "coverage": 1.0,
+      "csf": [
+        "PR.PS-04"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 5,
+      "pass": 19,
+      "run_id": 24,
+      "sp800_53": [
+        "AU-2"
+      ],
+      "title": "Required host auditing enabled",
+      "unknown": 0
+    },
+    {
+      "control": "END-08",
+      "coverage": 1.0,
+      "csf": [
+        "PR.PS-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL",
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 1,
+      "pass": 23,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-3",
+        "CM-6"
+      ],
+      "title": "Sensitive configuration file permissions match policy",
+      "unknown": 0
+    },
+    {
+      "control": "END-09",
+      "coverage": 1.0,
+      "csf": [
+        "ID.RA-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 4,
+      "pass": 20,
+      "run_id": 24,
+      "sp800_53": [
+        "SI-2"
+      ],
+      "title": "Critical package updates are tracked",
+      "unknown": 0
+    },
+    {
+      "control": "END-10",
+      "coverage": null,
+      "csf": [
+        "RS.MI-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 24,
+      "pass": 0,
+      "run_id": 24,
+      "sp800_53": [
+        "IR-4"
+      ],
+      "title": "Quarantine state and allowed management path verified",
+      "unknown": 0
+    },
+    {
+      "control": "VUL-01",
+      "coverage": 0.2,
+      "csf": [
+        "ID.RA-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 16,
+      "not_applicable": 4,
+      "pass": 4,
+      "run_id": 24,
+      "sp800_53": [
+        "RA-5"
+      ],
+      "title": "Asset has current assessment report",
+      "unknown": 0
+    },
+    {
+      "control": "VUL-02",
+      "coverage": 0.3333,
+      "csf": [
+        "ID.RA-06"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 2,
+      "not_applicable": 21,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "RA-5",
+        "SI-2"
+      ],
+      "title": "High-risk finding has remediation owner",
+      "unknown": 0
+    },
+    {
+      "control": "VUL-03",
+      "coverage": 1.0,
+      "csf": [
+        "ID.RA-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "RA-5"
+      ],
+      "title": "Finding deduplicated across repeat reports",
+      "unknown": 0
+    },
+    {
+      "control": "VUL-04",
+      "coverage": 1.0,
+      "csf": [
+        "ID.RA-06"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "SI-2"
+      ],
+      "title": "Critical finding has documented SLA",
+      "unknown": 0
+    },
+    {
+      "control": "VUL-05",
+      "coverage": 1.0,
+      "csf": [
+        "ID.RA-06"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "SI-2"
+      ],
+      "title": "Overdue open finding escalated",
+      "unknown": 0
+    },
+    {
+      "control": "VUL-06",
+      "coverage": 1.0,
+      "csf": [
+        "ID.RA-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "CA-7"
+      ],
+      "title": "Finding closure requires independent reassessment",
+      "unknown": 0
+    },
+    {
+      "control": "VUL-07",
+      "coverage": null,
+      "csf": [
+        "ID.RA-07"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 0,
+      "run_id": 24,
+      "sp800_53": [
+        "CA-5"
+      ],
+      "title": "Risk exception is scoped and unexpired",
+      "unknown": 0
+    },
+    {
+      "control": "VUL-08",
+      "coverage": 1.0,
+      "csf": [
+        "ID.RA-02"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "RA-3"
+      ],
+      "title": "Exploitation and exposure attributes trace to evidence",
+      "unknown": 0
+    },
+    {
+      "control": "SEC-01",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 3,
+      "run_id": 24,
+      "sp800_53": [
+        "IA-5"
+      ],
+      "title": "Secret reference has owner",
+      "unknown": 0
+    },
+    {
+      "control": "SEC-02",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-05"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 3,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-6"
+      ],
+      "title": "Secret access follows least privilege",
+      "unknown": 0
+    },
+    {
+      "control": "SEC-03",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 3,
+      "run_id": 24,
+      "sp800_53": [
+        "IA-5"
+      ],
+      "title": "Rotation due dates are tracked",
+      "unknown": 0
+    },
+    {
+      "control": "SEC-04",
+      "coverage": 1.0,
+      "csf": [
+        "PR.DS-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "SC-28"
+      ],
+      "title": "No raw secret leaked in generated evidence",
+      "unknown": 0
+    },
+    {
+      "control": "SEC-05",
+      "coverage": 1.0,
+      "csf": [
+        "PR.DS-02"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL",
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 1,
+      "pass": 3,
+      "run_id": 24,
+      "sp800_53": [
+        "SC-17"
+      ],
+      "title": "Certificates have adequate remaining validity",
+      "unknown": 0
+    },
+    {
+      "control": "SEC-06",
+      "coverage": 1.0,
+      "csf": [
+        "PR.DS-02"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL",
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 1,
+      "pass": 3,
+      "run_id": 24,
+      "sp800_53": [
+        "SC-8",
+        "SC-17"
+      ],
+      "title": "TLS trust chain validated",
+      "unknown": 0
+    },
+    {
+      "control": "SEC-07",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "SC-17"
+      ],
+      "title": "Certificate registry identifies revoked or obsolete credentials",
+      "unknown": 0
+    },
+    {
+      "control": "SEC-08",
+      "coverage": 1.0,
+      "csf": [
+        "DE.CM-09"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "SI-4"
+      ],
+      "title": "Synthetic sensitive-data canary detected in unauthorized location",
+      "unknown": 0
+    },
+    {
+      "control": "APP-01",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-03"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL",
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 22,
+      "pass": 2,
+      "run_id": 24,
+      "sp800_53": [
+        "IA-2"
+      ],
+      "title": "Internal API requires valid authentication",
+      "unknown": 0
+    },
+    {
+      "control": "APP-02",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-05"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL",
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 22,
+      "pass": 2,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-3"
+      ],
+      "title": "Cross-department resource access denied",
+      "unknown": 0
+    },
+    {
+      "control": "APP-03",
+      "coverage": 1.0,
+      "csf": [
+        "PR.AA-05"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL",
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 22,
+      "pass": 2,
+      "run_id": 24,
+      "sp800_53": [
+        "AC-6"
+      ],
+      "title": "Administrative API route requires privileged role",
+      "unknown": 0
+    },
+    {
+      "control": "APP-04",
+      "coverage": 1.0,
+      "csf": [
+        "PR.PS-06"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL",
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 22,
+      "pass": 2,
+      "run_id": 24,
+      "sp800_53": [
+        "SI-10"
+      ],
+      "title": "Untrusted input rejected safely",
+      "unknown": 0
+    },
+    {
+      "control": "APP-05",
+      "coverage": 1.0,
+      "csf": [
+        "DE.CM-09"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL",
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 22,
+      "pass": 2,
+      "run_id": 24,
+      "sp800_53": [
+        "AU-6"
+      ],
+      "title": "App security event forwarded to controller",
+      "unknown": 0
+    },
+    {
+      "control": "APP-06",
+      "coverage": 1.0,
+      "csf": [
+        "ID.RA-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL",
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 23,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "SA-22",
+        "RA-5"
+      ],
+      "title": "Application dependency finding tracked",
+      "unknown": 0
+    },
+    {
+      "control": "OPS-01",
+      "coverage": 1.0,
+      "csf": [
+        "PR.DS-11"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "CP-9"
+      ],
+      "title": "Required backup exists within retention interval",
+      "unknown": 0
+    },
+    {
+      "control": "OPS-02",
+      "coverage": 1.0,
+      "csf": [
+        "PR.DS-11"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "CP-9",
+        "CP-10"
+      ],
+      "title": "Backup restore validated in isolated destination",
+      "unknown": 0
+    },
+    {
+      "control": "OPS-03",
+      "coverage": 1.0,
+      "csf": [
+        "ID.IM-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "LIVE_LOCAL"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "CA-7"
+      ],
+      "title": "Control evidence is recent and hash-verified",
+      "unknown": 0
+    },
+    {
+      "control": "OPS-04",
+      "coverage": 1.0,
+      "csf": [
+        "PR.PS-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 10,
+      "pass": 14,
+      "run_id": 24,
+      "sp800_53": [
+        "CM-2"
+      ],
+      "title": "Required configuration baseline is versioned",
+      "unknown": 0
+    },
+    {
+      "control": "OPS-05",
+      "coverage": 0.9286,
+      "csf": [
+        "PR.PS-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 1,
+      "not_applicable": 10,
+      "pass": 13,
+      "run_id": 24,
+      "sp800_53": [
+        "CM-3",
+        "CM-6"
+      ],
+      "title": "Unauthorized configuration drift detected",
+      "unknown": 0
+    },
+    {
+      "control": "OPS-06",
+      "coverage": 1.0,
+      "csf": [
+        "PR.PS-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "CM-3"
+      ],
+      "title": "Change execution requires valid approval per policy",
+      "unknown": 0
+    },
+    {
+      "control": "OPS-07",
+      "coverage": 1.0,
+      "csf": [
+        "RS.MI-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "CM-3"
+      ],
+      "title": "Post-remediation verification recorded",
+      "unknown": 0
+    },
+    {
+      "control": "OPS-08",
+      "coverage": 1.0,
+      "csf": [
+        "RC.RP-01"
+      ],
+      "evaluated_at": "2026-12-22T14:49:35Z",
+      "evidence_sources": [
+        "SIMULATED"
+      ],
+      "exception": 0,
+      "fail": 0,
+      "not_applicable": 0,
+      "pass": 1,
+      "run_id": 24,
+      "sp800_53": [
+        "CM-3",
+        "CP-10"
+      ],
+      "title": "Failed change has rollback outcome or escalation",
+      "unknown": 0
+    }
+  ],
+  "run_id": 24,
+  "totals": {
+    "exception": 0,
+    "fail": 25,
+    "not_applicable": 348,
+    "pass": 341,
+    "unknown": 0
+  }
+}

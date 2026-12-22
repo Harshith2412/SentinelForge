@@ -1,0 +1,16 @@
+{
+  "evaluations": [
+    {
+      "control": "END-06",
+      "hash": "f14b486e36418cc032f2964d583ca3c05abb84c606df8efa6b87c133aa1b5f34",
+      "reason": "local admins match baseline",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "asset:it-ws-01"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 6,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

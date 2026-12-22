@@ -1,0 +1,24 @@
+{
+  "evaluations": [
+    {
+      "control": "NET-06",
+      "hash": "4ba3ea554d4b450ff764b7834bef2eb5440824f116996d1e6f85908130ecc1f5",
+      "reason": "peer scope within approved scope",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "vpn:VPN-002"
+    },
+    {
+      "control": "NET-07",
+      "hash": "295a559a342160b62a4f2feeb0be1f3d2f234f2db4a81848bac0f8da5c81545c",
+      "reason": "peer valid",
+      "source": "SIMULATED",
+      "status": "not_applicable",
+      "target": "vpn:VPN-002"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 8,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "closed_at": null,
+      "created_at": "2026-12-01T12:00:00Z",
+      "department": "Finance",
+      "evidence_refs": [],
+      "id": 1,
+      "owner": null,
+      "runbook": "RB-11-failed-change-escalation",
+      "severity": "high",
+      "status": "new",
+      "timeline": [
+        {
+          "actor": "worker",
+          "at": "2026-12-01T12:00:00Z",
+          "detail": {
+            "job": 19,
+            "plan": 19,
+            "reason": "rollback failed: injected rollback failure"
+          },
+          "event": "opened"
+        }
+      ],
+      "title": "Failed change on asset:fin-app-01 (WF-15)",
+      "type": "failed_change",
+      "verification": null,
+      "version": 1
+    }
+  ]
+}

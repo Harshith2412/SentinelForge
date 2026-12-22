@@ -1,0 +1,16 @@
+{
+  "evaluations": [
+    {
+      "control": "OPS-02",
+      "hash": "d57fe8b44b6cd8089965d83bcb66db6469485cc347851a7bf4153de77ff3a238",
+      "reason": "restore validated in isolated destination",
+      "source": "LIVE_LOCAL",
+      "status": "pass",
+      "target": "env:backup"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 22,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

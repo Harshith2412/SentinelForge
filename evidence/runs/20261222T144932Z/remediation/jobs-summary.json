@@ -1,0 +1,223 @@
+[
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00001.json",
+    "job": 1,
+    "plan": 1,
+    "status": "succeeded",
+    "target": "asset:ops-ws-01",
+    "workflow": "WF-01"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00002.json",
+    "job": 2,
+    "plan": 2,
+    "status": "succeeded",
+    "target": "identity:tmp_contractor",
+    "workflow": "WF-02"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00003.json",
+    "job": 3,
+    "plan": 3,
+    "status": "succeeded",
+    "target": "identity:old_jdoe",
+    "workflow": "WF-02"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00004.json",
+    "job": 4,
+    "plan": 4,
+    "status": "succeeded",
+    "target": "identity:eng_mallory",
+    "workflow": "WF-03"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00005.json",
+    "job": 5,
+    "plan": 5,
+    "status": "succeeded",
+    "target": "asset:it-ws-01",
+    "workflow": "WF-03"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00006.json",
+    "job": 6,
+    "plan": 6,
+    "status": "succeeded",
+    "target": "vpn:VPN-003",
+    "workflow": "WF-05"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00007.json",
+    "job": 7,
+    "plan": 7,
+    "status": "succeeded",
+    "target": "vpn:VPN-002",
+    "workflow": "WF-05"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00008.json",
+    "job": 8,
+    "plan": 8,
+    "status": "succeeded",
+    "target": "env:network",
+    "workflow": "WF-06"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00009.json",
+    "job": 9,
+    "plan": 9,
+    "status": "succeeded",
+    "target": "asset:eng-ws-02",
+    "workflow": "WF-09"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00010.json",
+    "job": 10,
+    "plan": 10,
+    "status": "succeeded",
+    "target": "asset:fin-app-01",
+    "workflow": "WF-10"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00011.json",
+    "job": 11,
+    "plan": 11,
+    "status": "succeeded",
+    "target": "asset:eng-build-01",
+    "workflow": "WF-11"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00012.json",
+    "job": 12,
+    "plan": 12,
+    "status": "succeeded",
+    "target": "asset:sf-labfs-live",
+    "workflow": "WF-12"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00013.json",
+    "job": 13,
+    "plan": 13,
+    "status": "succeeded",
+    "target": "secret:SEC-DBCRED",
+    "workflow": "WF-13"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00014.json",
+    "job": 14,
+    "plan": 14,
+    "status": "succeeded",
+    "target": "secret:SEC-APIKEY",
+    "workflow": "WF-13"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00015.json",
+    "job": 15,
+    "plan": 15,
+    "status": "succeeded",
+    "target": "cert:CERT-API",
+    "workflow": "WF-14"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00016.json",
+    "job": 16,
+    "plan": 16,
+    "status": "succeeded",
+    "target": "cert:LIVE-demo-app",
+    "workflow": "WF-14"
+  },
+  {
+    "attempts": 1,
+    "evidence": "jobs/job-00017.json",
+    "job": 17,
+    "plan": 17,
+    "status": "succeeded",
+    "target": "asset:hr-app-01",
+    "workflow": "WF-15"
+  },
+  {
+    "evidence": "jobs/job-00018.json",
+    "forced_failure": "postcondition_failure",
+    "job": 18,
+    "plan": 18,
+    "rollback": [
+      {
+        "detail": {
+          "before_state_restored": true,
+          "post_rollback_checks": [
+            {
+              "control": "END-04",
+              "evaluation_id": 746,
+              "reason": "unapproved listening ports",
+              "status": "fail",
+              "target": "asset:ops-mon-01"
+            }
+          ],
+          "reason": "post-condition verification failed"
+        },
+        "status": "rolled_back"
+      }
+    ],
+    "status": "rolled_back",
+    "target": "asset:ops-mon-01",
+    "workflow": "WF-11"
+  },
+  {
+    "evidence": "jobs/job-00019.json",
+    "forced_failure": "postcondition_and_rollback_failure",
+    "job": 19,
+    "plan": 19,
+    "rollback": [
+      {
+        "detail": {
+          "reason": "post-condition verification failed",
+          "rollback_error": "injected rollback failure"
+        },
+        "status": "failed"
+      }
+    ],
+    "status": "needs_attention",
+    "target": "asset:fin-app-01",
+    "workflow": "WF-15"
+  },
+  {
+    "job": 20,
+    "plan": 20,
+    "restore": {
+      "counts_match": true,
+      "db_sha256_match": true,
+      "dest": "/home/claude/SentinelForge/var/evidence-run-20261222T144932Z/restore-tests/snap-20261222T144935067392Z-job20",
+      "integrity": "ok",
+      "ok": true,
+      "restore_seconds": 0.0068,
+      "snapshot": "snap-20261222T144935067392Z"
+    },
+    "status": "succeeded",
+    "target": "env:backup",
+    "workflow": "WF-17"
+  },
+  {
+    "job": 21,
+    "plan": 21,
+    "status": "succeeded",
+    "target": "env:findings",
+    "workflow": "WF-18"
+  }
+]

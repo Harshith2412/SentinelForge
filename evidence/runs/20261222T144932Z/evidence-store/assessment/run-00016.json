@@ -1,0 +1,24 @@
+{
+  "evaluations": [
+    {
+      "control": "SEC-05",
+      "hash": "16b221c99f2ee0d84d96bdcee871145a8b744b3b12b679c1dba5ab5ddea93e05",
+      "reason": "90 days remaining",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "cert:CERT-API"
+    },
+    {
+      "control": "SEC-06",
+      "hash": "240ece20289cf3266cdc6c54a1bc0f8233792b1819979b2f96f2fa24c0e01b44",
+      "reason": "chain valid",
+      "source": "SIMULATED",
+      "status": "pass",
+      "target": "cert:CERT-API"
+    }
+  ],
+  "policy_version": "cat-02652144f9fd7afc",
+  "profile": "simulation",
+  "run_id": 16,
+  "sim_clock": "2026-12-01T12:00:00Z"
+}

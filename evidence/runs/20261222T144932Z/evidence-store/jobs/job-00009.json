@@ -1,0 +1,119 @@
+{
+  "approvals": [
+    {
+      "approver": "policy:preapproved-low-risk",
+      "decision": "approved",
+      "hash": "7f9fd9e1affcd2c82d57c22f33675db5a3fd8f1cc85edaea03eaa4248b7ea347",
+      "version": 1
+    }
+  ],
+  "job": 9,
+  "plan": {
+    "created_at": "2026-12-01T12:00:00Z",
+    "department": "Engineering",
+    "dry_run": [
+      {
+        "after": true,
+        "before": true,
+        "desc": "restart monitoring agent on eng-ws-02",
+        "op": "set",
+        "seq": 1
+      },
+      {
+        "after": "2026-12-01T12:00:00Z",
+        "before": "2026-12-01T05:10:00Z",
+        "desc": "record fresh heartbeat",
+        "op": "set",
+        "seq": 2
+      }
+    ],
+    "expires_at": "2026-12-03T12:00:00Z",
+    "id": 9,
+    "impact": "none (monitoring restored)",
+    "params": {
+      "_preapproved_low_risk": true
+    },
+    "plan_hash": "7f9fd9e1affcd2c82d57c22f33675db5a3fd8f1cc85edaea03eaa4248b7ea347",
+    "requested_by": "olu.operator",
+    "reversible": true,
+    "risk": "low",
+    "rollback_strategy": "stop agent (restore prior state)",
+    "safety_scope": "one agent",
+    "status": "completed",
+    "target": "asset:eng-ws-02",
+    "timeout_s": 60,
+    "title": "Restore stopped monitoring agent",
+    "verification": [
+      {
+        "control": "END-02",
+        "target": "asset:eng-ws-02"
+      }
+    ],
+    "version": 1,
+    "workflow": "WF-09"
+  },
+  "status": "succeeded",
+  "steps": [
+    {
+      "detail": {
+        "approval": 9,
+        "before_state": "matches plan"
+      },
+      "name": "precheck",
+      "seq": 0,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "restart monitoring agent on eng-ws-02",
+        "result": {
+          "path": [
+            "assets",
+            "eng-ws-02",
+            "agent",
+            "running"
+          ]
+        }
+      },
+      "name": "apply:1",
+      "seq": 1,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "desc": "record fresh heartbeat",
+        "result": {
+          "path": [
+            "assets",
+            "eng-ws-02",
+            "agent",
+            "last_heartbeat"
+          ]
+        }
+      },
+      "name": "apply:2",
+      "seq": 2,
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "assessment_run": 10,
+        "checks": [
+          {
+            "control": "END-02",
+            "evaluation_id": 732,
+            "reason": "heartbeat 0 min old",
+            "status": "pass",
+            "target": "asset:eng-ws-02"
+          }
+        ],
+        "ok": true
+      },
+      "name": "verify",
+      "seq": 100,
+      "status": "ok"
+    }
+  ]
+}
