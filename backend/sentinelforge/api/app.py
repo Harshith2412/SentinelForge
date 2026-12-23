@@ -714,6 +714,8 @@ def create_app(platform: Platform | None = None) -> FastAPI:
 
     @app.post("/api/v1/incidents", status_code=201)
     def mk_inc(req: IncReq, p=Depends(need("incident:manage")), s=Depends(db)):
+        if not p.can_see_dept(req.department):
+            raise HTTPException(404, "not found")
         try:
             return incident_dict(open_incident(platform, s, p.sub, title=req.title, itype=req.type,
                                                severity=req.severity, department=req.department))
@@ -724,7 +726,7 @@ def create_app(platform: Platform | None = None) -> FastAPI:
     def incidents(p=Depends(need("read")), s=Depends(db)):
         stmt = select(Incident).order_by(Incident.id.desc())
         return {"items": [incident_dict(i) for i in s.scalars(stmt)
-                          if i.department is None or p.can_see_dept(i.department)]}
+                          if p.can_see_dept(i.department)]}
 
     class Trans(BaseModel):
         model_config = {"extra": "forbid"}
@@ -737,7 +739,7 @@ def create_app(platform: Platform | None = None) -> FastAPI:
     @app.post("/api/v1/incidents/{iid}/transition")
     def inc_transition(iid: int, req: Trans, p=Depends(need("incident:manage")), s=Depends(db)):
         i = s.get(Incident, iid)
-        if i is None or (i.department and not p.can_see_dept(i.department)):
+        if i is None or not p.can_see_dept(i.department):
             raise HTTPException(404, "not found")
         try:
             return incident_dict(transition(platform, s, iid, p.sub, req.to, req.note, req.version,

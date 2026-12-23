@@ -36,7 +36,7 @@ class Principal:
         return bool(self.roles & set(roles))
 
     def can_see_dept(self, dept: str | None) -> bool:
-        return "*" in self.departments or dept is None or dept in self.departments
+        return "*" in self.departments or (dept is not None and dept in self.departments)
 
 
 # Simulation-only platform users (fictional). No passwords exist: the simulated IdP issues tokens

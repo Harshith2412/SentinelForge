@@ -4,6 +4,13 @@ SentinelForge is a security control and assurance platform for a **fictional** e
 
 > **Profile actually exercised: `simulation` only.** It runs a deterministic simulated enterprise plus real local components: an OpenSSL PKI, real file-permission remediation, a canary scan of a real filesystem, SQLite backup with isolated restore, and a FastAPI demo app. PostgreSQL, Keycloak, Wazuh, Suricata, Greenbone and the cloud templates were **not** run (no container runtime in the build environment). See the integration status below.
 
+## Independent portfolio review
+
+The review reproduced the original 288 passing tests and corrected incident department
+authorization. The updated suite has **291 passing tests** (including all 35 lab scenarios);
+see [audit report and evidence](docs/PORTFOLIO_AUDIT.md). The historical run below remains the
+original baseline and the simulation profile remains the only fully exercised deployment.
+
 ## Architecture
 
 ```mermaid
@@ -40,7 +47,7 @@ make bootstrap      # pinned dependencies (backend/requirements.lock)
 make sim-up         # schema + seeded environment in var/
 make demo           # scripted CLI demo: assess -> plan -> refused -> approve -> execute -> verify -> forced rollback -> report
 make serve          # http://127.0.0.1:8080/ui/  (sign in with a simulation user, e.g. sf.admin, olu.operator, amara.approver)
-make test           # 288 tests + coverage -> var/test-results
+make test           # 291 tests + coverage after review -> var/test-results
 make evidence       # new evidence/runs/<UTC> directory
 make report         # regenerate reports from the latest run
 make package        # ../SentinelForge_Complete.zip + checksum

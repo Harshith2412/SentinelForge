@@ -119,3 +119,19 @@ def test_sim_idp_absent_outside_simulation(tmp_path, monkeypatch):
     c = TestClient(create_app(p))
     assert c.post("/sim-idp/token", json={"username": "sf.admin"}).status_code == 404
     assert c.get("/api/v1/status", headers={"Authorization": "Bearer x.y.z"}).status_code == 401
+
+
+@pytest.mark.parametrize("dept", [None, "Finance"])
+def test_scoped_user_cannot_create_unassigned_or_other_department_incident(api, dept):
+    payload = {"title": "Audit test", "type": "compromised_user", "severity": "high", "department": dept}
+    assert api.req("POST", "/api/v1/incidents", "ana.eng", json=payload).status_code == 404
+
+
+def test_global_incident_hidden_and_immutable_to_scoped_user(api):
+    payload = {"title": "Global audit test", "type": "compromised_user", "severity": "high"}
+    response = api.req("POST", "/api/v1/incidents", json=payload)
+    assert response.status_code == 201
+    inc = response.json()
+    assert all(x["id"] != inc["id"] for x in api.req("GET", "/api/v1/incidents", "ana.eng").json()["items"])
+    assert api.req("POST", f"/api/v1/incidents/{inc['id']}/transition", "ana.eng",
+                   json={"to": "triage", "note": "scope", "version": inc["version"]}).status_code == 404
