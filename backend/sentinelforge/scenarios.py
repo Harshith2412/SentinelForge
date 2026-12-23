@@ -158,7 +158,7 @@ def s05(h):
     h.assess(["IAM-05"])
     b = h.status("IAM-05", "grant:GR-004")
     r = h.call("POST", "/api/v1/plans", "olu.operator", json={"workflow": "WF-04", "target": "grant:GR-004", "params": {}})
-    inc = h.ok("POST", "/api/v1/incidents", "fin.analyst", json={"title": "expired grant in use", "type": "excessive_privilege", "severity": "medium"})
+    inc = h.ok("POST", "/api/v1/incidents", "fin.analyst", json={"title": "expired grant in use", "type": "excessive_privilege", "severity": "medium", "department": "Finance"})
     _, job = h.remediate("WF-04", "grant:GR-004", {"incident_id": inc["id"]})
     o = {"before": b, "plan_without_incident": r.status_code, "job": job["status"],
          "verification": job["steps"][-1]["detail"] if job["steps"] else None}
@@ -610,7 +610,7 @@ def s34(h):
 @scenario("S35", "Incident exercise RB-07: misconfiguration drift")
 def s35(h):
     h.assess(["OPS-05"])
-    inc = h.ok("POST", "/api/v1/incidents", "ana.eng", json={"title": "hr-app-01 config drift", "type": "misconfiguration_drift", "severity": "high", "department": "HR"})
+    inc = h.ok("POST", "/api/v1/incidents", "sf.admin", json={"title": "hr-app-01 config drift", "type": "misconfiguration_drift", "severity": "high", "department": "HR"})
     inc = h.ok("POST", f"/api/v1/incidents/{inc['id']}/transition", "sf.admin", json={"to": "triage", "note": "v7 vs v6", "version": inc["version"]})
     _, job = h.remediate("WF-15", "asset:hr-app-01")
     inc = h.ok("POST", f"/api/v1/incidents/{inc['id']}/transition", "sf.admin", json={"to": "closed", "note": "restored", "version": inc["version"],
